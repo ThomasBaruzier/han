@@ -1,0 +1,1116 @@
+{
+  "lesson": 4,
+  "rules": {
+    "location.static": {
+      "label": "Where someone or something is: 에",
+      "template": "completion",
+      "family": "location-particles",
+      "answer": "에",
+      "instruction": "Mark the location of the person or object",
+      "contrasts": ["에서"],
+      "teach": [
+        "Use ++에++ for the place where someone or something is or is absent.",
+        "In this pattern, 있다 and 없다 describe a state, not an activity."
+      ],
+      "feedback": {"units": ["lex:be-located", "lex:not-located"]}
+    },
+    "location.position": {
+      "label": "Locate one object relative to another",
+      "kind": "usage",
+      "template": "custom",
+      "family": "relative-location",
+      "requires": ["location.static"],
+      "teach": [
+        "Read the reference object first, then the position.",
+        "For example, 책상 위에 means on the desk."
+      ],
+      "feedback": {"units": ["lex:desk", "lex:above", "location.static"]}
+    },
+    "location.floor": {
+      "label": "Identify a floor with a Sino-Korean number",
+      "kind": "usage",
+      "template": "custom",
+      "family": "number-systems",
+      "requires": ["lex:floor"],
+      "teach": [
+        "Use a Sino-Korean number before 층 for a floor number.",
+        "몇 층 asks which floor."
+      ],
+      "feedback": {"units": ["lex:floor", "lex:which-floor"]}
+    },
+    "location.presence": {
+      "label": "Distinguish presence from absence",
+      "kind": "usage",
+      "template": "custom",
+      "family": "existence",
+      "requires": ["lex:be-located", "lex:not-located"],
+      "teach": [
+        "있어요 says someone or something is there.",
+        "없어요 says someone or something is not there."
+      ],
+      "feedback": {"units": ["lex:be-located", "lex:not-located"]}
+    }
+  },
+  "pools": {
+    "positions": [
+      "left", "right", "beside", "above", "below",
+      "in-front", "behind", "inside", "outside"
+    ],
+    "sino-digits": [
+      "sino-1", "sino-2", "sino-3", "sino-4", "sino-5",
+      "sino-6", "sino-7", "sino-8", "sino-9", "sino-10"
+    ],
+    "furniture": [
+      "wardrobe", "desk", "chair", "bed", "fridge", "pillow", "blanket"
+    ],
+    "desk-items": [
+      "pencil", "eraser", "pencil-case", "book", "bag", "cup", "desk"
+    ],
+    "room-devices": [
+      "laptop", "mobile-phone", "clock", "television", "computer", "fridge"
+    ]
+  },
+  "passages": {
+    "room-fourth-floor": [
+      "제 친구는 기숙사에 살아요. 친구 방은 4층에 있어요.",
+      "방에 침대하고 책상이 있어요. 책상 위에 노트북이 있어요.",
+      "가방은 책상 아래에 있어요."
+    ],
+    "campus-neighbours": [
+      "한학촌 옆에 도서관이 있어요. 저는 지금 도서관에 있어요.",
+      "요시 씨는 커피숍에 있어요. 커피숍은 서점 옆에 있어요."
+    ],
+    "two-pencil-cases": [
+      "제 필통에 연필하고 지우개가 있어요.",
+      "친구 필통에는 연필이 있어요. 지우개는 없어요."
+    ]
+  },
+  "groups": [
+    {
+      "template": "vocabulary",
+      "category": "places",
+      "direction": "ko-en",
+      "items": {
+        "fq401": ["position", "which-floor", "room", "store", "floor"],
+        "fq402": {
+          "data": ["which-floor", "position", "where", "how-many", "floor"],
+          "contrasts": ["floor"]
+        },
+        "fq403": ["floor", "room", "position", "store", "restroom"],
+        "fq404": ["how-many", "where", "what", "number"],
+        "fq415": ["room", "floor", "restroom", "classroom", "dormitory"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "places",
+      "direction": "ko-en",
+      "pool": "positions",
+      "items": {
+        "fq405": {"data": ["left"], "contrasts": ["right"]},
+        "fq406": {"data": ["right"], "contrasts": ["left"]},
+        "fq407": "beside",
+        "fq408": {"data": ["above"], "contrasts": ["below"]},
+        "fq409": {"data": ["behind"], "contrasts": ["in-front"]},
+        "fq410": {"data": ["below"], "contrasts": ["above"]},
+        "fq411": {
+          "data": ["under"],
+          "pool": ["above", "beside", "inside", "outside", "behind", "in-front"],
+          "contrasts": ["above"],
+          "note": "밑 and 아래 can both describe a position underneath.",
+          "feedback": {"units": ["lex:below"]}
+        },
+        "fq412": {"data": ["in-front"], "contrasts": ["behind"]},
+        "fq413": {
+          "data": ["inside"],
+          "prompt": "What position does 안 describe in 가방 안?",
+          "contrasts": ["outside"],
+          "feedback": {"units": ["lex:bag"]}
+        },
+        "fq414": {"data": ["outside"], "contrasts": ["inside"]}
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "places",
+      "direction": "en-ko",
+      "items": {
+        "fq416": ["store", "room", "floor", "position", "classroom"],
+        "fq417": {
+          "data": ["furniture-store", "bookstore", "bank", "campus-shop", "bakery"],
+          "contrasts": ["bookstore"]
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "numbers",
+      "direction": "en-ko",
+      "items": {
+        "fq418": ["number", "position", "object", "floor", "place"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "numbers",
+      "direction": "en-ko",
+      "pool": "sino-digits",
+      "items": {
+        "fq419": {"data": ["sino-1"], "contrasts": ["sino-7"]},
+        "fq420": "sino-2",
+        "fq421": {"data": ["sino-3"], "contrasts": ["sino-4"]},
+        "fq422": {"data": ["sino-4"], "contrasts": ["sino-3"]},
+        "fq423": "sino-5",
+        "fq424": {"data": ["sino-6"], "contrasts": ["sino-9"]},
+        "fq425": {"data": ["sino-7"], "contrasts": ["sino-1"]},
+        "fq426": "sino-8",
+        "fq427": {"data": ["sino-9"], "contrasts": ["sino-6"]},
+        "fq428": "sino-10"
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "ko-en",
+      "items": {
+        "fq429": ["object", "position", "number", "place", "person"],
+        "fq433": ["cup", "pillow", "umbrella", "pencil-case", "clock", "pencil"],
+        "fq443": ["umbrella", "bag", "clock", "pencil", "pencil-case", "cup"],
+        "fq445": {
+          "data": ["my-humble", "i-polite", "we", "name-title"],
+          "prompt": "What does 제 mean in 제 방?",
+          "note": "> 제 방 - my room",
+          "feedback": {"units": ["lex:room"]}
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "ko-en",
+      "pool": "furniture",
+      "items": {
+        "fq430": {"data": ["wardrobe"], "contrasts": ["fridge"]},
+        "fq432": {"data": ["desk"], "contrasts": ["chair"]},
+        "fq437": {"data": ["pillow"], "contrasts": ["blanket"]},
+        "fq438": {"data": ["blanket", "clothes"], "contrasts": ["pillow"]},
+        "fq439": {"data": ["bed"], "contrasts": ["pillow"]},
+        "fq442": {"data": ["chair"], "contrasts": ["desk"]},
+        "fq444": {"data": ["fridge", "television"], "contrasts": ["wardrobe"]}
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "ko-en",
+      "pool": "desk-items",
+      "items": {
+        "fq434": {"data": ["eraser"], "contrasts": ["pencil"]},
+        "fq435": {"data": ["pencil"], "contrasts": ["pencil-case"]},
+        "fq436": {"data": ["pencil-case"], "contrasts": ["pencil"]}
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "ko-en",
+      "pool": "room-devices",
+      "items": {
+        "fq431": {
+          "data": ["laptop", "desk"],
+          "pool": ["television", "mobile-phone", "clock", "fridge"]
+        },
+        "fq440": {"data": ["mobile-phone"], "contrasts": ["laptop"]},
+        "fq441": {"data": ["clock", "umbrella"], "contrasts": ["mobile-phone"]}
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "shopping",
+      "direction": "en-ko",
+      "items": {
+        "fq446": ["dress-shoes", "clothes", "bag", "umbrella", "wardrobe"],
+        "fq447": {
+          "data": ["shoes", "dress-shoes", "clothes", "bag", "umbrella"],
+          "contrasts": ["dress-shoes"],
+          "note": "신발 is the general word. 구두 is a particular type of shoe.",
+          "feedback": {"units": ["lex:dress-shoes"]}
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "actions",
+      "direction": "en-ko",
+      "items": {
+        "fq448": {
+          "data": ["be-located", "not-located", "go", "come", "live"],
+          "contrasts": ["not-located"]
+        },
+        "fq449": {
+          "data": ["not-located", "be-located", "go", "rest", "come"],
+          "contrasts": ["be-located"]
+        },
+        "fq450": ["live", "go", "rest", "wait", "come"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "en-ko",
+      "tier": 3,
+      "items": {
+        "fq451": ["window", "wardrobe", "desk", "chair", "fridge"],
+        "fq452": {"data": ["sofa"], "pool": "furniture", "contrasts": ["chair"]},
+        "fq453": {
+          "data": ["notebook", "laptop", "pencil-case", "eraser", "pen", "book"],
+          "contrasts": ["laptop"],
+          "note": "공책 is a paper notebook. 노트북 is a laptop computer.",
+          "feedback": {"units": ["lex:laptop"]}
+        },
+        "fq454": {
+          "data": ["pen", "pencil", "eraser", "notebook", "pencil-case"],
+          "contrasts": ["pencil"]
+        }
+      }
+    },
+    {
+      "rule": "foundation.final-consonant",
+      "category": "grammar",
+      "exam": "particles-identity",
+      "items": {
+        "lf401": {
+          "example": "foundation:ending:pencil",
+          "prompt": "Which word has a written final consonant in its last syllable?",
+          "choices": ["연필", "의자", "시계", "지우개", "베개", "구두"],
+          "choiceLex": [
+            "pencil", "chair", "clock", "eraser", "pillow", "dress-shoes"
+          ],
+          "explanation": "The bottom ㄹ in 필 is the final consonant of 연필."
+        },
+        "lf402": {
+          "example": "foundation:ending:bed",
+          "prompt": "Which word ends in a vowel despite a consonant earlier on?",
+          "choices": ["침대", "책상", "필통", "옷장", "연필", "신발"],
+          "choiceLex": ["bed", "desk", "pencil-case", "wardrobe", "pencil", "shoes"],
+          "explanation": [
+            "Inspect 대, not 침. The last syllable of 침대 has no 받침.",
+            "The other words have a consonant at the bottom of the last syllable."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "subject.consonant",
+      "pool": "subject-markers",
+      "items": {
+        "sg401": {
+          "data": [
+            "book",
+            "책(   ) 어디에 있어요?",
+            "책 ends with ==ㄱ==.\n> 책++이++ 어디에 있어요? - Where is the book?"
+          ],
+          "presentation": {"units": ["location.static"]},
+          "feedback": {"units": ["lex:book", "lex:where", "lex:be-located"]}
+        },
+        "sg402": {
+          "data": [
+            "name",
+            "이름(   ) 뭐예요?",
+            "이름 ends with ==ㅁ==.\n> 이름++이++ 뭐예요? - What is your name?"
+          ],
+          "feedback": {"units": ["lex:name", "lex:what"]}
+        },
+        "sg403": {
+          "data": [
+            "student",
+            "학생(   ) 운동해요.",
+            "학생 ends with ==ㅇ==.\n> 학생++이++ 운동해요. - A student exercises."
+          ],
+          "feedback": {"units": ["lex:student", "lex:exercise"]}
+        },
+        "sg404": {
+          "data": [
+            "pencil",
+            "필통에 연필(   ) 없어요.",
+            [
+              "필통에 gives the location. The subject 연필 ends with ==ㄹ==.",
+              "\n> 필통에 연필++이++ 없어요.",
+              "\nThere is no pencil in the pencil case."
+            ]
+          ],
+          "presentation": {"units": ["location.static"]},
+          "feedback": {"units": ["lex:pencil", "lex:pencil-case", "lex:not-located"]}
+        },
+        "sg405": {
+          "data": [
+            "kevin",
+            "케빈(   ) 책을 읽어요.",
+            [
+              "Here the name itself precedes the blank. 빈 ends with ==ㄴ==.",
+              "\n> 케빈++이++ 책을 읽어요. - Kevin is reading a book."
+            ]
+          ],
+          "presentation": {"units": ["object.consonant"]},
+          "feedback": {"units": ["lex:book", "lex:read"]}
+        }
+      }
+    },
+    {
+      "rule": "subject.vowel",
+      "pool": "subject-markers",
+      "items": {
+        "sg406": {
+          "data": [
+            "chair",
+            "의자(   ) 어디에 있어요?",
+            "자 ends in a vowel.\n> 의자++가++ 어디에 있어요? - Where is the chair?"
+          ],
+          "presentation": {"units": ["location.static"]},
+          "feedback": {"units": ["lex:chair", "lex:where", "lex:be-located"]}
+        },
+        "sg407": {
+          "data": [
+            "friend",
+            "친구(   ) 숙제해요.",
+            [
+              "구 has no written final consonant.",
+              "\n> 친구++가++ 숙제해요. - A friend is doing homework."
+            ]
+          ],
+          "feedback": {"units": ["lex:friend", "lex:homework"]}
+        },
+        "sg408": {
+          "data": [
+            "here",
+            "여기(   ) 학교예요.",
+            "기 ends in a vowel.\n> 여기++가++ 학교예요. - This is the school."
+          ],
+          "presentation": {"units": ["identity.vowel"]},
+          "feedback": {"units": ["lex:school"]}
+        },
+        "sg409": {
+          "data": [
+            "clock",
+            "방에 시계(   ) 없어요.",
+            [
+              "계 has no final consonant. Absence does not change the particle.",
+              "\n> 방에 시계++가++ 없어요. - There is no clock in the room."
+            ]
+          ],
+          "presentation": {"units": ["location.static"]},
+          "feedback": {"units": ["lex:room", "lex:clock", "lex:not-located"]}
+        },
+        "sg410": {
+          "data": [
+            "kevin-title",
+            "케빈 씨(   ) 책을 읽어요.",
+            [
+              "The particle follows 씨, not 빈. The title ends in a vowel.",
+              "\n> 케빈 씨++가++ 책을 읽어요. - Kevin is reading a book."
+            ]
+          ],
+          "presentation": {"units": ["object.consonant"]},
+          "feedback": {"units": ["lex:name-title", "lex:book", "lex:read"]}
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "grammar",
+      "exam": "particles-identity",
+      "requires": ["subject.consonant", "subject.vowel"],
+      "items": {
+        "sg411": {
+          "prompt": [
+            "Choose both subject particles.",
+            "\n책상(   ) 있어요. 의자(   ) 없어요."
+          ],
+          "choices": ["이 / 가", "가 / 이", "이 / 이", "가 / 가"],
+          "coverage": ["subject-particles", "existence"],
+          "feedback": {
+            "units": ["subject.consonant", "subject.vowel", "lex:desk", "lex:chair"]
+          },
+          "explanation": [
+            "책상 ends with ㅇ. 의자 ends in a vowel.",
+            "\n> 책상++이++ 있어요. 의자++가++ 없어요.",
+            "\nThere is a desk. There is no chair."
+          ]
+        },
+        "sg412": {
+          "prompt": [
+            "Mark the person as the subject and the book as the object.",
+            "\n친구(   ) 책(   ) 읽어요."
+          ],
+          "choices": ["가 / 을", "이 / 을", "가 / 를", "를 / 이", "가 / 이"],
+          "contrasts": ["이 / 을", "가 / 를"],
+          "requires": ["object.consonant"],
+          "coverage": ["subject-particles", "object-particles"],
+          "feedback": {"units": ["subject.vowel", "object.consonant"]},
+          "explanation": [
+            "The friend does the reading. The book is what the friend reads.",
+            "\n> 친구++가++ 책++을++ 읽어요. - A friend reads a book."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "location.static",
+      "pool": "place-markers",
+      "items": {
+        "lo401": {
+          "data": [
+            "library",
+            "저는 지금 도서관(   ) 있어요.",
+            "> 저는 지금 도서관++에++ 있어요. - I am at the library now."
+          ],
+          "feedback": {"units": ["lex:library", "lex:now"]}
+        },
+        "lo402": {
+          "data": [
+            "desk-top",
+            "책상 위(   ) 책이 있어요.",
+            [
+              "The whole location is 책상 위.",
+              "\n> 책상 위++에++ 책이 있어요. - There is a book on the desk."
+            ]
+          ],
+          "presentation": {"units": ["subject.consonant"]},
+          "feedback": {"units": ["lex:above", "lex:desk", "lex:book"]}
+        },
+        "lo403": {
+          "data": [
+            "bag-inside",
+            "가방 안(   ) 필통이 없어요.",
+            [
+              "The location marker follows 안 even when the object is absent.",
+              "\n> 가방 안++에++ 필통이 없어요.",
+              "\nThere is no pencil case inside the bag."
+            ]
+          ],
+          "presentation": {"units": ["subject.consonant"]},
+          "feedback": {"units": ["lex:bag", "lex:inside", "lex:pencil-case"]}
+        },
+        "lo404": {
+          "data": [
+            "dormitory",
+            "친구가 기숙사(   ) 있어요.",
+            [
+              "There is no movement or activity here.",
+              "\n> 친구가 기숙사++에++ 있어요. - My friend is at the dormitory."
+            ]
+          ],
+          "presentation": {"units": ["subject.vowel"]},
+          "feedback": {"units": ["lex:friend", "lex:dormitory"]}
+        }
+      }
+    },
+    {
+      "rule": "location.destination",
+      "pool": "place-markers",
+      "items": {
+        "lo405": {
+          "data": [
+            "dormitory-after-class",
+            "친구가 기숙사(   ) 가요.",
+            "> 친구가 기숙사++에++ 가요. - My friend goes to the dormitory."
+          ],
+          "presentation": {"units": ["subject.vowel"]},
+          "feedback": {"units": ["lex:friend", "lex:dormitory", "lex:go"]}
+        },
+        "lo406": {
+          "data": [
+            "bookstore-come",
+            "요시 씨가 서점(   ) 와요.",
+            "> 요시 씨가 서점++에++ 와요. - Yoshi comes to the bookstore."
+          ],
+          "prompt": "Mark where Yoshi is coming to: 요시 씨가 서점(   ) 와요.",
+          "presentation": {"units": ["subject.vowel"]},
+          "feedback": {"units": ["lex:bookstore", "lex:come"]}
+        }
+      }
+    },
+    {
+      "rule": "location.action",
+      "pool": "place-markers",
+      "items": {
+        "lo407": {
+          "data": [
+            "dormitory-reading",
+            "친구가 기숙사(   ) 책을 읽어요.",
+            [
+              "> 친구가 기숙사++에서++ 책을 읽어요.",
+              "\nMy friend reads a book at the dormitory."
+            ]
+          ],
+          "prompt": "Mark where the reading happens: 친구가 기숙사(   ) 책을 읽어요.",
+          "presentation": {"units": ["subject.vowel", "object.consonant"]},
+          "feedback": {"units": ["lex:dormitory", "lex:book", "lex:read"]}
+        },
+        "lo408": {
+          "data": [
+            "campus-photograph",
+            "한학촌(   ) 사진을 찍어요.",
+            "> 한학촌++에서++ 사진을 찍어요. - I take photos at Hanhakchon."
+          ],
+          "prompt": "Mark where the photos are taken: 한학촌(   ) 사진을 찍어요.",
+          "presentation": {"units": ["object.consonant"]},
+          "feedback": {"units": ["lex:hanhakchon", "lex:take-photo", "lex:photo"]}
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "grammar",
+      "exam": "particles-identity",
+      "items": {
+        "lo409": {
+          "target": "location.static",
+          "example": "location:bookstore:state-and-action",
+          "prompt": [
+            "Mark where I am, then where I buy a book.",
+            "\n저는 서점(   ) 있어요. 서점(   ) 책을 사요."
+          ],
+          "choices": ["에 / 에서", "에서 / 에", "에 / 에", "에서 / 에서"],
+          "requires": ["location.action"],
+          "feedback": {"units": ["location.action", "lex:bookstore", "lex:buy"]},
+          "explanation": [
+            "Being somewhere and doing something there use different markers.",
+            "\n> 저는 서점++에++ 있어요. - I am at the bookstore.",
+            "\n> 서점++에서++ 책을 사요. - I buy a book at the bookstore."
+          ]
+        },
+        "lo410": {
+          "prompt": [
+            "Mark the destination, current location and activity location in order.",
+            "\n학교(   ) 가요. 지금 학교(   ) 있어요. 학교(   ) 공부해요."
+          ],
+          "choices": [
+            "에 / 에 / 에서", "에 / 에서 / 에", "에서 / 에 / 에서",
+            "에 / 에 / 에", "에서 / 에서 / 에"
+          ],
+          "contrasts": ["에 / 에서 / 에", "에 / 에 / 에"],
+          "requires": ["location.destination", "location.static", "location.action"],
+          "coverage": ["location-particles", "three-location-roles"],
+          "feedback": {
+            "units": ["location.destination", "location.static", "location.action"]
+          },
+          "explanation": [
+            "> 학교++에++ 가요. - I go to school.",
+            "\n> 지금 학교++에++ 있어요. - I am at school now.",
+            "\n> 학교++에서++ 공부해요. - I study at school."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "location.position",
+      "category": "places",
+      "items": {
+        "pn401": {
+          "prompt": "가방이 책상 아래에 있어요.\nWhere is the bag?",
+          "choices": [
+            "Under the desk", "On the desk", "Inside the desk",
+            "Behind the desk", "Next to the desk"
+          ],
+          "contrasts": ["On the desk"],
+          "requires": ["lex:below", "lex:bag"],
+          "feedback": {"units": ["lex:below", "lex:bag"]},
+          "explanation": "> 책상 ==아래에== - under the desk"
+        },
+        "pn402": {
+          "prompt": "침대 옆에 의자가 있어요.\nWhich object is beside the bed?",
+          "choices": ["의자", "침대", "책상", "옷장", "냉장고"],
+          "choiceLex": ["chair", "bed", "desk", "wardrobe", "fridge"],
+          "contrasts": ["침대"],
+          "requires": ["lex:beside", "lex:chair", "lex:bed"],
+          "presentation": {"units": ["subject.vowel"]},
+          "feedback": {"units": ["lex:beside", "lex:bed"]},
+          "explanation": [
+            "침대 옆에 gives the location. 의자가 identifies the object there.",
+            "\n> 침대 옆에 ==의자가== 있어요. - A chair is beside the bed."
+          ]
+        },
+        "pn403": {
+          "prompt": [
+            "The pencil is inside the pencil case.",
+            "\n연필이 필통 (   )에 있어요."
+          ],
+          "choices": ["안", "밖", "옆", "위", "뒤", "앞"],
+          "choiceLex": ["inside", "outside", "beside", "above", "behind", "in-front"],
+          "contrasts": ["밖"],
+          "requires": ["lex:inside", "lex:pencil-case"],
+          "feedback": {"units": ["lex:pencil", "lex:pencil-case"]},
+          "explanation": "> 연필이 필통 ++안++에 있어요."
+        },
+        "pn404": {
+          "prompt": "Which phrase means \"in front of the wardrobe\"?",
+          "choices": ["옷장 앞에", "옷장 뒤에", "옷장 안에", "옷장 옆에", "옷장 위에"],
+          "choiceGloss": [
+            "In front of the wardrobe", "Behind the wardrobe",
+            "Inside the wardrobe", "Beside the wardrobe", "On top of the wardrobe"
+          ],
+          "contrasts": ["옷장 뒤에"],
+          "requires": ["lex:in-front", "lex:wardrobe"],
+          "feedback": {"units": ["lex:in-front", "lex:behind", "lex:wardrobe"]},
+          "explanation": "앞 is the front. 뒤 is the back."
+        },
+        "pn405": {
+          "prompt": [
+            "From the same viewpoint, the bag is left of the desk.",
+            "Where is the desk relative to the bag?",
+            "\n책상이 가방 (   )에 있어요."
+          ],
+          "choices": ["오른쪽", "왼쪽", "앞", "뒤", "위"],
+          "choiceLex": ["right", "left", "in-front", "behind", "above"],
+          "contrasts": ["왼쪽"],
+          "requires": ["lex:left", "lex:right"],
+          "feedback": {"units": ["lex:bag", "lex:left", "lex:right"]},
+          "explanation": [
+            "Swap the reference object and reverse the direction.",
+            "\n> 가방이 책상 ==왼쪽에== 있어요.",
+            "\n> 책상이 가방 ++오른쪽에++ 있어요."
+          ]
+        },
+        "pn406": {
+          "prompt": [
+            "은행이 서점 오른쪽에 있어요.",
+            "\nFrom the same viewpoint, which side of the bank is the bookstore on?"
+          ],
+          "choices": ["The left", "The right", "The front", "The back"],
+          "requires": ["lex:bank", "lex:bookstore", "lex:right", "lex:left"],
+          "feedback": {
+            "units": ["lex:bank", "lex:bookstore", "lex:right", "lex:left"]
+          },
+          "explanation": [
+            "The bank is to the right of the bookstore. Reverse the reference pair.",
+            "\n> 서점이 은행 ++왼쪽에++ 있어요."
+          ]
+        },
+        "pn407": {
+          "prompt": "Where is the umbrella?\n우산이 방 밖에 있어요.",
+          "choices": [
+            "Outside the room", "Inside the room", "On the bed",
+            "Under the desk", "Inside the wardrobe"
+          ],
+          "contrasts": ["Inside the room"],
+          "requires": ["lex:outside", "lex:room", "lex:umbrella"],
+          "feedback": {
+            "units": ["lex:outside", "lex:inside", "lex:room", "lex:umbrella"]
+          },
+          "explanation": [
+            "> 방 ==밖에== - outside the room",
+            "\n방 안에 means inside the room."
+          ]
+        },
+        "pn408": {
+          "prompt": "Which sentence puts the eraser behind the pencil case?",
+          "choices": [
+            "지우개가 필통 뒤에 있어요.",
+            "필통이 지우개 뒤에 있어요.",
+            "지우개가 필통 안에 있어요.",
+            "지우개가 필통 위에 있어요."
+          ],
+          "choiceGloss": [
+            "The eraser is behind the pencil case.",
+            "The pencil case is behind the eraser.",
+            "The eraser is inside the pencil case.",
+            "The eraser is on the pencil case."
+          ],
+          "requires": ["lex:eraser", "lex:pencil-case", "lex:behind"],
+          "feedback": {"units": ["lex:eraser", "lex:pencil-case", "lex:behind"]},
+          "explanation": [
+            "The object being located is 지우개가.",
+            "The reference object immediately before 뒤 is 필통."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "location.floor",
+      "category": "places",
+      "exam": "numbers",
+      "items": {
+        "fl401": {
+          "prompt": "How do you read 3층 when it means floor number 3?",
+          "choices": ["삼 층", "세 층", "사 층", "이 층", "오 층"],
+          "choiceGloss": [
+            "Floor 3", "Three floors in quantity", "Floor 4", "Floor 2", "Floor 5"
+          ],
+          "contrasts": ["세 층"],
+          "requires": ["lex:sino-3"],
+          "feedback": {"units": ["lex:sino-3", "lex:native-3"]},
+          "explanation": [
+            "삼 층 identifies floor 3. 세 층 counts three floors.",
+            "Both phrases are possible, but they answer different questions."
+          ]
+        },
+        "fl402": {
+          "prompt": "The bank is on floor 1. Complete 은행이 (   )에 있어요.",
+          "choices": ["일 층", "한 층", "이 층", "사 층", "십 층"],
+          "choiceGloss": [
+            "Floor 1", "One floor in quantity", "Floor 2", "Floor 4", "Floor 10"
+          ],
+          "contrasts": ["한 층"],
+          "requires": ["lex:sino-1", "lex:bank"],
+          "feedback": {"units": ["lex:sino-1", "lex:native-1", "location.static"]},
+          "explanation": "> 은행이 ++일 층++에 있어요. - The bank is on floor 1."
+        },
+        "fl403": {
+          "prompt": "영화관이 오 층에 있어요.\nWhich floor should you go to?",
+          "choices": ["5F", "4F", "6F", "8F", "10F"],
+          "requires": ["lex:sino-5", "lex:cinema"],
+          "feedback": {"units": ["lex:sino-5", "lex:cinema"]},
+          "explanation": "> ==오 층에== - on floor 5"
+        },
+        "fl404": {
+          "prompt": [
+            "The cafeteria is on 2F and the bookstore is on 4F.",
+            "\n서점이 몇 층에 있어요?"
+          ],
+          "choices": [
+            "사 층에 있어요.", "이 층에 있어요.", "삼 층에 있어요.",
+            "오 층에 있어요.", "일 층에 있어요."
+          ],
+          "choiceGloss": [
+            "It is on floor 4.", "It is on floor 2.", "It is on floor 3.",
+            "It is on floor 5.", "It is on floor 1."
+          ],
+          "contrasts": ["이 층에 있어요."],
+          "requires": ["lex:bookstore", "lex:sino-4"],
+          "feedback": {
+            "units": ["lex:bookstore", "lex:sino-4", "lex:sino-2", "location.static"]
+          },
+          "explanation": "서점 is the bookstore. Its floor number is 사, not 이."
+        },
+        "fl405": {
+          "prompt": "How do you say floor 10, rather than floor 1?",
+          "choices": ["십 층", "일 층", "칠 층", "열 층", "팔 층"],
+          "choiceGloss": [
+            "Floor 10", "Floor 1", "Floor 7", "Ten floors in quantity", "Floor 8"
+          ],
+          "contrasts": ["일 층", "열 층"],
+          "requires": ["lex:sino-10"],
+          "feedback": {"units": ["lex:sino-10", "lex:native-10"]},
+          "explanation": "십 is Sino-Korean ten. 열 is native Korean ten."
+        },
+        "fl406": {
+          "prompt": [
+            "화장실이 이 층하고 삼 층에 있어요.",
+            "\nWhich floors have restrooms?"
+          ],
+          "choices": ["2 and 3", "1 and 3", "2 and 4", "3 and 4", "1 and 2"],
+          "requires": ["lex:restroom", "join.nouns"],
+          "presentation": {"units": ["join.nouns", "location.static"]},
+          "feedback": {"units": ["lex:sino-2", "lex:sino-3", "lex:restroom"]},
+          "explanation": [
+            "> ==이 층==++하고++ ==삼 층==에 있어요.",
+            "\n하고 joins floor 2 and floor 3."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "location.presence",
+      "category": "grammar",
+      "exam": "contextual-application",
+      "items": {
+        "ex401": {
+          "prompt": "책상 위에 컴퓨터가 없어요.\nWhat does the sentence tell you?",
+          "choices": [
+            "There is no computer on the desk.",
+            "There is a computer on the desk.",
+            "There is no desk in the room.",
+            "The computer is under the desk."
+          ],
+          "requires": ["lex:computer", "lex:desk", "lex:above"],
+          "presentation": {"units": ["location.static", "subject.vowel"]},
+          "feedback": {"units": ["lex:above", "lex:computer", "lex:desk"]},
+          "explanation": [
+            "The sentence rules out one location.",
+            "It does not tell you where the computer actually is."
+          ]
+        },
+        "ex402": {
+          "prompt": [
+            "The bag contains a book but no pencil.",
+            "\n가방 안에 연필이 있어요?"
+          ],
+          "choices": [
+            "아니요, 연필이 없어요.",
+            "네, 연필이 있어요.",
+            "아니요, 책이 없어요.",
+            "네, 연필하고 책이 있어요."
+          ],
+          "choiceGloss": [
+            "No, there is no pencil.",
+            "Yes, there is a pencil.",
+            "No, there is no book.",
+            "Yes, there is a pencil and a book."
+          ],
+          "requires": ["lex:pencil", "lex:bag"],
+          "presentation": {"units": ["location.static", "subject.consonant"]},
+          "choiceRefs": {
+            "네, 연필하고 책이 있어요.": {"presentation": {"units": ["join.nouns"]}}
+          },
+          "feedback": {"units": ["lex:pencil", "lex:inside", "lex:book"]},
+          "explanation": "The question is about 연필, not 책. The pencil is absent."
+        },
+        "ex403": {
+          "prompt": [
+            "A clock is beside the bed. Answer the question about that location.",
+            "\n침대 옆에 시계가 있어요?"
+          ],
+          "choices": [
+            "네, 침대 옆에 있어요.",
+            "아니요, 침대 옆에 없어요.",
+            "아니요, 시계가 없어요.",
+            "네, 침대 위에 있어요."
+          ],
+          "choiceGloss": [
+            "Yes, it is beside the bed.",
+            "No, it is not beside the bed.",
+            "No, there is no clock.",
+            "Yes, it is on the bed."
+          ],
+          "requires": ["lex:bed", "lex:beside", "lex:clock"],
+          "presentation": {"units": ["location.static", "subject.vowel"]},
+          "feedback": {"units": ["lex:beside", "lex:bed", "lex:clock"]},
+          "explanation": "Confirm both the clock's presence and its position, 옆에."
+        },
+        "ex404": {
+          "prompt": [
+            "Which sentence says that the chair is not in the room?",
+            "It need not say where the chair is instead."
+          ],
+          "choices": [
+            "방에 의자가 없어요.",
+            "방에 의자가 있어요.",
+            "의자 위에 책이 없어요.",
+            "방에 책상이 없어요."
+          ],
+          "choiceGloss": [
+            "There is no chair in the room.",
+            "There is a chair in the room.",
+            "There is no book on the chair.",
+            "There is no desk in the room."
+          ],
+          "requires": ["lex:chair", "lex:room"],
+          "feedback": {
+            "units": ["lex:chair", "lex:room", "subject.vowel", "location.static"]
+          },
+          "explanation": "방에 is the location. 의자가 is the thing that is absent."
+        },
+        "ex405": {
+          "prompt": [
+            "책상 위에 책이 있어요. 가방은 없어요.",
+            "\nWhat is on the desk according to these sentences?"
+          ],
+          "choices": [
+            "A book but no bag", "A bag but no book",
+            "Both a book and a bag", "Neither a book nor a bag"
+          ],
+          "requires": ["lex:book", "lex:bag"],
+          "presentation": {"units": ["location.static", "topic.consonant"]},
+          "feedback": {"units": ["lex:book", "lex:bag"]},
+          "explanation": [
+            "The second statement keeps the same location but changes the object.",
+            "\n> 책이 ==있어요==. 가방은 ==없어요==."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "join.nouns",
+      "pool": "noun-links",
+      "items": {
+        "jn401": {
+          "data": [
+            "desk-chair",
+            "책상(   ) 의자가 있어요.",
+            "> 책상++하고++ 의자가 있어요. - There is a desk and a chair."
+          ],
+          "presentation": {"units": ["subject.vowel"]},
+          "feedback": {"units": ["lex:desk", "lex:chair"]}
+        },
+        "jn402": {
+          "data": [
+            "pencil-eraser",
+            "연필(   ) 지우개가 어디에 있어요?",
+            [
+              "> 연필++하고++ 지우개가 어디에 있어요?",
+              "\nWhere are the pencil and the eraser?"
+            ]
+          ],
+          "presentation": {"units": ["subject.vowel", "location.static"]},
+          "feedback": {"units": ["lex:pencil", "lex:eraser"]}
+        },
+        "jn403": {
+          "data": [
+            "bread-milk",
+            "냉장고 안에 빵(   ) 우유가 있어요.",
+            [
+              "> 냉장고 안에 빵++하고++ 우유가 있어요.",
+              "\nThere is bread and milk in the refrigerator."
+            ]
+          ],
+          "presentation": {"units": ["subject.vowel", "location.static"]},
+          "feedback": {"units": ["lex:fridge", "lex:bread", "lex:milk"]}
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "grammar",
+      "exam": "particles-identity",
+      "items": {
+        "jn404": {
+          "target": "join.nouns",
+          "example": "join:bed-wardrobe-subject",
+          "prompt": [
+            "Join the nouns with \"and\", then mark the pair as the subject.",
+            "\n방에 침대(   ) 옷장(   ) 있어요."
+          ],
+          "choices": ["하고 / 이", "하고 / 가", "이 / 하고", "가 / 하고"],
+          "requires": ["subject.consonant"],
+          "presentation": {"units": ["location.static"]},
+          "feedback": {"units": ["subject.consonant", "lex:bed", "lex:wardrobe"]},
+          "explanation": [
+            "하고 follows 침대. 옷장 ends with ㅇ, so the pair takes 이.",
+            "\n> 방에 침대++하고++ 옷장++이++ 있어요.",
+            "\nThere is a bed and a wardrobe in the room."
+          ]
+        },
+        "jn405": {
+          "target": "join.nouns",
+          "example": "join:desk-contents:interpretation",
+          "prompt": [
+            "책상 위에 연필하고 지우개가 있어요.",
+            "\nWhich two items does 하고 join?"
+          ],
+          "choices": [
+            "The pencil and the eraser",
+            "The desk and the pencil",
+            "The desk and the eraser",
+            "The pencil and the pencil case"
+          ],
+          "requires": ["lex:desk", "lex:pencil", "lex:eraser"],
+          "presentation": {"units": ["location.static", "subject.vowel"]},
+          "feedback": {"units": ["lex:desk", "lex:pencil", "lex:eraser"]},
+          "explanation": [
+            "책상 위에 gives the location, not the first item in the pair.",
+            "\n> 책상 위에 ==연필==++하고++ ==지우개==가 있어요.",
+            "\nA pencil and an eraser are on the desk."
+          ]
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "reading",
+      "kind": "reading",
+      "presentation": {"units": ["location.static"]},
+      "items": {
+        "rr401": {
+          "passage": "room-fourth-floor",
+          "prompt": "친구 방이 몇 층에 있어요?",
+          "choices": ["4층", "1층", "2층", "3층", "5층"],
+          "requires": ["lex:room", "location.floor"],
+          "coverage": ["reading:floor"],
+          "presentation": {"units": ["join.nouns"]},
+          "feedback": {"units": ["lex:room", "lex:dormitory", "lex:sino-4"]},
+          "explanation": [
+            "> 친구 방은 ==4층에== 있어요.",
+            "\nThe friend's room is on the fourth floor of the dormitory."
+          ]
+        },
+        "rr402": {
+          "passage": "room-fourth-floor",
+          "prompt": "Which description agrees with both object locations?",
+          "choices": [
+            "The laptop is on the desk and the bag is underneath it.",
+            "The bag is on the desk and the laptop is underneath it.",
+            "The laptop is on the bed and the bag is under the desk.",
+            "Both the bag and the laptop are on the desk."
+          ],
+          "requires": ["location.position", "lex:laptop", "lex:bag"],
+          "coverage": ["reading:two-positions"],
+          "presentation": {"units": ["join.nouns"]},
+          "feedback": {
+            "units": ["lex:laptop", "lex:bag", "lex:above", "lex:below"]
+          },
+          "explanation": [
+            "> 책상 ==위에== 노트북이 있어요. - The laptop is on the desk.",
+            "\n> 가방은 책상 ==아래에== 있어요. - The bag is under the desk."
+          ]
+        },
+        "rr403": {
+          "passage": "campus-neighbours",
+          "prompt": "Where is Yoshi now?",
+          "choices": ["커피숍", "서점", "도서관", "한학촌", "어학당"],
+          "choiceLex": [
+            "coffee-shop", "bookstore", "library", "hanhakchon", "language-institute"
+          ],
+          "contrasts": ["도서관", "서점"],
+          "requires": ["lex:coffee-shop", "location.static"],
+          "coverage": ["reading:person-location"],
+          "feedback": {"units": ["lex:library"]},
+          "explanation": [
+            "> 요시 씨는 ==커피숍에== 있어요. - Yoshi is at the coffee shop.",
+            "\nThe speaker, not Yoshi, is at the library."
+          ]
+        },
+        "rr404": {
+          "passage": "campus-neighbours",
+          "prompt": "Which pair of places does the passage put next to each other?",
+          "choices": [
+            "The bookstore and coffee shop",
+            "The library and bookstore",
+            "The coffee shop and Hanhakchon",
+            "The library and coffee shop"
+          ],
+          "requires": ["lex:beside", "lex:bookstore", "lex:coffee-shop"],
+          "coverage": ["reading:neighbouring-places"],
+          "feedback": {"units": ["lex:beside", "lex:bookstore", "lex:coffee-shop"]},
+          "explanation": [
+            "> 커피숍은 서점 ==옆에== 있어요.",
+            "\nThe coffee shop is next to the bookstore."
+          ]
+        },
+        "rr405": {
+          "passage": "two-pencil-cases",
+          "prompt": "Which item is explicitly present in both pencil cases?",
+          "choices": ["연필", "지우개", "시계", "컵", "휴대전화"],
+          "choiceLex": ["pencil", "eraser", "clock", "cup", "mobile-phone"],
+          "contrasts": ["지우개"],
+          "requires": ["lex:pencil-case", "join.nouns", "location.presence"],
+          "coverage": ["reading:shared-objects"],
+          "presentation": {"units": ["join.nouns"]},
+          "feedback": {"units": ["lex:pencil-case", "lex:my-humble", "lex:eraser"]},
+          "explanation": [
+            "The first case has a pencil and an eraser.",
+            "The friend's case also has a pencil, but no eraser."
+          ]
+        },
+        "rr406": {
+          "passage": "two-pencil-cases",
+          "prompt": "Which statement about the eraser is supported?",
+          "choices": [
+            "The speaker's case has one, but the friend's case does not.",
+            "The friend's case has one, but the speaker's case does not.",
+            "Both cases have erasers.",
+            "Neither case has an eraser."
+          ],
+          "requires": ["lex:eraser", "lex:my-humble", "location.presence"],
+          "coverage": ["reading:contrasting-presence"],
+          "presentation": {"units": ["join.nouns"]},
+          "feedback": {"units": ["lex:eraser", "lex:friend", "lex:my-humble"]},
+          "explanation": [
+            "제 필통 is the speaker's pencil case.",
+            "지우개는 없어요 refers to the friend's case in the preceding sentence."
+          ]
+        }
+      }
+    }
+  ]
+}

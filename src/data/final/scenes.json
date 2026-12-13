@@ -1,0 +1,563 @@
+{
+  "amounts": [
+    ["kr701", 3500, 35000, 5300, 3005, 3050],
+    ["kr702", 4100, 4010, 4001, 41000, 1400],
+    ["kr703", 6200, 2600, 62000, 6020, 6002],
+    ["kr704", 15000, 1500, 10500, 50000, 150000],
+    ["kr705", 34000, 43000, 3400, 30400, 30004],
+    ["kr706", 51000, 15000, 50100, 5100, 50010],
+    ["kr707", 87000, 78000, 8700, 80700, 80070],
+    ["kr708", 101000, 110000, 100100, 11000, 100010],
+    ["kr709", 194000, 149000, 190400, 19400, 109400],
+    ["kr710", 608000, 680000, 60800, 600800, 68000],
+    ["kw701", 2000, 20000, 200, 3000, 5000],
+    ["kw702", 5000, 50000, 500, 4000, 1000],
+    ["kw703", 10000, 1000, 100000, 50000, 20000],
+    ["kw704", 15000, 50000, 10500, 1500, 10000],
+    ["kw705", 30000, 3000, 300000, 13000, 40000],
+    ["kw706", 43000, 34000, 40000, 4300, 40300],
+    ["kw707", 78000, 87000, 70800, 7800, 80000],
+    ["kw708", 250000, 520000, 25000, 205000, 200000],
+    ["kw709", 750000, 75000, 570000, 705000, 700000],
+    ["kw710", 1000000, 100000, 10000000, 10000, 50000]
+  ],
+  "positions": [
+    ["sp401", "가방", "책상", "left", false],
+    ["sp402", "의자", "침대", "right", false],
+    ["sp403", "시계", "책상", "above", false],
+    ["sp404", "연필", "책상", "below", false],
+    ["sp405", "지우개", "필통", "inside", false],
+    ["sp406", "책", "가방", "outside", false],
+    ["sp407", "의자", "책상", "in-front", false],
+    ["sp408", "우산", "옷장", "behind", false],
+    ["sp409", "필통", "책", "left", true],
+    ["sp410", "노트북", "시계", "right", true],
+    ["sp411", "시계", "침대", "above", true],
+    ["sp412", "가방", "의자", "below", true],
+    ["sp413", "우산", "책상", "in-front", true],
+    ["sp414", "가방", "의자", "behind", true]
+  ],
+  "directories": [
+    ["fd401", "영화관", ["신발 가게", "옷 가게", "가구점", "커피숍", "영화관"]],
+    ["fd402", "서점", ["은행", "서점", "식당", "병원", "커피숍"]],
+    ["fd403", "은행", ["은행", "가구점", "서점", "식당", "영화관"]],
+    ["fd404", "화장실", ["매점", "교실", "화장실", "도서관", "어학당"]],
+    ["fd405", "커피숍", ["식당", "서점", "은행", "커피숍", "병원"]],
+    ["fd406", "도서관", ["매점", "은행", "어학당", "교실", "식당", "도서관"]]
+  ],
+  "receipts": [
+    ["rc701", "total", [
+      ["치약", 1, 2000],
+      ["비누", 2, 1500],
+      ["아이스크림", 2, 1500]
+    ]],
+    ["rc702", "price", [
+      ["커피", 2, 4100],
+      ["케이크", 1, 3500]
+    ]],
+    ["rc703", "quantity", [
+      ["수건", 3, 2000],
+      ["칫솔", 2, 1000],
+      ["치약", 1, 1500]
+    ]],
+    ["rc704", "quantity", [
+      ["사과", 4, 800],
+      ["바나나", 2, 1000],
+      ["수박", 1, 8000]
+    ]],
+    ["rc705", "total", [
+      ["모자", 2, 25000],
+      ["티셔츠", 1, 30000]
+    ]],
+    ["rc706", "price", [
+      ["우유", 2, 1200],
+      ["과자", 3, 1500],
+      ["초콜릿", 1, 2000]
+    ]]
+  ],
+  "groups": [
+    {
+      "lesson": 6,
+      "template": "custom",
+      "category": "time",
+      "kind": "context",
+      "exam": "time",
+      "items": {
+        "ca601": {
+          "target": "time.question",
+          "stimulus": {
+            "type": "calendar",
+            "title": "This week",
+            "headings": [
+              "월요일", "화요일", "수요일", "목요일", "금요일", "토요일", "일요일"
+            ],
+            "rows": [
+              ["1", "2", "3", "4", "5", "6", "7"],
+              ["한국어", "", "병원", "한국어", "", "운동", "영화"]
+            ]
+          },
+          "prompt": "무슨 요일에 운동해요?",
+          "choices": ["토요일", "수요일", "일요일", "목요일", "월요일"],
+          "choiceLex": [
+            "saturday", "wednesday", "sunday", "thursday", "monday"
+          ],
+          "contrasts": ["일요일"],
+          "requires": ["lex:exercise-noun", "lex:day-of-week"],
+          "presentation": {"units": ["time.at"]},
+          "feedback": {"units": ["lex:exercise-noun", "lex:saturday", "lex:day-of-week"]},
+          "explanation": [
+            "무슨 요일 asks for a day of the week.",
+            "Find 운동, then read the heading of its column.",
+            "\n> ==토요일에== 운동해요. - I exercise on Saturday."
+          ]
+        },
+        "ca602": {
+          "target": "time.relative",
+          "stimulus": {
+            "type": "calendar",
+            "title": "오늘 = today",
+            "headings": [
+              "월요일", "화요일", "수요일", "목요일", "금요일", "토요일", "일요일"
+            ],
+            "rows": [
+              ["5", "6", "7", "8", "9", "10", "11"],
+              ["", "산", "", "오늘", "서점", "영화", ""]
+            ]
+          },
+          "prompt": "Which place or activity is scheduled for 모레?",
+          "choices": ["영화", "서점", "산", "운동", "학교"],
+          "choiceLex": ["movie", "bookstore", "mountain", "exercise-noun", "school"],
+          "contrasts": ["서점", "산"],
+          "requires": ["lex:day-after"],
+          "feedback": {"units": ["lex:day-after", "lex:thursday", "lex:saturday"]},
+          "explanation": [
+            "Today is Thursday the 8th. Move forward two columns to Saturday.",
+            "The entry on the 10th is 영화."
+          ]
+        },
+        "ca603": {
+          "target": "time.relative",
+          "stimulus": {
+            "type": "calendar",
+            "title": "오늘 = today",
+            "headings": [
+              "월요일", "화요일", "수요일", "목요일", "금요일", "토요일", "일요일"
+            ],
+            "rows": [
+              ["12", "13", "14", "15", "16", "17", "18"],
+              ["수업", "학교", "도서관", "서점", "오늘", "병원", "커피숍"]
+            ]
+          },
+          "prompt": "Where was the speaker scheduled to go 그저께?",
+          "choices": ["도서관", "학교", "서점", "병원", "커피숍"],
+          "choiceLex": ["library", "school", "bookstore", "hospital", "coffee-shop"],
+          "contrasts": ["서점", "커피숍"],
+          "requires": ["lex:day-before", "lex:library"],
+          "feedback": {"units": ["lex:day-before", "lex:friday", "lex:wednesday"]},
+          "explanation": [
+            "Go back two days from Friday, past Thursday's bookstore visit.",
+            "Wednesday's entry is 도서관."
+          ]
+        },
+        "ca604": {
+          "target": "time.at",
+          "stimulus": {
+            "type": "calendar",
+            "title": "Weekly activities",
+            "headings": [
+              "월요일", "화요일", "수요일", "목요일", "금요일", "토요일", "일요일"
+            ],
+            "rows": [
+              ["한국어 수업", "산", "도서관", "한국어 수업", "도서관", "쇼핑", "영화"]
+            ]
+          },
+          "prompt": [
+            "Choose the two class days, then the particle marking when class takes place.",
+            "\n(   )(   ) 한국어 수업이 있어요."
+          ],
+          "choices": [
+            "월요일하고 목요일 / 에",
+            "월요일하고 목요일 / 에서",
+            "수요일하고 금요일 / 에",
+            "화요일하고 목요일 / 에",
+            "수요일하고 금요일 / 에서"
+          ],
+          "choiceGloss": [
+            "Monday and Thursday, with the time marker",
+            "Correct days, but 에서 marks an action location here, not a time",
+            "Wednesday and Friday, the library days",
+            "Tuesday and Thursday, not both class days",
+            "The library days, with the wrong marker"
+          ],
+          "contrasts": ["월요일하고 목요일 / 에서", "수요일하고 금요일 / 에"],
+          "requires": ["lex:class", "join.nouns"],
+          "presentation": {"units": ["subject.consonant"]},
+          "feedback": {
+            "units": [
+              "lex:monday", "lex:thursday", "lex:class", "join.nouns", "location.action"
+            ]
+          },
+          "explanation": [
+            "Find both 한국어 수업 entries. Join the two days with 하고.",
+            "Attach the time marker 에 once, after the second day.",
+            "\n> 월요일하고 목요일++에++ 한국어 수업이 있어요.",
+            "\nI have Korean class on Monday and Thursday."
+          ]
+        },
+        "sc601": {
+          "target": "time.clock",
+          "evidence": "period",
+          "stimulus": {
+            "type": "schedule",
+            "title": "Today's schedule",
+            "headings": ["시간", "Activity"],
+            "rows": [
+              ["08:30", "학교"],
+              ["14:00", "친구"],
+              ["18:15", "저녁 식사"],
+              ["19:00", "한국어 수업"],
+              ["22:40", "집"]
+            ]
+          },
+          "prompt": "몇 시에 저녁을 먹어요?",
+          "choices": [
+            "오후 여섯 시 십오 분", "오전 여섯 시 십오 분", "오후 여섯 시 오십 분",
+            "오후 일곱 시", "오후 두 시"
+          ],
+          "choiceGloss": ["6:15 p.m.", "6:15 a.m.", "6:50 p.m.", "7 p.m.", "2 p.m."],
+          "contrasts": ["오전 여섯 시 십오 분", "오후 여섯 시 오십 분"],
+          "requires": ["lex:evening-meal"],
+          "presentation": {"units": ["time.at"]},
+          "feedback": {"units": ["lex:evening-meal", "lex:pm", "lex:native-6"]},
+          "explanation": [
+            "저녁 식사 is the evening meal. Its time is 18:15.",
+            "\n> ==오후 여섯 시 십오 분==에 저녁을 먹어요."
+          ]
+        },
+        "sc602": {
+          "target": "time.question",
+          "stimulus": {
+            "type": "schedule",
+            "title": "Yoshi's day",
+            "headings": ["시간", "Activity"],
+            "rows": [
+              ["09:00", "한국어 공부"],
+              ["13:00", "점심"],
+              ["15:00", "빨래"],
+              ["17:00", "숙제"]
+            ]
+          },
+          "prompt": [
+            "Find the activity at 15:00.",
+            "Which question asks specifically for the clock time of that activity?"
+          ],
+          "choices": [
+            "몇 시에 빨래해요?",
+            "무슨 요일에 빨래해요?",
+            "어디에서 빨래해요?",
+            "몇 시에 숙제해요?",
+            "몇 시에 점심을 먹어요?"
+          ],
+          "choiceGloss": [
+            "What time do you do laundry?",
+            "What day do you do laundry?",
+            "Where do you do laundry?",
+            "What time do you do homework?",
+            "What time do you eat lunch?"
+          ],
+          "contrasts": ["무슨 요일에 빨래해요?", "몇 시에 숙제해요?"],
+          "requires": ["lex:laundry", "lex:what-time"],
+          "choiceRefs": {
+            "어디에서 빨래해요?": {"presentation": {"units": ["location.action"]}}
+          },
+          "feedback": {
+            "units": ["lex:laundry", "lex:what-time", "lex:day-of-week", "time.at"]
+          },
+          "explanation": [
+            "The 15:00 entry is 빨래, laundry. 몇 시에 asks for the clock time.",
+            "\n> ++몇 시에++ 빨래해요? - What time do you do laundry?",
+            "\n무슨 요일에 asks for a day of the week instead."
+          ]
+        },
+        "sc603": {
+          "target": "time.clock",
+          "evidence": "period",
+          "stimulus": {
+            "type": "schedule",
+            "title": "Today's schedule",
+            "headings": ["시간", "Place"],
+            "rows": [
+              ["08:30", "커피숍"],
+              ["16:30", "도서관"],
+              ["18:15", "기숙사"],
+              ["20:30", "체육관"]
+            ]
+          },
+          "prompt": "Which place is scheduled for 오후 여덟 시 반?",
+          "choices": ["체육관", "도서관", "커피숍", "기숙사", "학교"],
+          "choiceLex": ["gym", "library", "coffee-shop", "dormitory", "school"],
+          "contrasts": ["커피숍", "도서관"],
+          "requires": ["lex:half-past", "lex:pm"],
+          "feedback": {
+            "units": ["lex:native-8", "lex:half-past", "lex:pm", "lex:gym", "lex:coffee-shop"]
+          },
+          "explanation": [
+            "여덟 시 반 is 8:30. 오후 means p.m., so look for 20:30, not 08:30.",
+            "The 20:30 entry is 체육관. The 08:30 entry is 커피숍."
+          ]
+        },
+        "sc604": {
+          "target": "suggest.reply",
+          "stimulus": {
+            "type": "schedule",
+            "title": "Plans",
+            "headings": ["요일", "시간", "Place"],
+            "rows": [
+              ["월요일", "10:30", "서점"],
+              ["목요일", "20:20", "체육관"],
+              ["화요일", "18:00", "공원"]
+            ]
+          },
+          "prompt": "When should you go to the bookstore?\n언제 서점에 갈까요?",
+          "choices": [
+            "월요일 오전 열 시 반에 가요.",
+            "월요일 오후 열 시 반에 가요.",
+            "목요일 오후 여덟 시 이십 분에 가요.",
+            "화요일 오후 여섯 시에 가요."
+          ],
+          "choiceGloss": [
+            "Monday at 10:30 a.m.", "Monday at 10:30 p.m.",
+            "Thursday at 8:20 p.m.", "Tuesday at 6 p.m."
+          ],
+          "requires": ["time.clock", "lex:bookstore"],
+          "presentation": {"units": ["suggest.vowel", "location.destination"]},
+          "feedback": {"units": ["lex:monday", "lex:am", "lex:half-past", "time.at"]},
+          "explanation": [
+            "The 서점 row gives Monday at 10:30. The time is before noon.",
+            "\n> 월요일 ++오전 열 시 반에++ 가요."
+          ]
+        }
+      }
+    },
+    {
+      "lesson": 5,
+      "template": "custom",
+      "category": "food",
+      "kind": "context",
+      "exam": "contextual-application",
+      "items": {
+        "mn501": {
+          "target": "request.order",
+          "stimulus": {
+            "type": "menu",
+            "title": "Lunch orders",
+            "headings": ["Customer", "식사", "음료"],
+            "rows": [
+              ["요시", "김밥", "콜라"],
+              ["제니퍼", "라면", "물"],
+              ["피에르", "비빔밥", "녹차"]
+            ]
+          },
+          "prompt": "How does Jennifer ask the server directly for one of each item in her row?",
+          "choices": [
+            "라면 하나하고 물 한 병 주세요.",
+            "라면 하나하고 물 한 병 있어요.",
+            "라면 하나하고 콜라 한 병 주세요.",
+            "비빔밥 하나하고 녹차 한 잔 주세요."
+          ],
+          "choiceGloss": [
+            "One ramyeon and a bottle of water, please.",
+            "There is one ramyeon and a bottle of water.",
+            "One ramyeon and a bottle of cola, please.",
+            "One bibimbap and a cup of green tea, please."
+          ],
+          "contrasts": ["라면 하나하고 물 한 병 있어요.", "라면 하나하고 콜라 한 병 주세요."],
+          "requires": ["join.nouns", "lex:ramyeon", "lex:water"],
+          "feedback": {
+            "units": [
+              "join.nouns", "lex:ramyeon", "lex:water", "lex:count-bottle", "lex:have"
+            ]
+          },
+          "explanation": [
+            "The row for 제니퍼 lists 라면 and 물. 있어요 says what is available. 주세요 asks the server for it.",
+            "\n> 라면 하나하고 물 한 병 ++주세요++."
+          ]
+        },
+        "mn502": {
+          "target": "request.order",
+          "stimulus": {
+            "type": "menu",
+            "title": "Available items",
+            "headings": ["식사", "음료"],
+            "rows": [
+              ["비빔밥", "녹차"],
+              ["만두", "콜라"],
+              ["돈가스", "커피"]
+            ]
+          },
+          "prompt": "Choose a direct request for one listed meal and one listed drink. You can mix and match across rows.",
+          "choices": [
+            "만두 하나하고 커피 한 잔 주세요.",
+            "라면 하나하고 커피 한 잔 주세요.",
+            "돈가스 하나하고 주스 한 잔 주세요.",
+            "만두 하나하고 커피 한 잔 있어요."
+          ],
+          "choiceGloss": [
+            "One order of dumplings and a coffee, please.",
+            "One ramyeon and a coffee, please.",
+            "One pork cutlet and a juice, please.",
+            "There is one order of dumplings and a coffee."
+          ],
+          "contrasts": ["만두 하나하고 커피 한 잔 있어요.", "라면 하나하고 커피 한 잔 주세요."],
+          "requires": ["lex:meal-noun", "lex:drinks-menu", "join.nouns"],
+          "feedback": {
+            "units": [
+              "lex:dumplings", "lex:coffee", "lex:meal-noun", "lex:drinks-menu",
+              "lex:have"
+            ]
+          },
+          "explanation": [
+            "만두 is under 식사. 커피 is under 음료.",
+            "Use 주세요 to ask for them. 있어요 only says they are available."
+          ]
+        },
+        "mn503": {
+          "target": "quantity.counter",
+          "stimulus": {
+            "type": "menu",
+            "title": "Order ticket",
+            "headings": ["Item", "Quantity", "Container"],
+            "rows": [
+              ["콜라", "2", "Bottles"],
+              ["커피", "3", "Cups"],
+              ["라면", "1", "Bowl"]
+            ]
+          },
+          "prompt": "Which pair of drink quantities matches this ticket?",
+          "choices": [
+            "콜라 두 병 / 커피 세 잔", "콜라 두 잔 / 커피 세 병",
+            "콜라 세 병 / 커피 두 잔", "콜라 한 병 / 커피 세 잔"
+          ],
+          "choiceGloss": [
+            "Two bottles of cola and three cups of coffee",
+            "Two glasses of cola and three bottles of coffee",
+            "Three bottles of cola and two cups of coffee",
+            "One bottle of cola and three cups of coffee"
+          ],
+          "requires": ["quantity.short", "lex:count-bottle", "lex:count-cup"],
+          "feedback": {"units": ["lex:count-bottle", "lex:count-cup", "quantity.short"]},
+          "explanation": [
+            "The first drink is bottled, the second is served in cups.",
+            "\n> 콜라 ++두 병++ / 커피 ++세 잔++"
+          ]
+        }
+      }
+    },
+    {
+      "lesson": 7,
+      "template": "custom",
+      "category": "money",
+      "kind": "context",
+      "exam": "shopping",
+      "items": {
+        "pr701": {
+          "target": "price.bundle",
+          "stimulus": {
+            "type": "prices",
+            "title": "Market offers",
+            "headings": ["Item", "Quantity", "Won per bundle"],
+            "rows": [
+              ["토마토", "5개", "2,000"],
+              ["사과", "5개", "4,000"],
+              ["수박", "1개", "8,000"],
+              ["오렌지", "5개", "4,500"]
+            ]
+          },
+          "prompt": "What is the total for one watermelon and five apples?",
+          "choices": [
+            "12,000 won", "28,000 won", "10,000 won", "12,500 won", "8,000 won"
+          ],
+          "contrasts": ["28,000 won", "12,500 won"],
+          "requires": ["lex:watermelon", "lex:apple"],
+          "feedback": {"units": ["lex:watermelon", "lex:apple", "lex:total"]},
+          "explanation": [
+            "The five apples are one bundle at 4,000 won.",
+            "Do not multiply that price by five.",
+            "\n> 8,000 + 4,000 = ++12,000++ won"
+          ]
+        },
+        "pr702": {
+          "target": "price.bundle",
+          "stimulus": {
+            "type": "prices",
+            "title": "Choose one listed offer",
+            "headings": ["Item", "Quantity", "Won per bundle"],
+            "rows": [
+              ["아이스크림", "1개", "1,500"],
+              ["아이스크림", "3개", "4,000"],
+              ["비누", "3개", "3,500"],
+              ["라면", "5개", "3,000"]
+            ]
+          },
+          "prompt": "아이스크림 세 개에 얼마예요?",
+          "choices": ["4,000 won", "4,500 won", "1,500 won", "3,500 won", "12,000 won"],
+          "contrasts": ["4,500 won", "1,500 won"],
+          "requires": ["lex:ice-cream", "lex:ask-price"],
+          "feedback": {"units": ["lex:ice-cream", "lex:native-3", "lex:count-item"]},
+          "explanation": [
+            "세 개에 asks for the price for three. The listed bundle costs 4,000 won.",
+            "Buying three at the single-item price would instead cost 4,500 won."
+          ]
+        },
+        "pr703": {
+          "target": "price.read",
+          "stimulus": {
+            "type": "prices",
+            "title": "Clothing store",
+            "headings": ["Item", "Won each"],
+            "rows": [
+              ["모자", "25,000"],
+              ["청바지", "30,000"],
+              ["치마", "35,000"],
+              ["선글라스", "56,000"]
+            ]
+          },
+          "prompt": "Which item costs 삼만 오천 원?",
+          "choices": ["치마", "청바지", "모자", "선글라스"],
+          "choiceLex": ["skirt", "jeans", "hat", "sunglasses"],
+          "feedback": {"units": ["lex:won-10000", "lex:won-5000"]},
+          "explanation": "삼만 is 30,000 and 오천 is 5,000. The skirt costs 35,000."
+        },
+        "pr704": {
+          "target": "price.bundle",
+          "stimulus": {
+            "type": "prices",
+            "title": "Household offers",
+            "headings": ["Item", "Quantity", "Won per bundle"],
+            "rows": [
+              ["치약", "2개", "3,000"],
+              ["칫솔", "5개", "5,000"],
+              ["비누", "3개", "3,500"]
+            ]
+          },
+          "prompt": "Choose the statement that matches the soap offer.",
+          "choices": [
+            "비누 세 개에 삼천오백 원이에요.",
+            "비누 한 개에 삼천오백 원이에요.",
+            "비누 세 개에 오천 원이에요.",
+            "비누 두 개에 삼천 원이에요."
+          ],
+          "choiceGloss": [
+            "Three bars of soap for 3,500 won.",
+            "One bar of soap for 3,500 won.",
+            "Three bars of soap for 5,000 won.",
+            "Two bars of soap for 3,000 won."
+          ],
+          "requires": ["lex:soap", "quantity.short"],
+          "feedback": {"units": ["lex:soap", "lex:native-3", "price.read"]},
+          "explanation": "The soap row specifies three items, priced together at 3,500."
+        }
+      }
+    }
+  ]
+}

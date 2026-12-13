@@ -1,0 +1,1101 @@
+{
+  "lesson": 1,
+  "rules": {
+    "topic.consonant": {
+      "label": "Topic particle after a consonant: 은",
+      "template": "completion",
+      "family": "topic-particles",
+      "answer": "은",
+      "instruction": "Choose the topic particle",
+      "requires": ["foundation.final-consonant"],
+      "contrasts": ["는"],
+      "teach": [
+        "The topic is what the sentence is about.",
+        "Use ++은++ after a consonant or ++는++ after a vowel."
+      ],
+      "feedback": {
+        "units": ["topic.vowel", "foundation.final-consonant"]
+      }
+    },
+    "topic.vowel": {
+      "label": "Topic particle after a vowel: 는",
+      "template": "completion",
+      "family": "topic-particles",
+      "answer": "는",
+      "instruction": "Choose the topic particle",
+      "requires": ["foundation.final-consonant"],
+      "contrasts": ["은"],
+      "teach": [
+        "The topic is what the sentence is about.",
+        "Use ++는++ after a vowel or ++은++ after a consonant."
+      ],
+      "feedback": {
+        "units": ["topic.consonant", "foundation.final-consonant"]
+      }
+    },
+    "identity.consonant": {
+      "label": "Identification after a consonant: 이에요",
+      "template": "completion",
+      "family": "identity-endings",
+      "answer": "이에요",
+      "instruction": "Complete the polite identification ending",
+      "requires": ["foundation.final-consonant"],
+      "contrasts": ["예요"],
+      "teach": [
+        "To identify someone or something, attach the ending to the noun.",
+        "Use ++이에요++ after a consonant or ++예요++ after a vowel."
+      ],
+      "feedback": {
+        "units": ["identity.vowel", "foundation.final-consonant"]
+      }
+    },
+    "identity.vowel": {
+      "label": "Identification after a vowel: 예요",
+      "template": "completion",
+      "family": "identity-endings",
+      "answer": "예요",
+      "instruction": "Complete the polite identification ending",
+      "requires": ["foundation.final-consonant"],
+      "contrasts": ["이에요"],
+      "teach": [
+        "To identify someone or something, attach the ending to the noun.",
+        "Use ++예요++ after a vowel or ++이에요++ after a consonant."
+      ],
+      "feedback": {
+        "units": ["identity.consonant", "foundation.final-consonant"]
+      }
+    }
+  },
+  "pools": {
+    "occupations": [
+      "student", "teacher", "professor", "doctor", "nurse", "cook-person",
+      "hairdresser", "office-worker", "bank-employee", "civil-servant",
+      "police-officer", "actor"
+    ],
+    "identification": ["이에요", "예요", "은", "는"],
+    "greetings": [
+      "hello", "nice-to-meet", "goodbye-leaving", "goodbye-staying"
+    ]
+  },
+  "passages": {
+    "jennifer-introduction": "저는 제니퍼예요. 저는 미국 사람이에요. 저는 선생님이에요.",
+    "two-students": "저는 학생이에요. 피에르 씨도 학생이에요."
+  },
+  "groups": [
+    {
+      "template": "vocabulary",
+      "category": "people",
+      "direction": "en-ko",
+      "items": {
+        "cp001": ["korea", "china", "japan", "usa", "thailand", "vietnam"],
+        "cp002": ["japan", "usa", "uk", "korea", "china", "thailand"],
+        "cp003": ["china", "korea", "thailand", "japan", "vietnam", "usa"],
+        "cp004": {
+          "data": ["usa", "uk", "australia", "canada", "germany", "france"],
+          "contrasts": ["uk"]
+        },
+        "cp005": {
+          "data": ["uk", "usa", "germany", "france", "canada", "australia"],
+          "contrasts": ["usa"]
+        },
+        "cp006": ["france", "finland", "germany", "russia", "uk", "canada"],
+        "cp007": ["germany", "japan", "uk", "finland", "france", "russia"],
+        "cp008": ["finland", "france", "russia", "canada", "germany", "uk"],
+        "cp009": ["russia", "brazil", "australia", "germany", "finland", "canada"],
+        "cp010": ["canada", "usa", "finland", "france", "australia", "uk"],
+        "cp011": ["australia", "usa", "uk", "brazil", "canada", "russia"],
+        "cp012": ["brazil", "vietnam", "russia", "canada", "australia", "france"],
+        "cp013": ["thailand", "china", "korea", "japan", "vietnam", "brazil"],
+        "cp014": ["vietnam", "thailand", "china", "finland", "japan", "korea"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "people",
+      "direction": "en-ko",
+      "pool": "occupations",
+      "items": {
+        "cp015": {"data": ["student"], "contrasts": ["teacher"]},
+        "cp016": {"data": ["teacher"], "contrasts": ["student", "professor"]},
+        "cp017": {"data": ["professor"], "contrasts": ["teacher"]},
+        "cp018": {"data": ["doctor"], "contrasts": ["nurse"]},
+        "cp019": {"data": ["nurse"], "contrasts": ["doctor"]},
+        "cp020": {"data": ["cook-person"], "contrasts": ["hairdresser"]},
+        "cp021": {"data": ["hairdresser"], "contrasts": ["cook-person"]},
+        "cp022": {"data": ["office-worker"], "contrasts": ["bank-employee"]},
+        "cp023": {
+          "data": ["bank-employee", "bank"],
+          "contrasts": ["bank", "office-worker"],
+          "note": [
+            "> 은행 - bank → 은행++원++ - bank employee",
+            "\nHere -원 identifies the worker."
+          ],
+          "feedback": {"units": ["lex:bank"]}
+        },
+        "cp024": {"data": ["civil-servant"], "contrasts": ["office-worker"]},
+        "cp025": "police-officer",
+        "cp026": {
+          "data": ["actor"],
+          "note": "배우 means actor. 배우다 means to learn.",
+          "feedback": {"units": ["lex:learn"]}
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "people",
+      "direction": "ko-en",
+      "items": {
+        "cp027": ["person", "country", "name", "friend", "teacher", "student", "place"],
+        "cp031": ["name", "country", "person", "friend", "name-title", "occupation", "nationality"],
+        "cp034": {
+          "data": ["hello", "yes", "no"],
+          "pool": "greetings"
+        },
+        "cp035": {
+          "data": ["nice-to-meet", "ask-name", "ask-nationality"],
+          "pool": "greetings"
+        },
+        "cp039": {
+          "data": ["no", "yes"],
+          "pool": "greetings",
+          "contrasts": ["yes"]
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "people",
+      "direction": "en-ko",
+      "items": {
+        "cp030": {
+          "data": ["i-polite", "i-plain", "we", "friend", "person", "teacher", "name"],
+          "contrasts": ["i-plain"]
+        },
+        "cp038": ["country", "person", "name", "place", "school", "korean-language"]
+      }
+    },
+    {
+      "template": "custom",
+      "category": "people",
+      "kind": "usage",
+      "items": {
+        "cp029": {
+          "prompt": "What meaning do 나라 and 국가 share?",
+          "choices": ["Country or state", "Person", "Language", "City"],
+          "meaningRefs": ["country", "state"],
+          "coverage": ["paired-meanings:country-state"],
+          "exam": "vocabulary"
+        },
+        "cp033": {
+          "target": "lex:name-title:ko-en",
+          "example": "vocabulary:name-title:ko-en",
+          "prompt": "What is 씨 doing in 소영 씨?",
+          "choices": [
+            "Adding a polite title after the name",
+            "Marking the object",
+            "Meaning too",
+            "Identifying a country"
+          ],
+          "meaningRefs": ["name-title"],
+          "exam": "vocabulary",
+          "explanation": [
+            "Keep a space between a name and its polite title.",
+            "\n> 소영 ++씨++ - Soyeong with a polite title"
+          ]
+        },
+        "cp036": {
+          "kind": "context",
+          "prompt": "Choose the sentence meaning \"I am French\".",
+          "choices": [
+            "저는 프랑스 사람이에요.",
+            "저는 일본 사람이에요.",
+            "저는 프랑스에 가요.",
+            "저는 프랑스에서 공부해요."
+          ],
+          "choiceGloss": [
+            "I am French.",
+            "I am Japanese.",
+            "I go to France.",
+            "I study in France."
+          ],
+          "choiceRefs": {
+            "저는 프랑스 사람이에요.": {
+              "presentation": {"units": ["topic.vowel", "identity.consonant"]}
+            },
+            "저는 일본 사람이에요.": {
+              "presentation": {"units": ["topic.vowel", "identity.consonant"]}
+            },
+            "저는 프랑스에 가요.": {
+              "presentation": {"units": ["topic.vowel", "location.destination"]}
+            },
+            "저는 프랑스에서 공부해요.": {
+              "presentation": {"units": ["topic.vowel", "location.action"]}
+            }
+          },
+          "requires": ["lex:france", "lex:person", "identity.consonant"],
+          "coverage": ["nationality-identification"],
+          "feedback": {"units": ["lex:france", "lex:person"]},
+          "explanation": [
+            "Country + 사람 expresses nationality.",
+            "\n> 프랑스 사람 - a French person",
+            "\nGoing to France or studying there does not establish nationality."
+          ]
+        },
+        "cp037": {
+          "tier": 3,
+          "prompt": "Which statement correctly explains 나 and 저?",
+          "choices": [
+            "나 is non-humble I; 저 is humble I commonly used in polite speech",
+            "나 means we; 저 means I",
+            "나 and 저 both mean you",
+            "나 means I; 저 means a friend"
+          ],
+          "meaningRefs": ["i-plain", "i-polite"],
+          "coverage": ["paired-meanings:self-forms"],
+          "exam": "vocabulary"
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "places",
+      "direction": "en-ko",
+      "pool": "campus",
+      "items": {
+        "pl001": {"data": ["school"], "contrasts": ["classroom"]}
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "places",
+      "direction": "ko-en",
+      "items": {
+        "pl008": ["home", "dormitory", "school", "classroom", "friend-home", "restaurant", "library"],
+        "pl023": {
+          "data": ["mountain", "park"],
+          "pool": "nature"
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "places",
+      "tier": 2,
+      "kind": "usage",
+      "items": {
+        "pl026": {
+          "prompt": "What meaning do 부엌 and 주방 share?",
+          "choices": ["Kitchen", "Classroom", "Library", "Dormitory"],
+          "meaningRefs": ["kitchen-bueok", "kitchen-jubang"],
+          "coverage": ["paired-meanings:kitchen"],
+          "exam": "vocabulary"
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "ko-en",
+      "pool": "objects",
+      "items": {
+        "ev006": "clothes",
+        "ev007": ["bag", "bread"],
+        "ev008": ["money", "home"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "ko-en",
+      "items": {
+        "ev013": {
+          "tier": 2,
+          "data": ["fishing"],
+          "pool": "activities"
+        },
+        "ev017": ["kimchi", "bread", "meal", "milk", "apple", "orange", "grape"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "ko-en",
+      "tier": 2,
+      "items": {
+        "ev035": ["magnifying-glass", "computer", "television", "book", "bag", "photo", "money"],
+        "ev037": {
+          "data": ["flower", "spring"],
+          "pool": "nature"
+        },
+        "ev038": {
+          "data": ["moon"],
+          "pool": "nature",
+          "prompt": "What does 달 mean when it names something in the night sky?"
+        },
+        "ev039": ["spring", "daytime", "snow", "flower", "moon", "forest", "river"],
+        "ev040": {
+          "data": ["forest", "crop-field"],
+          "pool": "nature"
+        },
+        "ev041": {
+          "data": ["river", "open-field"],
+          "pool": "nature"
+        },
+        "ev042": {
+          "data": ["ball", "bag", "book", "money", "bear", "horse", "flower"],
+          "prompt": "What does 공 mean when it names sports equipment?"
+        },
+        "ev044": {
+          "data": ["daytime"],
+          "pool": "time-words"
+        },
+        "ev046": {
+          "data": ["fire"],
+          "pool": "nature"
+        },
+        "ev047": {
+          "data": ["bear", "horse", "spring", "ball", "flower", "moon", "river"],
+          "contrasts": ["spring", "ball"],
+          "note": "Compare the spelling: 곰 - bear; 봄 - spring; 공 - ball.",
+          "feedback": {"units": ["lex:spring", "lex:ball"]}
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "words",
+      "tier": 2,
+      "kind": "usage",
+      "exam": "vocabulary",
+      "items": {
+        "ev036": {
+          "prompt": "Which explanation correctly distinguishes 들판 and 밭?",
+          "choices": [
+            "들판 is an open field/plain; 밭 is a cultivated field",
+            "들판 is a cultivated field; 밭 is a forest",
+            "들판 is a river; 밭 is a mountain",
+            "들판 is a kitchen; 밭 is a house"
+          ],
+          "meaningRefs": ["open-field", "crop-field"],
+          "coverage": ["paired-meanings:fields"]
+        },
+        "ev043": {
+          "prompt": "Which two meanings can 눈 have?",
+          "choices": [
+            "Snow and eye", "Moon and spring", "Fire and river", "Bear and horse"
+          ],
+          "coverage": ["paired-meanings:snow-eye"],
+          "feedback": {"units": ["lex:snow", "lex:eye"]},
+          "explanation": "눈 can name snow or an eye. The surrounding words tell you which."
+        },
+        "ev045": {
+          "prompt": "Which pair gives two meanings of 말?",
+          "choices": [
+            "Horse and speech/words", "Bear and fire", "Snow and eye", "Moon and spring"
+          ],
+          "coverage": ["paired-meanings:horse-speech"],
+          "feedback": {"units": ["lex:horse", "lex:speech"]},
+          "explanation": "말 can name a horse or refer to speech and words."
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "people",
+      "direction": "ko-en",
+      "tier": 2,
+      "items": {
+        "hw101": {
+          "data": ["movie-actor", "teacher", "professor", "doctor", "student"],
+          "note": "> 영화 - movie → 영화++배우++ - film actor",
+          "feedback": {"units": ["lex:movie", "lex:actor"]}
+        },
+        "hw102": {
+          "data": ["police", "civil-servant", "nurse", "office-worker", "bank-employee"],
+          "note": "경찰 can name the police. 경찰관 explicitly names an officer.",
+          "feedback": {"units": ["lex:police-officer"]}
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "places",
+      "direction": "en-ko",
+      "tier": 2,
+      "items": {
+        "hw103": ["kitchen-bueok", "classroom", "restaurant", "home", "bakery"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "en-ko",
+      "tier": 2,
+      "items": {
+        "hw104": {
+          "data": ["crop-field", "open-field", "forest", "river", "mountain"],
+          "contrasts": ["open-field"]
+        },
+        "hw105": ["snow", "moon", "spring", "fire", "flower", "river"],
+        "hw106": ["eye", "horse", "bear", "person", "ball"],
+        "hw107": ["horse", "bear", "eye", "ball", "flower"],
+        "hw108": ["speech", "name", "country", "book", "photo"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "people",
+      "direction": "en-ko",
+      "tier": 2,
+      "items": {
+        "mf101": {
+          "example": "flag:korea",
+          "stimulus": {"type": "flag", "country": "korea"},
+          "prompt": "Which country does this flag represent?",
+          "data": ["korea", "japan", "china", "finland", "thailand", "vietnam"],
+          "contrasts": ["japan"],
+          "note": "Look for the red and blue center and four black trigrams."
+        },
+        "mf102": {
+          "example": "flag:japan",
+          "stimulus": {"type": "flag", "country": "japan"},
+          "prompt": "Which country does this flag represent?",
+          "data": ["japan", "korea", "china", "vietnam", "canada", "finland"],
+          "contrasts": ["korea"],
+          "note": "One solid red circle on a white background."
+        },
+        "mf103": {
+          "example": "flag:china",
+          "stimulus": {"type": "flag", "country": "china"},
+          "prompt": "Which country does this flag represent?",
+          "data": ["china", "vietnam", "japan", "korea", "thailand", "usa"],
+          "contrasts": ["vietnam"],
+          "note": "One large star and four smaller stars appear near the upper left."
+        },
+        "mf104": {
+          "example": "flag:usa",
+          "stimulus": {"type": "flag", "country": "usa"},
+          "prompt": "Which country does this flag represent?",
+          "data": ["usa", "uk", "australia", "thailand", "france", "russia"],
+          "contrasts": ["uk"],
+          "note": "The blue corner contains stars. The main field has red and white stripes."
+        },
+        "mf105": {
+          "example": "flag:uk",
+          "stimulus": {"type": "flag", "country": "uk"},
+          "prompt": "Which country does this flag represent?",
+          "data": ["uk", "australia", "usa", "finland", "france", "russia"],
+          "contrasts": ["australia"],
+          "note": "The overlapping crosses extend across the entire flag."
+        },
+        "mf106": {
+          "example": "flag:france",
+          "stimulus": {"type": "flag", "country": "france"},
+          "prompt": "Which country does this flag represent?",
+          "data": ["france", "russia", "thailand", "germany", "uk", "usa"],
+          "contrasts": ["russia"],
+          "note": "The stripes run vertically: blue, white and red from left to right."
+        },
+        "mf107": {
+          "example": "flag:germany",
+          "stimulus": {"type": "flag", "country": "germany"},
+          "prompt": "Which country does this flag represent?",
+          "data": ["germany", "russia", "thailand", "france", "china", "vietnam"],
+          "note": "The horizontal stripes run black, red and gold from top to bottom."
+        },
+        "mf108": {
+          "example": "flag:finland",
+          "stimulus": {"type": "flag", "country": "finland"},
+          "prompt": "Which country does this flag represent?",
+          "data": ["finland", "uk", "korea", "japan", "france", "australia"],
+          "note": "A blue cross on white, with its upright bar offset to the left."
+        },
+        "mf109": {
+          "example": "flag:russia",
+          "stimulus": {"type": "flag", "country": "russia"},
+          "prompt": "Which country does this flag represent?",
+          "data": ["russia", "france", "thailand", "germany", "usa", "uk"],
+          "contrasts": ["france"],
+          "note": "The horizontal stripes run white, blue and red from top to bottom."
+        },
+        "mf110": {
+          "example": "flag:canada",
+          "stimulus": {"type": "flag", "country": "canada"},
+          "prompt": "Which country does this flag represent?",
+          "data": ["canada", "japan", "usa", "france", "korea", "vietnam"],
+          "note": "Look for the maple leaf between two red panels."
+        },
+        "mf111": {
+          "example": "flag:australia",
+          "stimulus": {"type": "flag", "country": "australia"},
+          "prompt": "Which country does this flag represent?",
+          "data": ["australia", "uk", "usa", "finland", "brazil", "canada"],
+          "contrasts": ["uk"],
+          "note": "The UK flag occupies one corner. White stars fill the blue field."
+        },
+        "mf112": {
+          "example": "flag:brazil",
+          "stimulus": {"type": "flag", "country": "brazil"},
+          "prompt": "Which country does this flag represent?",
+          "data": ["brazil", "australia", "china", "vietnam", "thailand", "germany"],
+          "note": "A blue globe sits inside a yellow diamond on green."
+        },
+        "mf113": {
+          "example": "flag:thailand",
+          "stimulus": {"type": "flag", "country": "thailand"},
+          "prompt": "Which country does this flag represent?",
+          "data": ["thailand", "russia", "france", "usa", "germany", "vietnam"],
+          "contrasts": ["russia"],
+          "note": "A wide blue stripe lies between white stripes and red outer bands."
+        },
+        "mf114": {
+          "example": "flag:vietnam",
+          "stimulus": {"type": "flag", "country": "vietnam"},
+          "prompt": "Which country does this flag represent?",
+          "data": ["vietnam", "china", "japan", "korea", "thailand", "canada"],
+          "contrasts": ["china"],
+          "note": "One large yellow star is centered on a red background."
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "people",
+      "direction": "ko-en",
+      "tier": 2,
+      "items": {
+        "mc101": {
+          "data": ["nationality", "occupation", "name", "country", "person"],
+          "contrasts": ["occupation"]
+        },
+        "mc102": {
+          "data": ["occupation", "nationality", "country", "name", "place"],
+          "contrasts": ["nationality"]
+        },
+        "mc103": {
+          "data": ["i-plain", "i-polite", "we", "friend", "name-title"],
+          "contrasts": ["i-polite"],
+          "prompt": "What does 나 mean as a pronoun, not a dialogue label?",
+          "note": "저 is the humble form. As a pronoun, 나 refers to the speaker.",
+          "feedback": {"units": ["lex:i-polite"]}
+        },
+        "mc104": {
+          "data": ["yes", "no", "hello", "nice-to-meet"],
+          "prompt": "What does 네 mean as a reply to 학생이에요?",
+          "presentation": {"units": ["identity.consonant"]},
+          "feedback": {"units": ["lex:student"]}
+        },
+        "mc105": {
+          "data": ["goodbye-leaving"],
+          "pool": "greetings",
+          "note": "The person you are addressing is leaving. 가다 means to go.",
+          "feedback": {"units": ["lex:go"]}
+        },
+        "mc106": {
+          "data": ["goodbye-staying"],
+          "pool": "greetings",
+          "note": "Use this when you leave and the person you address stays."
+        }
+      }
+    },
+    {
+      "rule": "foundation.final-consonant",
+      "category": "grammar",
+      "exam": "particles-identity",
+      "items": {
+        "gr001": {
+          "example": "foundation:ending:book",
+          "prompt": "Which word ends with a written final consonant (받침)?",
+          "choices": ["책", "커피", "의사", "한국어"],
+          "choiceLex": ["book", "coffee", "doctor", "korean-language"],
+          "explanation": [
+            "Inspect the bottom of the last syllable.",
+            "책 ends with ==ㄱ==. The other words end in vowels."
+          ]
+        },
+        "gr039": {
+          "example": "foundation:ending:doctor",
+          "prompt": "Which word has no written final consonant in its last syllable?",
+          "choices": ["의사", "학생", "책", "선생님"],
+          "choiceLex": ["doctor", "student", "book", "teacher"],
+          "explanation": [
+            "The last syllable of 의사 has no bottom consonant.",
+            "학생, 책 and 선생님 end with ==ㅇ==, ==ㄱ== and ==ㅁ== respectively."
+          ]
+        },
+        "gr040": {
+          "example": "foundation:ending:home",
+          "prompt": "Which word ends with a written final consonant (받침)?",
+          "choices": ["집", "학교", "커피", "의사"],
+          "choiceLex": ["home", "school", "coffee", "doctor"],
+          "explanation": [
+            "집 has ==ㅂ== at the bottom of its only syllable.",
+            "The other words end in vowels."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "topic.consonant",
+      "pool": "particles",
+      "items": {
+        "gr002": {
+          "data": [
+            "student",
+            "학생(   ) 한국어를 배워요.",
+            "학생 ends with ==ㅇ==.\n> 학생++은++ 한국어를 배워요. - The student learns Korean."
+          ],
+          "feedback": {"units": ["lex:student", "lex:korean-language", "lex:learn"]}
+        },
+        "gr023": {
+          "data": [
+            "kevin",
+            "케빈(   ) 학생이에요.",
+            "The name ends with ==ㄴ==.\n> 케빈++은++ 학생이에요. - Kevin is a student."
+          ],
+          "presentation": {"units": ["identity.consonant"]},
+          "feedback": {"units": ["lex:student"]}
+        },
+        "gr024": {
+          "data": [
+            "teacher",
+            "선생님(   ) 한국어를 가르쳐요.",
+            [
+              "선생님 ends with ==ㅁ==.",
+              "\n> 선생님++은++ 한국어를 가르쳐요. - The teacher teaches Korean."
+            ]
+          ],
+          "feedback": {"units": ["lex:teacher", "lex:korean-language", "lex:teach"]}
+        },
+        "mg101": {
+          "data": [
+            "xiaoming",
+            "샤오밍(   ) 중국 사람이에요.",
+            "The name ends with ==ㅇ==.\n> 샤오밍++은++ 중국 사람이에요. - Xiaoming is Chinese."
+          ],
+          "presentation": {"units": ["identity.consonant"]},
+          "feedback": {"units": ["lex:china", "lex:person"]}
+        },
+        "mg102": {
+          "data": [
+            "bank-worker",
+            "은행원(   ) 한국 사람이에요.",
+            [
+              "The last syllable of 은행원 ends with ==ㄴ==.",
+              "\n> 은행원++은++ 한국 사람이에요. - The bank employee is Korean."
+            ]
+          ],
+          "presentation": {"units": ["identity.consonant"]},
+          "feedback": {"units": ["lex:bank-employee", "lex:korea", "lex:person"]}
+        }
+      }
+    },
+    {
+      "rule": "topic.vowel",
+      "pool": "particles",
+      "items": {
+        "gr003": {
+          "data": [
+            "i-polite",
+            "저(   ) 학생이에요.",
+            "저 ends in a vowel.\n> 저++는++ 학생이에요. - I am a student."
+          ],
+          "presentation": {"units": ["identity.consonant"]},
+          "feedback": {"units": ["lex:i-polite", "lex:student"]}
+        },
+        "gr004": {
+          "data": [
+            "name-title",
+            "소영 씨(   ) 학생이에요?",
+            [
+              "Inspect 씨, the title immediately before the blank, not the name.",
+              "It ends in a vowel.",
+              "\n> 소영 씨++는++ 학생이에요? - Is Soyeong a student?"
+            ]
+          ],
+          "presentation": {"units": ["identity.consonant"]},
+          "feedback": {"units": ["lex:name-title", "lex:student"]}
+        },
+        "mg103": {
+          "data": [
+            "xiaoming-title",
+            "샤오밍 씨(   ) 학생이에요.",
+            [
+              "Check 씨, not 밍. The title ends in a vowel.",
+              "\n> 샤오밍 씨++는++ 학생이에요. - Xiaoming is a student."
+            ]
+          ],
+          "presentation": {"units": ["identity.consonant"]},
+          "feedback": {"units": ["lex:name-title", "lex:student"]}
+        },
+        "mg104": {
+          "data": [
+            "plain-i",
+            "나(   ) 학생이에요.",
+            [
+              "나 has no final consonant.",
+              "\n> 나++는++ 학생이에요. - I am a student.",
+              "\n나 is non-humble. 저는 is more usual in polite introductions."
+            ]
+          ],
+          "presentation": {"units": ["identity.consonant"]},
+          "feedback": {"units": ["lex:i-plain", "lex:i-polite", "lex:student"]}
+        }
+      }
+    },
+    {
+      "rule": "identity.consonant",
+      "pool": "identification",
+      "items": {
+        "gr005": {
+          "data": [
+            "student",
+            "저는 학생(   ).",
+            "학생 ends with ==ㅇ==.\n> 저는 학생++이에요++. - I am a student."
+          ],
+          "distractors": ["해요", "갔어요"],
+          "feedback": {"units": ["lex:i-polite", "lex:student"]}
+        },
+        "gr029": {
+          "data": [
+            "bank-employee",
+            "저는 은행원(   ).",
+            "은행원 ends with ==ㄴ==.\n> 저는 은행원++이에요++. - I am a bank employee."
+          ],
+          "distractors": ["해요", "갔어요"],
+          "feedback": {"units": ["lex:i-polite", "lex:bank-employee"]}
+        },
+        "mg105": {
+          "data": [
+            "company-employee",
+            "저는 회사원(   ).",
+            "회사원 ends with ==ㄴ==.\n> 저는 회사원++이에요++. - I am a company employee."
+          ],
+          "feedback": {"units": ["lex:i-polite", "lex:office-worker"]}
+        },
+        "mg106": {
+          "data": [
+            "nationality",
+            "피에르 씨는 프랑스 사람(   ).",
+            [
+              "The ending follows 사람, not 프랑스. The last consonant is ==ㅁ==.",
+              "\n> 피에르 씨는 프랑스 사람++이에요++. - Pierre is French."
+            ]
+          ],
+          "feedback": {"units": ["lex:france", "lex:person", "lex:name-title"]}
+        }
+      }
+    },
+    {
+      "rule": "identity.vowel",
+      "pool": "identification",
+      "items": {
+        "gr006": {
+          "data": [
+            "doctor",
+            "저는 의사(   ).",
+            "의사 ends in a vowel.\n> 저는 의사++예요++. - I am a doctor."
+          ],
+          "distractors": ["해요", "가요"],
+          "feedback": {"units": ["lex:i-polite", "lex:doctor"]}
+        },
+        "gr007": {
+          "data": [
+            "jennifer",
+            "저는 제니퍼(   ).",
+            "The name ends in a vowel.\n> 저는 제니퍼++예요++. - I am Jennifer."
+          ],
+          "distractors": ["해요", "가요"],
+          "feedback": {"units": ["lex:i-polite"]}
+        },
+        "gr028": {
+          "data": [
+            "cook-person",
+            "저는 요리사(   ).",
+            "요리사 ends in a vowel.\n> 저는 요리사++예요++. - I am a cook."
+          ],
+          "distractors": ["해요", "가요"],
+          "feedback": {"units": ["lex:i-polite", "lex:cook-person"]}
+        },
+        "mg107": {
+          "data": [
+            "professor",
+            "선생님은 교수(   )?",
+            [
+              "교수 ends in a vowel. A question uses the same ending.",
+              "\n> 선생님은 교수++예요++? - Are you a professor?"
+            ]
+          ],
+          "feedback": {"units": ["lex:teacher", "lex:professor"]}
+        },
+        "mg108": {
+          "data": [
+            "hairdresser",
+            "아니요. 저는 미용사(   ).",
+            [
+              "The last syllable 사 has no final consonant.",
+              "\n> 아니요. 저는 미용사++예요++. - No. I am a hairdresser."
+            ]
+          ],
+          "feedback": {"units": ["lex:no", "lex:i-polite", "lex:hairdresser"]}
+        }
+      }
+    },
+    {
+      "rule": "also",
+      "pool": "particles",
+      "contrasts": ["는"],
+      "items": {
+        "gr008": {
+          "data": [
+            "i-polite",
+            "저(   ) 학생이에요.",
+            "> 저++도++ 학생이에요. - I am a student too."
+          ],
+          "presentation": {"units": ["identity.consonant"]},
+          "feedback": {"units": ["lex:i-polite", "lex:student"]}
+        },
+        "mg109": {
+          "data": [
+            "teacher-too",
+            "저는 선생님이에요. 소영 씨(   ) 선생님이에요.",
+            [
+              "The second person shares the first person's occupation.",
+              "\n> 소영 씨++도++ 선생님이에요. - Soyeong is a teacher too."
+            ]
+          ],
+          "presentation": {"units": ["identity.consonant"]},
+          "feedback": {"units": ["lex:teacher", "lex:name-title"]}
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "people",
+      "kind": "context",
+      "items": {
+        "gr017": {
+          "prompt": "Choose the answer to: 어느 나라 사람이에요?",
+          "choices": [
+            "일본 사람이에요.", "학생이에요.", "커피를 마셔요.", "제니퍼예요."
+          ],
+          "choiceGloss": [
+            "I am Japanese.", "I am a student.", "I drink coffee.", "I am Jennifer."
+          ],
+          "requires": ["lex:country", "lex:person", "lex:japan"],
+          "coverage": ["question:nationality"],
+          "presentation": {"units": ["identity.consonant"]},
+          "choiceRefs": {
+            "제니퍼예요.": {"presentation": {"units": ["identity.vowel"]}}
+          },
+          "feedback": {"units": ["lex:country", "lex:person", "lex:japan"]},
+          "explanation": [
+            "> 어느 나라 사람이에요? - What is your nationality?",
+            "\nCountry + 사람 expresses nationality."
+          ]
+        },
+        "gr022": {
+          "prompt": "B is a nurse, not a student. Choose B's reply.\nA: 학생이에요?\nB: (   )",
+          "choices": [
+            "아니요, 저는 간호사예요.", "네, 학생이에요.",
+            "네, 한국 사람이에요.", "아니요, 저는 의사예요."
+          ],
+          "choiceGloss": [
+            "No, I am a nurse.", "Yes, I am a student.",
+            "Yes, I am Korean.", "No, I am a doctor."
+          ],
+          "requires": ["lex:student", "lex:nurse", "lex:no"],
+          "coverage": ["identity-response"],
+          "presentation": {"units": ["identity.consonant"]},
+          "choiceRefs": {
+            "아니요, 저는 간호사예요.": {
+              "presentation": {"units": ["identity.vowel"]}
+            },
+            "아니요, 저는 의사예요.": {
+              "presentation": {"units": ["identity.vowel"]}
+            }
+          },
+          "feedback": {
+            "units": ["lex:no", "lex:i-polite", "lex:nurse", "lex:student"]
+          },
+          "explanation": [
+            "> 학생이에요? - Are you a student?",
+            "\nReject the assumption with 아니요, then give the stated occupation."
+          ]
+        },
+        "gr031": {
+          "prompt": "Choose the response giving a name: 이름이 뭐예요?",
+          "choices": [
+            "저는 제니퍼예요.", "미국 사람이에요.", "학생이에요.", "커피를 마셔요."
+          ],
+          "choiceGloss": [
+            "I am Jennifer.", "I am American.", "I am a student.", "I drink coffee."
+          ],
+          "requires": ["lex:name", "lex:what"],
+          "coverage": ["question:name"],
+          "choiceRefs": {
+            "저는 제니퍼예요.": {"presentation": {"units": ["identity.vowel"]}},
+            "미국 사람이에요.": {"presentation": {"units": ["identity.consonant"]}},
+            "학생이에요.": {"presentation": {"units": ["identity.consonant"]}}
+          },
+          "feedback": {"units": ["lex:name", "lex:what", "lex:i-polite"]},
+          "explanation": "> 이름이 뭐예요? - What is your name?"
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "grammar",
+      "kind": "context",
+      "exam": "particles-identity",
+      "items": {
+        "gr030": {
+          "target": "also",
+          "example": "addition:pierre-student",
+          "prompt": "Which sentence says \"Pierre is a student too\" ?",
+          "choices": [
+            "피에르 씨도 학생이에요.", "피에르 씨는 학생이에요.",
+            "피에르 씨는 의사예요.", "피에르 씨도 의사예요."
+          ],
+          "choiceGloss": [
+            "Pierre is a student too.", "Pierre is a student.",
+            "Pierre is a doctor.", "Pierre is a doctor too."
+          ],
+          "requires": ["lex:student"],
+          "choiceRefs": {
+            "피에르 씨도 학생이에요.": {
+              "presentation": {"units": ["identity.consonant"]}
+            },
+            "피에르 씨는 학생이에요.": {
+              "presentation": {"units": ["identity.consonant"]}
+            },
+            "피에르 씨는 의사예요.": {
+              "presentation": {"units": ["identity.vowel"]},
+              "feedback": {"units": ["lex:doctor"]}
+            },
+            "피에르 씨도 의사예요.": {
+              "presentation": {"units": ["identity.vowel"]},
+              "feedback": {"units": ["lex:doctor"]}
+            }
+          },
+          "feedback": {"units": ["lex:student", "lex:name-title"]},
+          "explanation": "++도++ adds \"too\". The topic particle 는 alone does not."
+        },
+        "mg110": {
+          "prompt": [
+            "Choose the topic markers for the name alone and with a title.",
+            "\n소영(   ) 학생이에요. / 소영 씨(   ) 학생이에요."
+          ],
+          "choices": ["은 / 는", "는 / 은", "은 / 은", "는 / 는"],
+          "requires": ["topic.consonant", "topic.vowel"],
+          "coverage": ["topic-particles", "name-title"],
+          "presentation": {"units": ["identity.consonant"]},
+          "feedback": {
+            "units": ["topic.consonant", "topic.vowel", "lex:name-title"]
+          },
+          "explanation": [
+            "Check the syllable immediately before each blank.",
+            "\n> 소영++은++ 학생이에요.",
+            "\n> 소영 씨++는++ 학생이에요.",
+            "\n영 ends with ㅇ. 씨 ends in a vowel."
+          ]
+        },
+        "mg111": {
+          "prompt": "Which introduction has the wrong identification ending?",
+          "choices": [
+            "저는 학생예요.", "저는 의사예요.", "저는 교수예요.",
+            "저는 선생님이에요.", "저는 회사원이에요."
+          ],
+          "choiceGloss": [
+            "Incorrect ending: I am a student.",
+            "I am a doctor.",
+            "I am a professor.",
+            "I am a teacher.",
+            "I am a company employee."
+          ],
+          "requires": ["identity.consonant", "identity.vowel"],
+          "coverage": ["identity-endings", "find-error"],
+          "feedback": {"units": ["identity.consonant", "identity.vowel"]},
+          "explanation": [
+            "The question asks for the error. 학생 ends with ㅇ.",
+            "\n> 학생~~예요~~ → 학생++이에요++",
+            "\nThe other introductions use the ending matching their final syllable."
+          ]
+        },
+        "mg112": {
+          "prompt": [
+            "Choose the polite identification endings in order.",
+            "\n저는 간호사(   ). 친구는 회사원(   )."
+          ],
+          "choices": [
+            "예요 / 이에요", "이에요 / 예요", "예요 / 예요", "이에요 / 이에요"
+          ],
+          "requires": ["identity.vowel", "identity.consonant"],
+          "coverage": ["identity-endings", "two-occupations"],
+          "feedback": {
+            "units": [
+              "identity.vowel", "identity.consonant", "lex:nurse", "lex:office-worker"
+            ]
+          },
+          "explanation": [
+            "간호사 ends in a vowel. 회사원 ends with ㄴ.",
+            "\n> 저는 간호사++예요++. 친구는 회사원++이에요++.",
+            "\nI am a nurse. My friend is a company employee."
+          ]
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "people",
+      "kind": "reading",
+      "items": {
+        "rd004": {
+          "passage": "jennifer-introduction",
+          "prompt": "Which description matches this introduction?",
+          "choices": [
+            "Jennifer is American and a teacher.",
+            "Jennifer is British and a teacher.",
+            "Jennifer is American and a student.",
+            "Jennifer is Korean and a nurse."
+          ],
+          "requires": ["lex:usa", "lex:person", "lex:teacher", "identity.consonant"],
+          "coverage": ["reading:nationality-and-occupation"],
+          "presentation": {"units": ["identity.vowel", "identity.consonant"]},
+          "feedback": {"units": ["lex:usa", "lex:person", "lex:teacher"]},
+          "explanation": [
+            "> 저는 ==미국 사람==이에요. - I am American.",
+            "\n> 저는 ==선생님==이에요. - I am a teacher."
+          ]
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "grammar",
+      "kind": "reading",
+      "items": {
+        "rd008": {
+          "passage": "two-students",
+          "prompt": "Which statement is correct?",
+          "choices": [
+            "Both the speaker and Pierre are students.",
+            "Only the speaker is a student.",
+            "Pierre is the speaker's teacher.",
+            "Neither person is a student."
+          ],
+          "requires": ["lex:student", "also"],
+          "coverage": ["reading:addition"],
+          "presentation": {"units": ["identity.consonant", "also"]},
+          "feedback": {"units": ["lex:student"]},
+          "explanation": [
+            "> 저는 학생이에요. - I am a student.",
+            "\n> 피에르 씨++도++ 학생이에요. - Pierre is a student too.",
+            "\n도 adds Pierre to the group of students."
+          ]
+        }
+      }
+    }
+  ]
+}

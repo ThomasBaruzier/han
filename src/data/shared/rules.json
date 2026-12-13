@@ -1,0 +1,126 @@
+{
+  "foundation.final-consonant": {
+    "kind": "foundation",
+    "label": "Recognize a written final consonant",
+    "template": "custom",
+    "family": "written-endings",
+    "teach": "A final consonant (받침) sits at the bottom of a syllable block."
+  },
+  "foundation.final-vowel": {
+    "kind": "foundation",
+    "label": "Identify the final stem vowel",
+    "template": "custom",
+    "family": "verb-foundations",
+    "teach": "Remove the dictionary ending ~~다~~, then inspect the vowel in the last stem syllable."
+  },
+  "object.consonant": {
+    "label": "Object particle after a consonant: 을",
+    "template": "completion",
+    "family": "object-particles",
+    "answer": "을",
+    "instruction": "Choose the object particle",
+    "requires": ["foundation.final-consonant"],
+    "contrasts": ["를"],
+    "teach": "The object receives the action. Use ++을++ after a consonant or ++를++ after a vowel.",
+    "feedback": {
+      "units": ["object.vowel", "foundation.final-consonant"]
+    }
+  },
+  "object.vowel": {
+    "label": "Object particle after a vowel: 를",
+    "template": "completion",
+    "family": "object-particles",
+    "answer": "를",
+    "instruction": "Choose the object particle",
+    "requires": ["foundation.final-consonant"],
+    "contrasts": ["을"],
+    "teach": "The object receives the action. Use ++를++ after a vowel or ++을++ after a consonant.",
+    "feedback": {
+      "units": ["object.consonant", "foundation.final-consonant"]
+    }
+  },
+  "also": {
+    "label": "Also or too: 도",
+    "template": "completion",
+    "family": "topic-and-addition",
+    "answer": "도",
+    "instruction": "Complete the sentence with \"too\"",
+    "teach": [
+      "Attach ++도++ to the noun to add the meaning \"also\" or \"too\".",
+      "In these examples it takes the place of a topic or object particle."
+    ]
+  },
+  "location.destination": {
+    "label": "Destination with 가다 or 오다: 에",
+    "template": "completion",
+    "family": "location-particles",
+    "answer": "에",
+    "instruction": "Mark the destination",
+    "contrasts": ["에서"],
+    "teach": [
+      "++에++ marks where someone goes or comes.",
+      "Use 에서 instead when marking where an activity happens."
+    ],
+    "feedback": {
+      "units": ["location.action"]
+    }
+  },
+  "location.action": {
+    "label": "Location of an action: 에서",
+    "template": "completion",
+    "family": "location-particles",
+    "answer": "에서",
+    "instruction": "Mark where the action happens",
+    "contrasts": ["에"],
+    "teach": [
+      "++에서++ marks where an activity happens.",
+      "Use 에 instead when marking the destination of a journey."
+    ],
+    "feedback": {
+      "units": ["location.destination"]
+    }
+  },
+  "subject.consonant": {
+    "label": "Subject after a consonant: 이",
+    "template": "completion",
+    "family": "subject-particles",
+    "answer": "이",
+    "instruction": "Choose the subject particle",
+    "requires": ["foundation.final-consonant"],
+    "contrasts": ["가"],
+    "teach": [
+      "Use ++이++ after a written final consonant and ++가++ after a vowel.",
+      "Check the last syllable immediately before the blank."
+    ],
+    "feedback": {
+      "units": ["subject.vowel", "foundation.final-consonant"]
+    }
+  },
+  "subject.vowel": {
+    "label": "Subject after a vowel: 가",
+    "template": "completion",
+    "family": "subject-particles",
+    "answer": "가",
+    "instruction": "Choose the subject particle",
+    "requires": ["foundation.final-consonant"],
+    "contrasts": ["이"],
+    "teach": [
+      "Use ++가++ after a vowel and ++이++ after a written final consonant.",
+      "Check the word immediately before the blank."
+    ],
+    "feedback": {
+      "units": ["subject.consonant", "foundation.final-consonant"]
+    }
+  },
+  "join.nouns": {
+    "label": "Connect nouns with 하고",
+    "template": "completion",
+    "family": "noun-coordination",
+    "answer": "하고",
+    "instruction": "Join the two nouns with the particle meaning \"and\"",
+    "teach": [
+      "Attach ++하고++ to the first noun or noun phrase.",
+      "A particle after the last noun can mark the whole pair."
+    ]
+  }
+}

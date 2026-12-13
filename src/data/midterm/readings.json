@@ -1,0 +1,414 @@
+{
+  "한국": "han guk",
+  "일본": "il bon",
+  "중국": "jung guk",
+  "미국": "mi guk",
+  "영국": "yeong guk",
+  "프랑스": "peu rang seu",
+  "독일": "do gil",
+  "핀란드": "pil lan deu",
+  "러시아": "reo si a",
+  "캐나다": "kae na da",
+  "호주": "ho ju",
+  "브라질": "beu ra jil",
+  "태국": "tae guk",
+  "베트남": "be teu nam",
+
+  "선생님": "seon saeng nim",
+  "교수": "gyo su",
+  "의사": "ui sa",
+  "간호사": "gan ho sa",
+  "요리사": "yo ri sa",
+  "미용사": "mi yong sa",
+  "회사원": "hoe sa won",
+  "은행원": "eun haeng won",
+  "공무원": "gong mu won",
+  "경찰관": "gyeong chal gwan",
+  "경찰": "gyeong chal",
+  "배우": {
+    "reading": "bae u",
+    "contexts": {
+      "vf003": {"label": "Stem", "text": "The stem of 배우다, to learn."},
+      "vf025": {"label": "Stem", "text": "The stem of 배우다, to learn."}
+    }
+  },
+  "영화배우": "yeong hwa bae u",
+  "나라": "na ra",
+  "국가": "guk kka",
+  "국적": "guk jjeok",
+  "직업": "ji geop",
+
+  "안녕하세요": "an nyeong ha se yo",
+  "안녕히": {
+    "reading": "an nyeong hi",
+    "description": {"label": "Meaning", "text": "In peace or well, in a farewell."}
+  },
+  "가세요": {
+    "reading": "ga se yo",
+    "lex": ["go"],
+    "contexts": {
+      "mc105": {"text": "A polite farewell to someone leaving."},
+      "mc106": {"text": "The person addressed is leaving."}
+    }
+  },
+  "계세요": {
+    "reading": "gye se yo",
+    "description": {
+      "label": "Usage",
+      "text": "A polite form of stay, used in a farewell to someone staying."
+    }
+  },
+
+  "노래방": "no rae bang",
+  "부엌": "bu eok",
+  "주방": "ju bang",
+  "계명대학교": "gye myeong dae hak kkyo",
+  "계명대": "gye myeong dae",
+  "경찰서": "gyeong chal seo",
+  "소방서": "so bang seo",
+  "놀이공원": "no ri gong won",
+  "지하철역": "ji ha cheol lyeok",
+  "수영장": "su yeong jang",
+  "공항": "gong hang",
+  "미술관": "mi sul gwan",
+  "주유소": "ju yu so",
+  "호텔": "ho tel",
+  "주차장": "ju cha jang",
+  "우체국": "u che guk",
+  "슈퍼마켓": "syu peo ma ket",
+  "운동장": "un dong jang",
+  "극장": "geuk jjang",
+  "회사": "hoe sa",
+
+  "영어": "yeong eo",
+  "그림": "geu rim",
+  "파티": "pa ti",
+  "편지": "pyeon ji",
+  "게임": "ge im",
+  "과일": "gwa il",
+  "김치": "gim chi",
+  "딸기": "ttal gi",
+  "포도": "po do",
+
+  "돋보기": "dot ppo gi",
+  "들판": "deul pan",
+  "밭": "bat",
+  "달": "dal",
+  "봄": "bom",
+  "숲": "sup",
+  "강": "gang",
+  "공": "gong",
+  "눈": "nun",
+  "말": "mal",
+  "불": "bul",
+  "곰": "gom",
+
+  "이야기하다": "i ya gi ha da",
+  "말하다": "mal ha da",
+  "일하다": "il ha da",
+  "전화하다": "jeon hwa ha da",
+  "운전하다": "un jeon ha da",
+  "결혼하다": "gyeol hon ha da",
+  "앉다": "an tta",
+  "보내다": "bo nae da",
+  "파티하다": "pa ti ha da",
+
+  "앉": {"reading": "an", "lex": ["sit"]},
+  "보내": {"reading": "bo nae", "lex": ["send"]},
+  "들": {
+    "reading": "deul",
+    "contexts": {
+      "mv321": {"text": "The last syllable of the stem 만들. Its vowel is ㅡ."}
+    }
+  },
+  "가": {
+    "reading": "ga",
+    "contexts": {
+      "vf007": {"label": "Stem", "text": "The stem of 가다, to go."},
+      "vf016": {"label": "Stem", "text": "The stem of 가다, to go."}
+    }
+  },
+  "오": {
+    "reading": "o",
+    "contexts": {
+      "vf006": {"label": "Stem", "text": "The stem of 오다, to come."},
+      "vf017": {"label": "Stem", "text": "The stem of 오다, to come."}
+    }
+  },
+  "사": {
+    "reading": "sa",
+    "contexts": {
+      "mg108": {"text": "The last syllable of 미용사."},
+      "vf011": {"label": "Stem", "text": "The stem of 사다, to buy."},
+      "vf019": {"label": "Stem", "text": "The stem of 사다, to buy."}
+    }
+  },
+  "열": {
+    "reading": "yeol",
+    "contexts": {
+      "vf050": {"label": "Stem", "text": "The stem of 열다, to open."},
+      "mv322": {"label": "Stem", "text": "The stem of 열다, to open."}
+    }
+  },
+  "팔": {
+    "reading": "pal",
+    "contexts": {
+      "vf054": {"label": "Stem", "text": "The stem of 팔다, to sell."},
+      "mv320": {"label": "Stem", "text": "The stem of 팔다, to sell."}
+    }
+  },
+  "자": {
+    "reading": "ja",
+    "contexts": {
+      "mv201": {"label": "Stem", "text": "The stem of 자다, to sleep."},
+      "vf044": {"label": "Stem", "text": "The stem of 자다, to sleep."}
+    }
+  },
+
+  "이야기해요": "i ya gi hae yo",
+  "말해요": "mal hae yo",
+  "일해요": "il hae yo",
+  "전화해요": "jeon hwa hae yo",
+  "운전해요": "un jeon hae yo",
+  "결혼해요": "gyeol hon hae yo",
+  "앉아요": "an ja yo",
+  "보내요": "bo nae yo",
+
+  "이야기했어요": "i ya gi hae sseo yo",
+  "말했어요": "mal hae sseo yo",
+  "일했어요": "il hae sseo yo",
+  "전화했어요": "jeon hwa hae sseo yo",
+  "운전했어요": "un jeon hae sseo yo",
+  "결혼했어요": "gyeol hon hae sseo yo",
+  "앉았어요": "an ja sseo yo",
+  "보냈어요": "bo nae sseo yo",
+
+  "찍다": {
+    "reading": "jjik tta",
+    "contexts": {
+      "ac005": {"text": "With 영화, to film or shoot a movie."},
+      "ac009": {"text": "With 사진, to take a photograph."},
+      "hw203": {"text": "With 사진, to take a photograph."},
+      "mc304": {"text": "With 사진, to take a photograph."}
+    }
+  },
+  "찍어요": {
+    "reading": "jji geo yo",
+    "contexts": {
+      "ac005": {"text": "With 영화를, film a movie."},
+      "ac009": {"text": "With 사진을, take a photograph."},
+      "gr025": {"text": "With 사진을, take a photograph."},
+      "mc304": {"text": "With 사진을, take a photograph."},
+      "mr302": {"text": "With 사진을, take a photograph."},
+      "mr305": {"text": "With 사진을, take a photograph."}
+    }
+  },
+
+  "샤오밍": "sya o ming",
+  "샤오밍은": "sya o ming eun",
+  "소영은": "so yeong eun",
+  "소영이에요": "so yeong i e yo",
+  "케빈은": "ke bi neun",
+  "제니퍼는": "je ni peo neun",
+  "제니퍼예요": "je ni peo ye yo",
+  "나는": {"reading": "na neun", "lex": ["i-plain"]},
+  "선생님은": {"reading": "seon saeng ni meun", "lex": ["teacher"]},
+  "선생님이에요": {"reading": "seon saeng ni mi e yo", "lex": ["teacher"]},
+  "은행원은": {"reading": "eun haeng wo neun", "lex": ["bank-employee"]},
+  "은행원이에요": {"reading": "eun haeng wo ni e yo", "lex": ["bank-employee"]},
+  "회사원이에요": {"reading": "hoe sa wo ni e yo", "lex": ["office-worker"]},
+  "의사예요": {"reading": "ui sa ye yo", "lex": ["doctor"]},
+  "간호사예요": {"reading": "gan ho sa ye yo", "lex": ["nurse"]},
+  "요리사예요": {"reading": "yo ri sa ye yo", "lex": ["cook-person"]},
+  "교수예요": {"reading": "gyo su ye yo", "lex": ["professor"]},
+  "미용사예요": {"reading": "mi yong sa ye yo", "lex": ["hairdresser"]},
+
+  "프랑스에": {"reading": "peu rang seu e", "lex": ["france"]},
+  "프랑스에서": {"reading": "peu rang seu e seo", "lex": ["france"]},
+  "노래방에": {"reading": "no rae bang e", "lex": ["karaoke-room"]},
+  "노래방에서": {"reading": "no rae bang e seo", "lex": ["karaoke-room"]},
+  "우체국에서": {"reading": "u che gu ge seo", "lex": ["post-office"]},
+  "영어를": {"reading": "yeong eo reul", "lex": ["english-language"]},
+  "편지를": {"reading": "pyeon ji reul", "lex": ["letter"]},
+
+  "영": {
+    "reading": "yeong",
+    "contexts": {
+      "mg110": {"text": "The last syllable in the name 소영."}
+    }
+  },
+  "밍": {
+    "reading": "ming",
+    "contexts": {
+      "mg103": {"text": "The last syllable in the name 샤오밍."}
+    }
+  },
+  "유": {
+    "reading": "yu",
+    "contexts": {
+      "mg205": {"text": "The last syllable of 우유."}
+    }
+  },
+  "터": {
+    "reading": "teo",
+    "contexts": {
+      "mg206": {"text": "The last syllable of 컴퓨터."}
+    }
+  },
+  "전": {
+    "reading": "jeon",
+    "contexts": {
+      "mg203": {"text": "The last syllable of 텔레비전."}
+    }
+  },
+
+  "학생예요": null,
+  "친구을": null,
+
+  "앉어요": null,
+  "안자요": null,
+  "닫어요": null,
+  "달아요": {
+    "reading": "da ra yo",
+    "contexts": {
+      "vf051": {"text": "Not the requested form of 닫다."}
+    }
+  },
+  "팔어요": null,
+  "파라요": null,
+  "받어요": null,
+  "발아요": null,
+  "읽아요": null,
+  "일거요": null,
+  "찍아요": null,
+  "먹아요": null,
+  "만들아요": null,
+  "만드러요": null,
+  "열아요": null,
+  "여러요": null,
+  "가어요": null,
+  "사어요": null,
+  "만나어요": null,
+  "자어요": null,
+  "보어요": null,
+  "보요": null,
+  "오어요": null,
+  "오요": null,
+  "배와요": null,
+  "배우요": null,
+  "주아요": null,
+  "줘어요": null,
+  "마시요": null,
+  "마샤요": null,
+  "가르처요": null,
+  "가르차요": null,
+  "기다리요": null,
+  "기다라요": null,
+  "쉬아요": null,
+  "보내아요": null,
+
+  "하요": null,
+  "공부하요": null,
+  "일하요": null,
+  "운동하요": null,
+  "숙제하요": null,
+  "전화하요": null,
+  "청소하요": null,
+  "빨래하요": null,
+  "요리하요": null,
+  "노래하요": null,
+  "샤워하요": null,
+  "쇼핑하요": null,
+  "등산하요": null,
+  "이야기하요": null,
+  "말하요": null,
+  "세수하요": null,
+  "운전하요": null,
+  "결혼하요": null,
+
+  "받었어요": null,
+  "발았어요": null,
+  "닫었어요": null,
+  "달았어요": {
+    "reading": "da ra sseo yo",
+    "contexts": {
+      "vf057": {"text": "Not the requested form of 닫다."}
+    }
+  },
+  "앉었어요": null,
+  "앉앗어요": null,
+  "팔었어요": null,
+  "팔앗어요": null,
+  "먹았어요": null,
+  "읽았어요": null,
+  "읽엇어요": null,
+  "찍았어요": null,
+  "찍엇어요": null,
+  "만들았어요": null,
+  "만들엇어요": null,
+  "열았어요": null,
+  "열엇어요": null,
+  "갔아요": null,
+  "가었어요": null,
+  "샀아요": null,
+  "사었어요": null,
+  "만났아요": null,
+  "만나었어요": null,
+  "잤아요": null,
+  "자었어요": null,
+  "왔아요": null,
+  "오었어요": null,
+  "봤아요": null,
+  "보었어요": null,
+  "배웠아요": null,
+  "배왔어요": null,
+  "주았어요": null,
+  "줬아요": null,
+  "마셨아요": null,
+  "마샀어요": null,
+  "가르쳤아요": null,
+  "가르찼어요": null,
+  "기다렸아요": null,
+  "기다랐어요": null,
+  "쉬았어요": null,
+  "쉬엇어요": null,
+  "보냈아요": null,
+  "보냇어요": null,
+
+  "했아요": null,
+  "햇어요": null,
+  "공부했아요": null,
+  "공부하었어요": null,
+  "운동햇어요": null,
+  "운동하었어요": null,
+  "요리했아요": null,
+  "요리하었어요": null,
+  "노래햇어요": null,
+  "노래하었어요": null,
+  "샤워했아요": null,
+  "샤워하었어요": null,
+  "청소햇어요": null,
+  "청소하었어요": null,
+  "전화했아요": null,
+  "전화하었어요": null,
+  "등산햇어요": null,
+  "등산하었어요": null,
+  "숙제햇어요": null,
+  "숙제하었어요": null,
+  "빨래했아요": null,
+  "빨래하었어요": null,
+  "쇼핑햇어요": null,
+  "쇼핑하었어요": null,
+  "말했아요": null,
+  "말하었어요": null,
+  "이야기햇어요": null,
+  "이야기하었어요": null,
+  "세수했아요": null,
+  "세수하었어요": null,
+  "운전햇어요": null,
+  "운전하었어요": null,
+  "결혼했아요": null,
+  "결혼하었어요": null,
+  "일햇어요": null,
+  "일하었어요": null
+}

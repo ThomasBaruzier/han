@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .tile {
+        fill: #c1d8b7;
+      }
+
+      .book {
+        stroke: #1c2d1e;
+      }
+    }
+  </style>
+  <rect class="tile" width="64" height="64" rx="16" fill="#365b43"/>
+  <path
+    class="book"
+    d="M12 15h12a8 8 0 0 1 8 8 8 8 0 0 1 8-8h12v32H40
+      a8 8 0 0 0-8 7 8 8 0 0 0-8-7H12Z M32 23v31"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

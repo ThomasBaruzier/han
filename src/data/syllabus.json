@@ -1,0 +1,140 @@
+{
+  "midterm": [1, 2, 3],
+  "final": [4, 5, 6, 7],
+  "topics": {
+    "people": ["Countries & people", "People"],
+    "places": ["Places & positions", "Places"],
+    "words": ["Everyday vocabulary", "Words"],
+    "actions": ["Actions & descriptions", "Actions"],
+    "grammar": ["Particles & grammar", "Grammar"],
+    "forms": ["Verb forms", "Verb forms"],
+    "food": ["Food & drink", "Food"],
+    "shopping": ["Clothing & shopping", "Shopping"],
+    "numbers": ["Numbers & counters", "Numbers"],
+    "time": ["Time & schedules", "Time"],
+    "money": ["Money & prices", "Prices"],
+    "reading": ["Dialogues & reading", "Reading"]
+  },
+  "lessons": {
+    "1": {
+      "label": "Introductions",
+      "handout": [
+        "school", "kitchen-bueok", "germany", "finland", "money",
+        "mountain", "magnifying-glass", "crop-field", "korea", "canada",
+        "flower", "moon", "france", "australia", "japan", "spring",
+        "kimchi", "home", "forest", "river", "ball", "bag", "china",
+        "brazil", "student", "usa", "hairdresser", "office-worker",
+        "fishing", "snow", "eye", "teacher", "doctor", "clothes",
+        "daytime", "cook-person", "professor", "person", "thailand",
+        "movie-actor", "bank-employee", "uk", "vietnam", "police",
+        "country", "civil-servant", "russia", "nurse", "horse",
+        "speech", "fire", "bear"
+      ]
+    },
+    "2": {
+      "label": "Everyday activities",
+      "handout": [
+        "friend", "and", "classroom", "study-noun", "buy",
+        "exercise-noun", "bakery", "read", "do", "book", "milk",
+        "hanhakchon", "today", "meet", "meal", "gym", "see",
+        "campus-shop", "korean-language", "drink", "photo", "where",
+        "dormitory", "strawberry", "bread", "restaurant", "now",
+        "learn", "keimyung-short", "grape", "coffee", "television",
+        "cola", "what", "we", "photograph", "conversation",
+        "coffee-shop", "orange", "beverage", "library", "teach",
+        "eat", "language-institute", "juice", "bookstore", "computer",
+        "watermelon"
+      ]
+    },
+    "3": {
+      "label": "Places and past activities",
+      "handout": [
+        "place", "market", "bank", "mountain", "convenience-store",
+        "park", "department-store", "cinema", "hospital", "pharmacy",
+        "cook", "laundry", "homework", "sing", "shower", "shop",
+        "come", "go", "clean", "phone", "wait", "beer", "downtown",
+        "apple", "yesterday", "where", "home", "rest", "hike",
+        "clothes", "friend", "photo", "photograph", "friend-home",
+        "have-party", "karaoke-room"
+      ]
+    },
+    "4": {
+      "label": "Locations and directions",
+      "handout": [
+        "position", "which-floor", "left", "right", "beside", "above",
+        "behind", "below", "in-front", "inside", "sino-1", "sino-2",
+        "sino-3", "sino-4", "sino-5", "sino-6", "sino-7", "sino-8",
+        "sino-9", "sino-10", "number", "object", "wardrobe", "laptop",
+        "clothes", "desk", "cup", "eraser", "pencil", "pencil-case",
+        "pillow", "blanket", "bed", "mobile-phone", "clock", "chair",
+        "bag", "umbrella", "store", "furniture-store", "dress-shoes",
+        "shoes", "be-located", "not-located", "fridge", "restroom",
+        "computer", "my-humble", "live", "room"
+      ],
+      "alsoCore": [
+        "bank", "bookstore", "library", "dormitory", "restaurant",
+        "coffee-shop", "cinema", "hanhakchon", "language-institute",
+        "campus-shop", "where", "book", "television"
+      ]
+    },
+    "5": {
+      "label": "Food and ordering",
+      "handout": [
+        "food", "bibimbap", "gimbap", "ramyeon", "pork-cutlet",
+        "tteokbokki", "dumplings", "udon", "bulgogi", "meal-noun",
+        "beverage", "green-tea", "coffee", "iced-coffee", "cola",
+        "juice", "water", "beer", "milk", "tomato", "banana", "orange",
+        "apple", "native-1", "native-2", "native-3", "native-4",
+        "native-5", "native-6", "native-7", "native-8", "native-9",
+        "native-10", "sandwich"
+      ],
+      "alsoCore": [
+        "eat", "drink", "buy", "restaurant", "coffee-shop", "what",
+        "and", "bread", "wait"
+      ]
+    },
+    "6": {
+      "label": "Time and making plans",
+      "handout": [
+        "daily-routine", "get-up", "wash-face", "eat-breakfast",
+        "brush-teeth", "eat-lunch", "eat-dinner", "homework-noun",
+        "television", "sleep", "time", "morning", "midday", "evening",
+        "night", "monday", "tuesday", "wednesday", "thursday", "friday",
+        "saturday", "sunday", "weekend", "weekday", "day-before",
+        "yesterday", "today", "tomorrow", "day-after", "together",
+        "what-kind", "taekwondo", "good", "usually", "when", "school",
+        "what-time", "am", "pm"
+      ],
+      "alsoCore": [
+        "movie", "meet", "homework", "take-walk", "exercise", "go",
+        "see", "now", "mountain", "dormitory", "library", "shop",
+        "native-1", "native-2", "native-3", "native-4", "native-5",
+        "native-6", "native-7", "native-8", "native-9", "native-10",
+        "sino-1", "sino-2", "sino-3", "sino-4", "sino-5", "sino-6",
+        "sino-7", "sino-8", "sino-9", "sino-10"
+      ]
+    },
+    "7": {
+      "label": "Shopping and prices",
+      "handout": [
+        "clothing-store", "hat", "t-shirt", "sunglasses", "jeans",
+        "skirt", "trousers", "boots", "sneakers", "wear-clothes",
+        "wear-shoes", "wear-head", "mart", "soap", "towel", "tissue",
+        "toothpaste", "toothbrush", "snack", "candy", "chocolate",
+        "ice-cream", "cake", "goods", "then", "this", "that-near",
+        "that-far", "too-much", "camera", "all", "try-once",
+        "watermelon", "total", "dress", "ask-price", "how-about",
+        "request-this", "have", "not-have", "tasty", "not-tasty",
+        "many", "few", "big", "small", "cheap", "expensive", "money",
+        "won-10", "won-50", "won-100", "won-500", "won-1000",
+        "won-5000", "won-10000", "won-50000", "won-100000",
+        "won-1000000", "won-10000000"
+      ],
+      "alsoCore": [
+        "buy", "shop", "clothes", "shoes", "dress-shoes", "bag",
+        "clock", "mobile-phone", "store", "apple", "orange", "banana",
+        "tomato", "downtown", "count-item", "count-bottle", "count-cup"
+      ]
+    }
+  }
+}

@@ -1,0 +1,441 @@
+{
+  "학생": "hak ssaeng",
+  "사람": "sa ram",
+  "친구": "chin gu",
+  "저": {
+    "reading": "jeo",
+    "contexts": {
+      "cp037": {"text": "I or me, in humble speech."},
+      "gr003": {"text": "I or me, in humble speech."},
+      "gr008": {"text": "I or me, in humble speech."},
+      "gr036": {"text": "I or me, in humble speech."},
+      "mc103": {"text": "I or me, in humble speech."},
+      "mg201 jn505": {"text": "I or me, in humble speech."}
+    }
+  },
+  "나": "na",
+  "우리": "u ri",
+  "이름": "i reum",
+  "씨": "ssi",
+  "만나서": {"reading": "man na seo", "lex": ["meet"]},
+  "반가워요": {
+    "reading": "ban ga wo yo",
+    "description": {"label": "Meaning", "text": "Glad to see or meet someone."}
+  },
+  "이름이": {"reading": "i reu mi", "lex": ["name"]},
+  "이름을": {"reading": "i reu meul", "lex": ["name"]},
+  "뭐예요": {
+    "reading": "mwo ye yo",
+    "description": {"label": "Meaning", "text": "What is it?"}
+  },
+  "어느": {
+    "reading": "eo neu",
+    "description": {"label": "Meaning", "text": "Which."}
+  },
+  "사람이에요": {"reading": "sa ra mi e yo", "lex": ["person"]},
+  "네": "ne",
+  "아니요": "a ni yo",
+
+  "학교": "hak kkyo",
+  "교실": "gyo sil",
+  "어학당": "eo hak ttang",
+  "기숙사": "gi suk ssa",
+  "도서관": "do seo gwan",
+  "서점": "seo jeom",
+  "매점": "mae jeom",
+  "집": "jip",
+  "식당": "sik ttang",
+  "커피숍": "keo pi syop",
+  "빵집": "ppang jjip",
+  "시장": "si jang",
+  "편의점": "pyeo nui jeom",
+  "백화점": "bae kwa jeom",
+  "은행": "eun haeng",
+  "병원": "byeong won",
+  "약국": "yak kkuk",
+  "영화관": "yeong hwa gwan",
+  "체육관": "che yuk kkwan",
+  "공원": "gong won",
+  "산": "san",
+  "시내": "si nae",
+  "장소": "jang so",
+  "한학촌": "han hak chon",
+  "화장실": "hwa jang sil",
+  "옷가게": "ot kka ge",
+  "방": {
+    "reading": "bang",
+    "description": {"label": "Meaning", "text": "Room."}
+  },
+
+  "책": "chaek",
+  "사진": "sa jin",
+  "컴퓨터": "keom pyu teo",
+  "텔레비전": "tel le bi jeon",
+  "한국어": "han gu geo",
+  "옷": "ot",
+  "가방": "ga bang",
+  "돈": "don",
+  "영화": "yeong hwa",
+  "카메라": "ka me ra",
+  "모자": "mo ja",
+  "꽃": "kkot",
+  "공부": "gong bu",
+  "운동": "un dong",
+  "이야기": "i ya gi",
+  "낚시": "nak ssi",
+  "산책하다": {"reading": "san chae ka da", "lex": ["take-walk"]},
+  "산책을": {
+    "reading": "san chae geul",
+    "description": {"label": "Base meaning", "text": "A walk."}
+  },
+
+  "밥": "bap",
+  "빵": "ppang",
+  "사과": "sa gwa",
+  "오렌지": "o ren ji",
+  "수박": "su bak",
+  "우유": "u yu",
+  "커피": "keo pi",
+  "주스": "ju seu",
+  "콜라": "kol la",
+  "음료수": "eum nyo su",
+  "맥주": "maek jju",
+  "오늘": "o neul",
+  "지금": "ji geum",
+  "어제": "eo je",
+  "낮": "nat",
+  "뭐": "mwo",
+  "무엇": "mu eot",
+  "어디": "eo di",
+  "그리고": "geu ri go",
+
+  "가다": "ga da",
+  "오다": "o da",
+  "만나다": "man na da",
+  "사다": "sa da",
+  "보다": "bo da",
+  "먹다": "meok tta",
+  "마시다": "ma si da",
+  "읽다": "ik tta",
+  "찍다": "jjik tta",
+  "하다": "ha da",
+  "공부하다": "gong bu ha da",
+  "배우다": "bae u da",
+  "가르치다": "ga reu chi da",
+  "운동하다": "un dong ha da",
+  "숙제하다": "suk jje ha da",
+  "쉬다": "swi da",
+  "자다": "ja da",
+  "기다리다": "gi da ri da",
+  "청소하다": "cheong so ha da",
+  "빨래하다": "ppal lae ha da",
+  "요리하다": "yo ri ha da",
+  "노래하다": "no rae ha da",
+  "샤워하다": "sya wo ha da",
+  "세수하다": "se su ha da",
+  "쇼핑하다": "syo ping ha da",
+  "등산하다": "deung san ha da",
+  "만들다": "man deul da",
+  "열다": "yeol da",
+  "닫다": "dat tta",
+  "주다": "ju da",
+  "받다": "bat tta",
+  "팔다": "pal da",
+
+  "가": "ga",
+  "오": "o",
+  "만나": "man na",
+  "사": "sa",
+  "보": "bo",
+  "먹": "meok",
+  "마시": "ma si",
+  "읽": "ik",
+  "찍": "jjik",
+  "하": {"reading": "ha", "lex": ["do"]},
+  "해": {"reading": "hae", "lex": ["do"]},
+  "가르치": "ga reu chi",
+  "쉬": "swi",
+  "자": "ja",
+  "기다리": "gi da ri",
+  "만들": "man deul",
+  "열": "yeol",
+  "닫": "dat",
+  "주": "ju",
+  "받": "bat",
+  "팔": "pal",
+
+  "가요": "ga yo",
+  "와요": "wa yo",
+  "만나요": "man na yo",
+  "사요": "sa yo",
+  "봐요": "bwa yo",
+  "먹어요": "meo geo yo",
+  "마셔요": "ma syeo yo",
+  "읽어요": "il geo yo",
+  "찍어요": "jji geo yo",
+  "해요": "hae yo",
+  "공부해요": "gong bu hae yo",
+  "배워요": "bae wo yo",
+  "가르쳐요": "ga reu cheo yo",
+  "운동해요": "un dong hae yo",
+  "숙제해요": "suk jje hae yo",
+  "쉬어요": "swi eo yo",
+  "자요": "ja yo",
+  "기다려요": "gi da ryeo yo",
+  "청소해요": "cheong so hae yo",
+  "빨래해요": "ppal lae hae yo",
+  "요리해요": "yo ri hae yo",
+  "노래해요": "no rae hae yo",
+  "샤워해요": "sya wo hae yo",
+  "세수해요": "se su hae yo",
+  "쇼핑해요": "syo ping hae yo",
+  "등산해요": "deung san hae yo",
+  "만들어요": "man deu reo yo",
+  "열어요": "yeo reo yo",
+  "닫아요": "da da yo",
+  "줘요": "jwo yo",
+  "받아요": "ba da yo",
+  "팔아요": "pa ra yo",
+
+  "갔어요": "ga sseo yo",
+  "왔어요": "wa sseo yo",
+  "만났어요": "man na sseo yo",
+  "샀어요": "sa sseo yo",
+  "봤어요": "bwa sseo yo",
+  "먹었어요": "meo geo sseo yo",
+  "마셨어요": "ma syeo sseo yo",
+  "읽었어요": "il geo sseo yo",
+  "찍었어요": "jji geo sseo yo",
+  "했어요": "hae sseo yo",
+  "공부했어요": "gong bu hae sseo yo",
+  "배웠어요": "bae wo sseo yo",
+  "가르쳤어요": "ga reu cheo sseo yo",
+  "운동했어요": "un dong hae sseo yo",
+  "숙제했어요": "suk jje hae sseo yo",
+  "쉬었어요": "swi eo sseo yo",
+  "잤어요": "ja sseo yo",
+  "기다렸어요": "gi da ryeo sseo yo",
+  "청소했어요": "cheong so hae sseo yo",
+  "빨래했어요": "ppal lae hae sseo yo",
+  "요리했어요": "yo ri hae sseo yo",
+  "노래했어요": "no rae hae sseo yo",
+  "샤워했어요": "sya wo hae sseo yo",
+  "세수했어요": "se su hae sseo yo",
+  "쇼핑했어요": "syo ping hae sseo yo",
+  "등산했어요": "deung san hae sseo yo",
+  "만들었어요": "man deu reo sseo yo",
+  "열었어요": "yeo reo sseo yo",
+  "닫았어요": "da da sseo yo",
+  "줬어요": "jwo sseo yo",
+  "받았어요": "ba da sseo yo",
+  "팔았어요": "pa ra sseo yo",
+
+  "소영": "so yeong",
+  "상우": "sang u",
+  "케빈": "ke bin",
+  "제니퍼": "je ni peo",
+  "피에르": "pi e reu",
+  "요시": "yo si",
+  "아사코": "a sa ko",
+
+  "저는": {"reading": "jeo neun", "lex": ["i-polite"]},
+  "저도": {"reading": "jeo do", "lex": ["i-polite"]},
+  "우리는": {"reading": "u ri neun", "lex": ["we"]},
+  "우리를": {"reading": "u ri reul", "lex": ["we"]},
+  "씨는": {"reading": "ssi neun", "lex": ["name-title"]},
+  "씨를": {"reading": "ssi reul", "lex": ["name-title"]},
+  "씨도": {"reading": "ssi do", "lex": ["name-title"]},
+  "학생은": {"reading": "hak ssaeng eun", "lex": ["student"]},
+  "학생이에요": {"reading": "hak ssaeng i e yo", "lex": ["student"]},
+  "친구는": {"reading": "chin gu neun", "lex": ["friend"]},
+  "친구가": {"reading": "chin gu ga", "lex": ["friend"]},
+  "친구를": {"reading": "chin gu reul", "lex": ["friend"]},
+
+  "학교에": {"reading": "hak kkyo e", "lex": ["school"]},
+  "학교에서": {"reading": "hak kkyo e seo", "lex": ["school"]},
+  "도서관에": {"reading": "do seo gwa ne", "lex": ["library"]},
+  "도서관에서": {"reading": "do seo gwa ne seo", "lex": ["library"]},
+  "서점에": {"reading": "seo jeo me", "lex": ["bookstore"]},
+  "서점에서": {"reading": "seo jeo me seo", "lex": ["bookstore"]},
+  "매점에서": {"reading": "mae jeo me seo", "lex": ["campus-shop"]},
+  "집에": {"reading": "ji be", "lex": ["home"]},
+  "집에서": {"reading": "ji be seo", "lex": ["home"]},
+  "식당에": {"reading": "sik ttang e", "lex": ["restaurant"]},
+  "식당에서": {"reading": "sik ttang e seo", "lex": ["restaurant"]},
+  "커피숍에": {"reading": "keo pi syo be", "lex": ["coffee-shop"]},
+  "커피숍에서": {"reading": "keo pi syo be seo", "lex": ["coffee-shop"]},
+  "시장에": {"reading": "si jang e", "lex": ["market"]},
+  "시장에서": {"reading": "si jang e seo", "lex": ["market"]},
+  "백화점에": {"reading": "bae kwa jeo me", "lex": ["department-store"]},
+  "백화점에서": {"reading": "bae kwa jeo me seo", "lex": ["department-store"]},
+  "영화관에": {"reading": "yeong hwa gwa ne", "lex": ["cinema"]},
+  "영화관에서": {"reading": "yeong hwa gwa ne seo", "lex": ["cinema"]},
+  "공원에": {"reading": "gong wo ne", "lex": ["park"]},
+  "공원에서": {"reading": "gong wo ne seo", "lex": ["park"]},
+  "어디에": {"reading": "eo di e", "lex": ["where"]},
+  "어디에서": {"reading": "eo di e seo", "lex": ["where"]},
+
+  "책을": {"reading": "chae geul", "lex": ["book"]},
+  "사진을": {"reading": "sa ji neul", "lex": ["photo"]},
+  "컴퓨터를": {"reading": "keom pyu teo reul", "lex": ["computer"]},
+  "텔레비전을": {"reading": "tel le bi jeo neul", "lex": ["television"]},
+  "한국어를": {"reading": "han gu geo reul", "lex": ["korean-language"]},
+  "옷을": {"reading": "o seul", "lex": ["clothes"]},
+  "영화를": {"reading": "yeong hwa reul", "lex": ["movie"]},
+  "운동을": {"reading": "un dong eul", "lex": ["exercise-noun"]},
+  "이야기를": {"reading": "i ya gi reul", "lex": ["conversation"]},
+  "밥을": {"reading": "ba beul", "lex": ["meal"]},
+  "빵을": {"reading": "ppang eul", "lex": ["bread"]},
+  "사과를": {"reading": "sa gwa reul", "lex": ["apple"]},
+  "우유를": {"reading": "u yu reul", "lex": ["milk"]},
+  "커피를": {"reading": "keo pi reul", "lex": ["coffee"]},
+  "주스를": {"reading": "ju seu reul", "lex": ["juice"]},
+  "음료수를": {"reading": "eum nyo su reul", "lex": ["beverage"]},
+  "오늘은": {"reading": "o neu reun", "lex": ["today"]},
+  "숙제를": {
+    "reading": "suk jje reul",
+    "description": {"label": "Base meaning", "text": "Homework."}
+  },
+  "노래를": {
+    "reading": "no rae reul",
+    "description": {"label": "Base meaning", "text": "A song."}
+  },
+
+  "받침": {
+    "reading": "bat chim",
+    "description": {
+      "label": "Meaning",
+      "text": "A final consonant at the bottom of a syllable block."
+    }
+  },
+  "다": {
+    "reading": "da",
+    "description": {
+      "label": "Function",
+      "text": "Dictionary-form ending for verbs and descriptive verbs."
+    }
+  },
+  "요": {
+    "reading": "yo",
+    "description": {"label": "Function", "text": "Polite ending in these examples."}
+  },
+  "아": {
+    "reading": "a",
+    "description": {
+      "label": "Form",
+      "text": "The syllable 아 in a verb or adjective ending."
+    }
+  },
+  "어": {
+    "reading": "eo",
+    "description": {
+      "label": "Form",
+      "text": "The syllable 어 in a verb or adjective ending."
+    },
+    "contexts": {
+      "ev005": {"label": "Function", "text": "A suffix in many language names."}
+    }
+  },
+  "아요": {
+    "reading": "a yo",
+    "description": {"label": "Function", "text": "Polite present ending."}
+  },
+  "어요": {
+    "reading": "eo yo",
+    "description": {"label": "Function", "text": "Polite present ending."}
+  },
+  "았어요": {
+    "reading": "a sseo yo",
+    "description": {"label": "Function", "text": "Polite past ending."}
+  },
+  "었어요": {
+    "reading": "eo sseo yo",
+    "description": {"label": "Function", "text": "Polite past ending."}
+  },
+  "원": {
+    "reading": "won",
+    "description": {"label": "Meaning", "text": "Won, the Korean currency."},
+    "contexts": {
+      "cp023": {"label": "Function", "text": "A suffix used in some job titles."}
+    }
+  },
+  "은": {
+    "reading": "eun",
+    "description": {"label": "Function", "text": "Topic marker after a consonant."}
+  },
+  "는": {
+    "reading": "neun",
+    "description": {"label": "Function", "text": "Topic marker after a vowel."}
+  },
+  "을": {
+    "reading": "eul",
+    "description": {"label": "Function", "text": "Object marker after a consonant."},
+    "contexts": {
+      "su602 su603 su604 su605 su607 su608 su609 su610 su611 su612": {
+        "label": "Ending",
+        "text": "Part of the suggestion ending 을까요 after a consonant other than ㄹ."
+      }
+    }
+  },
+  "를": {
+    "reading": "reul",
+    "description": {"label": "Function", "text": "Object marker after a vowel."}
+  },
+  "이에요": {
+    "reading": "i e yo",
+    "description": {
+      "label": "Function",
+      "text": "Polite identification ending after a consonant: am, is, or are."
+    }
+  },
+  "예요": {
+    "reading": "ye yo",
+    "description": {
+      "label": "Function",
+      "text": "Polite identification ending after a vowel: am, is, or are."
+    }
+  },
+  "도": {
+    "reading": "do",
+    "description": {"label": "Meaning", "text": "Also or too."}
+  },
+  "에": {
+    "reading": "e",
+    "description": {
+      "label": "Function",
+      "text": "Marks a destination, a static location or the time of an event."
+    }
+  },
+  "에서": {
+    "reading": "e seo",
+    "description": {
+      "label": "Function",
+      "text": "Marks where an action happens. It can also mean \"from\"."
+    }
+  },
+
+  "ㄱ": null,
+  "ㄴ": null,
+  "ㄷ": null,
+  "ㄹ": null,
+  "ㅁ": null,
+  "ㅂ": null,
+  "ㅃ": null,
+  "ㅅ": null,
+  "ㅆ": null,
+  "ㅇ": null,
+  "ㄺ": null,
+  "ㄵ": null,
+  "ㅏ": null,
+  "ㅐ": null,
+  "ㅓ": null,
+  "ㅕ": null,
+  "ㅖ": null,
+  "ㅗ": null,
+  "ㅘ": null,
+  "ㅜ": null,
+  "ㅝ": null,
+  "ㅟ": null,
+  "ㅡ": null,
+  "ㅣ": null
+}

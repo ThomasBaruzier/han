@@ -1,0 +1,1356 @@
+{
+  "위치": "wi chi",
+  "몇": "myeot",
+  "층": "cheung",
+  "왼쪽": "oen jjok",
+  "오른쪽": "o reun jjok",
+  "옆": "yeop",
+  "위": "wi",
+  "뒤": "dwi",
+  "아래": "a rae",
+  "밑": "mit",
+  "앞": "ap",
+  "안": {
+    "reading": "an",
+    "contexts": {
+      "rr701 rr702 rr705 rr706": {
+        "label": "Negation",
+        "text": "Before 샀어요, 안 means did not: 안 샀어요 means did not buy."
+      }
+    }
+  },
+  "밖": "bak",
+  "숫자": "sut jja",
+  "사물": "sa mul",
+  "옷장": "ot jjang",
+  "노트북": "no teu buk",
+  "책상": "chaek ssang",
+  "컵": "keop",
+  "지우개": "ji u gae",
+  "연필": "yeon pil",
+  "필통": "pil tong",
+  "베개": "be gae",
+  "이불": "i bul",
+  "침대": "chim dae",
+  "휴대전화": "hyu dae jeon hwa",
+  "시계": "si gye",
+  "의자": "ui ja",
+  "우산": "u san",
+  "가게": "ga ge",
+  "가구점": "ga gu jeom",
+  "구두": "gu du",
+  "신발": "sin bal",
+  "있다": {
+    "reading": "it tta",
+    "contexts": {
+      "lo401 lo402 lo403 lo404": {
+        "text": "To be present or located somewhere."
+      }
+    }
+  },
+  "없다": {
+    "reading": "eop tta",
+    "contexts": {
+      "lo401 lo402 lo403 lo404": {
+        "text": "To be absent from a place."
+      }
+    }
+  },
+  "냉장고": "naeng jang go",
+  "제": "je",
+  "살다": "sal da",
+  "창문": "chang mun",
+  "소파": "so pa",
+  "공책": "gong chaek",
+  "볼펜": "bol pen",
+
+  "여기": {
+    "reading": "yeo gi",
+    "description": {"label": "Meaning", "text": "Here or this place."}
+  },
+  "여기가": {
+    "reading": "yeo gi ga",
+    "description": {"label": "Meaning", "text": "Here, marked as the subject."}
+  },
+  "학교예요": {"reading": "hak kkyo ye yo", "lex": ["school"]},
+  "있어요": {
+    "reading": "i sseo yo",
+    "lex": ["be-located", "have"],
+    "description": {
+      "label": "Meaning",
+      "text": "Is present or available. With a person as the topic, it can mean have."
+    },
+    "contexts": {
+      "lo401 lo402 lo404 lo409 lo410": {
+        "text": "Is at the stated location."
+      },
+      "ex401 ex402 ex403 ex404 ex405": {
+        "text": "Is there or is present."
+      },
+      "ps701 ps703 ps705 ps706 ps707 tr709": {
+        "text": "Has the item or has it available."
+      },
+      "ps708": {
+        "text": "With 어디에, asks where it is. Without it, can ask if it is available."
+      },
+      "ta605 ca604": {
+        "text": "There is a class on the stated days."
+      }
+    }
+  },
+  "없어요": {
+    "reading": "eop sseo yo",
+    "lex": ["not-located", "not-have"],
+    "description": {
+      "label": "Meaning",
+      "text": "Is absent or unavailable. It can also mean do not have."
+    },
+    "contexts": {
+      "lo403 ex401 ex402 ex403 ex404 ex405 rr405 rr406": {
+        "text": "Is not present in the stated place."
+      },
+      "ps702 ps704 ps705 ps706 ps707": {
+        "text": "Does not have the item or does not have it available."
+      }
+    }
+  },
+  "살아요": {"reading": "sa ra yo", "lex": ["live"]},
+  "침": {
+    "reading": "chim",
+    "contexts": {
+      "lf402": {"text": "The first syllable of 침대. It ends with ㅁ."}
+    }
+  },
+  "필": {
+    "reading": "pil",
+    "contexts": {
+      "lf401": {"text": "The last syllable of 연필. It ends with ㄹ."}
+    }
+  },
+  "구": {
+    "reading": "gu",
+    "contexts": {
+      "sg407": {"text": "The last syllable of 친구."}
+    }
+  },
+  "자": {
+    "reading": "ja",
+    "contexts": {
+      "sg406": {"text": "The last syllable of 의자."},
+      "ps704": {"text": "The last syllable of 모자."}
+    }
+  },
+  "대": {
+    "reading": "dae",
+    "contexts": {
+      "lf402": {"text": "The last syllable of 침대."}
+    }
+  },
+  "기": {
+    "reading": "gi",
+    "contexts": {
+      "sg408": {"text": "The last syllable of 여기."}
+    }
+  },
+  "계": {
+    "reading": "gye",
+    "contexts": {
+      "sg409": {"text": "The last syllable of 시계."}
+    }
+  },
+  "빈": {
+    "reading": "bin",
+    "contexts": {
+      "sg405 sg410": {"text": "The last syllable in the name 케빈."}
+    }
+  },
+  "케빈이": "ke bi ni",
+  "씨가": {"reading": "ssi ga", "lex": ["name-title"]},
+  "학생이": {"reading": "hak ssaeng i", "lex": ["student"]},
+  "책이": {"reading": "chae gi", "lex": ["book"]},
+  "연필이": {"reading": "yeon pi ri", "lex": ["pencil"]},
+  "연필하고": {"reading": "yeon pil ha go", "lex": ["pencil"]},
+  "지우개가": {"reading": "ji u gae ga", "lex": ["eraser"]},
+  "지우개는": {"reading": "ji u gae neun", "lex": ["eraser"]},
+  "책상이": {"reading": "chaek ssang i", "lex": ["desk"]},
+  "책상하고": {"reading": "chaek ssang ha go", "lex": ["desk"]},
+  "의자가": {"reading": "ui ja ga", "lex": ["chair"]},
+  "침대하고": {"reading": "chim dae ha go", "lex": ["bed"]},
+  "옷장이": {"reading": "ot jjang i", "lex": ["wardrobe"]},
+  "가방이": {"reading": "ga bang i", "lex": ["bag"]},
+  "가방은": {"reading": "ga bang eun", "lex": ["bag"]},
+  "가방을": {"reading": "ga bang eul", "lex": ["bag"]},
+  "시계가": {"reading": "si gye ga", "lex": ["clock"]},
+  "필통이": {"reading": "pil tong i", "lex": ["pencil-case"]},
+  "필통에": {"reading": "pil tong e", "lex": ["pencil-case"]},
+  "필통에는": {"reading": "pil tong e neun", "lex": ["pencil-case"]},
+  "컴퓨터가": {"reading": "keom pyu teo ga", "lex": ["computer"]},
+  "노트북이": {"reading": "no teu bu gi", "lex": ["laptop"]},
+  "우산이": {"reading": "u sa ni", "lex": ["umbrella"]},
+  "빵하고": {"reading": "ppang ha go", "lex": ["bread"]},
+  "우유가": {"reading": "u yu ga", "lex": ["milk"]},
+  "방이": {"reading": "bang i", "lex": ["room"]},
+  "방은": {"reading": "bang eun", "lex": ["room"]},
+  "방에": {"reading": "bang e", "lex": ["room"]},
+  "기숙사에": {"reading": "gi suk ssa e", "lex": ["dormitory"]},
+  "기숙사에서": {"reading": "gi suk ssa e seo", "lex": ["dormitory"]},
+  "한학촌에서": {"reading": "han hak cho ne seo", "lex": ["hanhakchon"]},
+  "도서관이": {"reading": "do seo gwa ni", "lex": ["library"]},
+  "커피숍은": {"reading": "keo pi syo beun", "lex": ["coffee-shop"]},
+  "은행이": {"reading": "eun haeng i", "lex": ["bank"]},
+  "서점이": {"reading": "seo jeo mi", "lex": ["bookstore"]},
+  "영화관이": {"reading": "yeong hwa gwa ni", "lex": ["cinema"]},
+  "화장실이": {"reading": "hwa jang si ri", "lex": ["restroom"]},
+  "층에": {"reading": "cheung e", "lex": ["floor"]},
+  "층하고": {"reading": "cheung ha go", "lex": ["floor"]},
+  "층에서": {"reading": "cheung e seo", "lex": ["floor"]},
+  "옆에": {"reading": "yeo pe", "lex": ["beside"]},
+  "위에": {"reading": "wi e", "lex": ["above"]},
+  "아래에": {"reading": "a rae e", "lex": ["below"]},
+  "앞에": {"reading": "a pe", "lex": ["in-front"]},
+  "뒤에": {"reading": "dwi e", "lex": ["behind"]},
+  "안에": {"reading": "a ne", "lex": ["inside"]},
+  "밖에": {
+    "reading": "ba kke",
+    "lex": ["outside"],
+    "contexts": {
+      "pn407": {"text": "Outside the room, not the particle meaning only."}
+    }
+  },
+  "왼쪽에": {"reading": "oen jjo ge", "lex": ["left"]},
+  "오른쪽에": {"reading": "o reun jjo ge", "lex": ["right"]},
+
+  "일": "il",
+  "이": {
+    "reading": "i",
+    "contexts": {
+      "sg401 sg402 sg403 sg404 sg405 sg406 sg407 sg408 sg409 sg410 sg411 sg412 jn404": {
+        "label": "Function",
+        "text": "Subject particle after a consonant."
+      },
+      "ps701 ps702 ps703 ps704 ta601 ta602 ta603 ta604 ta605 ta606": {
+        "label": "Function",
+        "text": "Subject particle after a consonant."
+      },
+      "fl401 fl402 fl404 fl406 ar603": {
+        "label": "Number",
+        "text": "Two, in a floor number."
+      },
+      "nu502 nu507": {
+        "label": "Number",
+        "text": "Two in the Sino-Korean number system."
+      },
+      "mi012 mi032 mi052 tc601": {
+        "label": "Number",
+        "text": "Two, in a number of minutes."
+      },
+      "dm701 dm702 dm703 dm704 dm705": {
+        "text": "This, pointing to something near the speaker."
+      },
+      "ad701 tr712 tr713 sh701 sh702 rr703 rr704": {
+        "text": "This, before a noun."
+      }
+    }
+  },
+  "삼": "sam",
+  "육": "yuk",
+  "칠": "chil",
+  "십": "sip",
+  "가": {
+    "reading": "ga",
+    "contexts": {
+      "sg401 sg402 sg403 sg404 sg405 sg406 sg407 sg408 sg409 sg410 sg411 sg412 jn404": {
+        "label": "Function",
+        "text": "Subject particle after a vowel."
+      },
+      "ps701 ps702 ps703 ps704 ta601 ta602 ta603 ta604 ta605 ta606": {
+        "label": "Function",
+        "text": "Subject particle after a vowel."
+      },
+      "su601 tr704": {"label": "Stem", "text": "The stem of 가다, to go."},
+      "tr706": {"text": "Go, in 가 보세요 (try going)."}
+    }
+  },
+  "저": {
+    "reading": "jeo",
+    "contexts": {
+      "dm701 dm702 dm703 dm705 sh702 rr703 rr704": {
+        "text": "That over there, away from both speakers."
+      },
+      "dm704": {
+        "text": "Before 모자, this points to a distant hat. In 저는 it means I."
+      }
+    }
+  },
+  "하고": {
+    "reading": "ha go",
+    "description": {
+      "label": "Function",
+      "text": "After a noun, connects it to another noun with the meaning and."
+    },
+    "contexts": {
+      "ax506": {"text": "Here 하다 takes 고 before 싶어요: want to do."}
+    }
+  },
+
+  "음식": "eum sik",
+  "비빔밥": "bi bim ppap",
+  "김밥": "gim bap",
+  "라면": "ra myeon",
+  "돈가스": "don ga seu",
+  "떡볶이": "tteok ppo kki",
+  "만두": "man du",
+  "우동": "u dong",
+  "불고기": "bul go gi",
+  "식사": "sik ssa",
+  "음료": "eum nyo",
+  "녹차": "nok cha",
+  "아이스커피": "a i seu keo pi",
+  "물": "mul",
+  "토마토": "to ma to",
+  "바나나": "ba na na",
+  "샌드위치": "saen deu wi chi",
+  "어서": {
+    "reading": "eo seo",
+    "description": {
+      "label": "Usage",
+      "text": "Part of the welcoming expression 어서 오세요."
+    }
+  },
+  "오세요": {"reading": "o se yo", "lex": ["come"]},
+  "드릴까요": {
+    "reading": "deu ril kka yo",
+    "description": {
+      "label": "Meaning",
+      "text": "Shall I give you something? A polite offer."
+    }
+  },
+  "잠깐만": {
+    "reading": "jam kkan man",
+    "description": {"label": "Meaning", "text": "Just a moment."}
+  },
+  "기다리세요": {"reading": "gi da ri se yo", "lex": ["wait"]},
+  "여기요": {
+    "reading": "yeo gi yo",
+    "contexts": {
+      "fq521 or509": {
+        "label": "Usage",
+        "text": "Calling for attention at a restaurant."
+      }
+    }
+  },
+  "주세요": {
+    "reading": "ju se yo",
+    "description": {"label": "Meaning", "text": "Please give me."}
+  },
+  "좋아하다": "jo a ha da",
+  "좋아해요": {"reading": "jo a hae yo", "lex": ["like"]},
+  "냉면": "naeng myeon",
+  "햄버거": "haem beo geo",
+  "피자": "pi ja",
+  "스파게티": "seu pa ge ti",
+  "쿠키": "ku ki",
+  "홍차": "hong cha",
+  "유자차": "yu ja cha",
+  "사이다": "sa i da",
+  "치킨": "chi kin",
+
+  "하나": "ha na",
+  "둘": "dul",
+  "셋": "set",
+  "넷": "net",
+  "다섯": "da seot",
+  "여섯": "yeo seot",
+  "일곱": "il gop",
+  "여덟": "yeo deol",
+  "아홉": "a hop",
+  "한": {"reading": "han", "lex": ["native-1"]},
+  "두": {"reading": "du", "lex": ["native-2"]},
+  "세": {"reading": "se", "lex": ["native-3"]},
+  "네": {
+    "reading": "ne",
+    "contexts": {
+      "nu504 nu506 nu507 nu508 nu509 nu510 nu511 ct505 ct509": {
+        "label": "Number",
+        "text": "Four before a counter."
+      }
+    }
+  },
+  "개": "gae",
+  "병": "byeong",
+  "잔": "jan",
+  "그릇": "geu reut",
+  "하나하고": {"reading": "ha na ha go", "lex": ["native-1"]},
+  "개하고": {"reading": "gae ha go", "lex": ["count-item"]},
+  "잔하고": {"reading": "jan ha go", "lex": ["count-cup"]},
+  "그릇하고": {"reading": "geu reu ta go", "lex": ["count-bowl"]},
+  "병을": {"reading": "byeong eul", "lex": ["count-bottle"]},
+
+  "고": {
+    "reading": "go",
+    "description": {
+      "label": "Function",
+      "text": "An ending that connects a stem to what follows."
+    },
+    "contexts": {
+      "ds501 ds502 ds503 ds504 ds505 ds506 ds507 ds508 ax505 ax506 eu716 tr707": {
+        "text": "Part of 고 싶어요, expressing a desire to do something."
+      },
+      "eu715": {
+        "text": "Connects two descriptions: big and heavy."
+      }
+    }
+  },
+  "싶어요": {
+    "reading": "si peo yo",
+    "description": {"label": "Meaning", "text": "Want to, after an action with 고."}
+  },
+  "싶었어요": {
+    "reading": "si peo sseo yo",
+    "description": {"label": "Meaning", "text": "Wanted to, in the past."}
+  },
+  "먹고": {"reading": "meok kko", "lex": ["eat"]},
+  "마시고": {"reading": "ma si go", "lex": ["drink"]},
+  "가고": {"reading": "ga go", "lex": ["go"]},
+  "오고": {"reading": "o go", "lex": ["come"]},
+  "사고": {"reading": "sa go", "lex": ["buy"]},
+  "보고": {"reading": "bo go", "lex": ["see"]},
+  "읽고": {"reading": "il kko", "lex": ["read"]},
+  "쉬고": {"reading": "swi go", "lex": ["rest"]},
+  "자고": {"reading": "ja go", "lex": ["sleep"]},
+  "만나고": {"reading": "man na go", "lex": ["meet"]},
+  "공부하고": {"reading": "gong bu ha go", "lex": ["study"]},
+  "배우고": {"reading": "bae u go", "lex": ["learn"]},
+  "꽃을": {"reading": "kko cheul", "lex": ["flower"]},
+  "과": {
+    "reading": "gwa",
+    "contexts": {
+      "ob503": {"text": "The last syllable of 사과."}
+    }
+  },
+  "차": {
+    "reading": "cha",
+    "contexts": {
+      "ob504": {"text": "The last syllable of 녹차."}
+    }
+  },
+  "김밥을": {"reading": "gim ba beul", "lex": ["gimbap"]},
+  "비빔밥을": {"reading": "bi bim ppa beul", "lex": ["bibimbap"]},
+  "물을": {"reading": "mu reul", "lex": ["water"]},
+  "녹차를": {"reading": "nok cha reul", "lex": ["green-tea"]},
+  "만두를": {"reading": "man du reul", "lex": ["dumplings"]},
+  "만두가": {"reading": "man du ga", "lex": ["dumplings"]},
+  "라면을": {"reading": "ra myeo neul", "lex": ["ramyeon"]},
+  "우동을": {"reading": "u dong eul", "lex": ["udon"]},
+  "아이스커피를": {"reading": "a i seu keo pi reul", "lex": ["iced-coffee"]},
+  "콜라도": {"reading": "kol la do", "lex": ["cola"]},
+  "사과하고": {"reading": "sa gwa ha go", "lex": ["apple"]},
+  "어제는": {"reading": "eo je neun", "lex": ["yesterday"]},
+  "주문했어요": {
+    "reading": "ju mun hae sseo yo",
+    "description": {"label": "Meaning", "text": "Ordered, as at a restaurant."}
+  },
+  "없었어요": {
+    "reading": "eop sseo sseo yo",
+    "lex": ["not-located", "not-have"],
+    "description": {"label": "Meaning", "text": "There was none or it was unavailable."}
+  },
+  "그래서": {
+    "reading": "geu rae seo",
+    "description": {"label": "Meaning", "text": "So or as a result."}
+  },
+  "춤을": {
+    "reading": "chu meul",
+    "description": {"label": "Meaning", "text": "A dance, marked as the object."}
+  },
+  "추다": {"reading": "chu da", "lex": ["dance"]},
+  "추고": {"reading": "chu go", "lex": ["dance"]},
+  "수영하다": "su yeong ha da",
+  "수영하고": {"reading": "su yeong ha go", "lex": ["swim"]},
+  "여행하다": "yeo haeng ha da",
+  "여행하고": {"reading": "yeo haeng ha go", "lex": ["travel"]},
+  "음악": "eu mak",
+  "음악을": {"reading": "eu ma geul", "lex": ["music"]},
+  "듣고": {"reading": "deut kko", "lex": ["listen"]},
+
+  "하루": {
+    "reading": "ha ru",
+    "description": {"label": "Meaning", "text": "One day."}
+  },
+  "일과": {
+    "reading": "il kkwa",
+    "description": {"label": "Meaning", "text": "Daily tasks or routine."}
+  },
+  "일어나다": "i reo na da",
+  "일어나요": {"reading": "i reo na yo", "lex": ["get-up"]},
+  "아침을": {"reading": "a chi meul", "lex": ["morning"]},
+  "이를": {
+    "reading": "i reul",
+    "description": {
+      "label": "Meaning",
+      "text": "Teeth, marked as the object in 이를 닦다."
+    }
+  },
+  "닦다": {
+    "reading": "dak tta",
+    "description": {
+      "label": "Meaning",
+      "text": "To clean or polish. In 이를 닦다, to brush one's teeth."
+    }
+  },
+  "닦아요": {"reading": "da kka yo", "lex": ["brush-teeth"]},
+  "점심을": {"reading": "jeom si meul", "lex": ["midday"]},
+  "저녁을": {"reading": "jeo nyeo geul", "lex": ["evening"]},
+  "숙제": "suk jje",
+  "빨래": {
+    "reading": "ppal lae",
+    "description": {"label": "Meaning", "text": "Laundry."}
+  },
+  "쇼핑": {
+    "reading": "syo ping",
+    "description": {"label": "Meaning", "text": "Shopping."}
+  },
+  "시간": "si gan",
+  "아침": "a chim",
+  "점심": "jeom sim",
+  "저녁": "jeo nyeok",
+  "밤": "bam",
+  "월요일": "wo ryo il",
+  "화요일": "hwa yo il",
+  "수요일": "su yo il",
+  "목요일": "mo gyo il",
+  "금요일": "geu myo il",
+  "토요일": "to yo il",
+  "일요일": "i ryo il",
+  "주말": "ju mal",
+  "평일": "pyeong il",
+  "그저께": "geu jeo kke",
+  "내일": "nae il",
+  "모레": "mo re",
+  "같이": "ga chi",
+  "무슨": "mu seun",
+  "태권도": "tae kkwon do",
+  "좋다": "jo ta",
+  "좋아요": {
+    "reading": "jo a yo",
+    "lex": ["good"],
+    "contexts": {
+      "rr605 rr606": {"text": "Sounds good. Here it accepts a suggestion."}
+    }
+  },
+  "보통": "bo tong",
+  "언제": "eon je",
+  "오전": "o jeon",
+  "오후": "o hu",
+  "시": "si",
+  "분": "bun",
+  "반": "ban",
+  "요일": "yo il",
+  "수업": "su eop",
+  "시예요": {
+    "reading": "si ye yo",
+    "lex": ["hour-clock"],
+    "description": {"label": "Usage", "text": "It is the stated hour."}
+  },
+  "시에": {
+    "reading": "si e",
+    "lex": ["hour-clock"],
+    "description": {"label": "Usage", "text": "At the stated hour."}
+  },
+  "분에": {"reading": "bu ne", "lex": ["minute"]},
+  "반에": {"reading": "ba ne", "lex": ["half-past"]},
+  "분이에요": {"reading": "bu ni e yo", "lex": ["minute"]},
+  "반이에요": {"reading": "ba ni e yo", "lex": ["half-past"]},
+  "요일이에요": {"reading": "yo i ri e yo", "lex": ["day-of-week"]},
+  "요일에": {"reading": "yo i re", "lex": ["day-of-week"]},
+  "요일이었어요": {"reading": "yo i ri eo sseo yo", "lex": ["day-of-week"]},
+  "월요일에": {"reading": "wo ryo i re", "lex": ["monday"]},
+  "화요일에": {"reading": "hwa yo i re", "lex": ["tuesday"]},
+  "목요일에": {"reading": "mo gyo i re", "lex": ["thursday"]},
+  "금요일에": {"reading": "geu myo i re", "lex": ["friday"]},
+  "토요일에": {"reading": "to yo i re", "lex": ["saturday"]},
+  "일요일에": {"reading": "i ryo i re", "lex": ["sunday"]},
+  "월요일하고": {"reading": "wo ryo il ha go", "lex": ["monday"]},
+  "화요일하고": {"reading": "hwa yo il ha go", "lex": ["tuesday"]},
+  "수요일하고": {"reading": "su yo il ha go", "lex": ["wednesday"]},
+  "금요일이에요": {"reading": "geu myo i ri e yo", "lex": ["friday"]},
+  "토요일이에요": {"reading": "to yo i ri e yo", "lex": ["saturday"]},
+  "월요일이에요": {"reading": "wo ryo i ri e yo", "lex": ["monday"]},
+  "수요일이에요": {"reading": "su yo i ri e yo", "lex": ["wednesday"]},
+  "수업이": {"reading": "su eo bi", "lex": ["class"]},
+  "주말에": {"reading": "ju ma re", "lex": ["weekend"]},
+  "내일은": {"reading": "nae i reun", "lex": ["tomorrow"]},
+  "모레는": {"reading": "mo re neun", "lex": ["day-after"]},
+  "그저께는": {"reading": "geu jeo kke neun", "lex": ["day-before"]},
+  "태권도를": {"reading": "tae kkwon do reul", "lex": ["taekwondo"]},
+  "친구하고": {
+    "reading": "chin gu ha go",
+    "lex": ["friend"],
+    "contexts": {
+      "tq602": {"text": "With a friend. Here 하고 marks a companion."}
+    }
+  },
+  "체육관에서": {"reading": "che yuk kkwa ne seo", "lex": ["gym"]},
+  "시내에서": {"reading": "si nae e seo", "lex": ["downtown"]},
+  "산에": {"reading": "sa ne", "lex": ["mountain"]},
+
+  "까요": {
+    "reading": "kka yo",
+    "description": {"label": "Function", "text": "Part of the suggestion ending."}
+  },
+  "을까요": {
+    "reading": "eul kka yo",
+    "description": {
+      "label": "Function",
+      "text": "Suggestion ending after a regular consonant stem other than ㄹ."
+    }
+  },
+  "ㄹ까요": {
+    "reading": "l kka yo",
+    "description": {
+      "label": "Function",
+      "text": "The ㄹ joins the preceding vowel-ending stem."
+    }
+  },
+  "갈까요": {"reading": "gal kka yo", "lex": ["go"]},
+  "올까요": {"reading": "ol kka yo", "lex": ["come"]},
+  "볼까요": {"reading": "bol kka yo", "lex": ["see"]},
+  "살까요": {
+    "reading": "sal kka yo",
+    "lex": ["buy", "live"],
+    "contexts": {
+      "su602 su603 su608 su609": {"text": "Shall we buy it?"},
+      "su606": {
+        "text": "Here it means shall we buy. With a different context it can come from 살다."
+      }
+    }
+  },
+  "마실까요": {"reading": "ma sil kka yo", "lex": ["drink"]},
+  "만날까요": {"reading": "man nal kka yo", "lex": ["meet"]},
+  "공부할까요": {"reading": "gong bu hal kka yo", "lex": ["study"]},
+  "운동할까요": {"reading": "un dong hal kka yo", "lex": ["exercise"]},
+  "산책할까요": {"reading": "san chae kal kka yo", "lex": ["take-walk"]},
+  "먹을까요": {"reading": "meo geul kka yo", "lex": ["eat"]},
+  "읽을까요": {"reading": "il geul kka yo", "lex": ["read"]},
+  "찍을까요": {"reading": "jji geul kka yo", "lex": ["photograph"]},
+  "받을까요": {"reading": "ba deul kka yo", "lex": ["receive"]},
+  "줄까요": {"reading": "jul kka yo", "lex": ["give"]},
+  "만들까요": {"reading": "man deul kka yo", "lex": ["make"]},
+  "열까요": {"reading": "yeol kka yo", "lex": ["open"]},
+  "닫을까요": {"reading": "da deul kka yo", "lex": ["close"]},
+  "보을까요": null,
+  "마시을까요": null,
+  "만나을까요": null,
+  "공부하을까요": null,
+  "먹까요": null,
+  "읽까요": null,
+  "찍까요": null,
+  "받까요": null,
+  "만들을까요": null,
+  "열을까요": null,
+
+  "티셔츠": "ti syeo cheu",
+  "선글라스": "seon geul la seu",
+  "청바지": "cheong ba ji",
+  "치마": "chi ma",
+  "바지": "ba ji",
+  "부츠": "bu cheu",
+  "운동화": "un dong hwa",
+  "원피스": "won pi seu",
+  "입다": "ip tta",
+  "신다": "sin tta",
+  "쓰다": {
+    "reading": "sseu da",
+    "contexts": {
+      "wr701 wr702 wr703 wr704 wr705 eu701 eu708 eu716 tr703 tr711": {
+        "text": "To wear a hat or glasses."
+      },
+      "wr706": {
+        "text": "To write a name or wear a hat, depending on the object."
+      }
+    }
+  },
+  "마트": "ma teu",
+  "비누": "bi nu",
+  "수건": "su geon",
+  "휴지": "hyu ji",
+  "치약": "chi yak",
+  "칫솔": "chi ssol",
+  "과자": "gwa ja",
+  "사탕": "sa tang",
+  "초콜릿": "cho kol lit",
+  "아이스크림": "a i seu keu rim",
+  "케이크": "ke i keu",
+  "물건": "mul geon",
+  "그럼": "geu reom",
+  "그": "geu",
+  "너무": "neo mu",
+  "모두": "mo du",
+  "한번": "han beon",
+  "합계": "hap kkye",
+  "얼마예요": "eol ma ye yo",
+  "어때요": "eo ttae yo",
+  "이거": {
+    "reading": "i geo",
+    "description": {"label": "Meaning", "text": "This one or this thing."}
+  },
+  "맛있다": "ma sit tta",
+  "맛없다": "ma deop tta",
+  "많다": "man ta",
+  "적다": "jeok tta",
+  "크다": "keu da",
+  "작다": "jak tta",
+  "싸다": "ssa da",
+  "비싸다": "bi ssa da",
+  "하지만": "ha ji man",
+  "듣다": "deut tta",
+  "아프다": "a peu da",
+  "바쁘다": "ba ppeu da",
+  "나쁘다": "na ppeu da",
+  "예쁘다": "ye ppeu da",
+  "배고프다": "bae go peu da",
+
+  "모자를": {"reading": "mo ja reul", "lex": ["hat"]},
+  "티셔츠를": {"reading": "ti syeo cheu reul", "lex": ["t-shirt"]},
+  "운동화를": {"reading": "un dong hwa reul", "lex": ["sneakers"]},
+  "선글라스를": {"reading": "seon geul la seu reul", "lex": ["sunglasses"]},
+  "청바지를": {"reading": "cheong ba ji reul", "lex": ["jeans"]},
+  "치마를": {"reading": "chi ma reul", "lex": ["skirt"]},
+  "구두를": {"reading": "gu du reul", "lex": ["dress-shoes"]},
+  "구두하고": {"reading": "gu du ha go", "lex": ["dress-shoes"]},
+  "부츠하고": {"reading": "bu cheu ha go", "lex": ["boots"]},
+  "치마하고": {"reading": "chi ma ha go", "lex": ["skirt"]},
+  "모자하고": {"reading": "mo ja ha go", "lex": ["hat"]},
+  "운동화하고": {"reading": "un dong hwa ha go", "lex": ["sneakers"]},
+  "모자가": {"reading": "mo ja ga", "lex": ["hat"]},
+  "모자는": {"reading": "mo ja neun", "lex": ["hat"]},
+  "카메라가": {"reading": "ka me ra ga", "lex": ["camera"]},
+  "카메라를": {"reading": "ka me ra reul", "lex": ["camera"]},
+  "구두가": {"reading": "gu du ga", "lex": ["dress-shoes"]},
+  "구두는": {"reading": "gu du neun", "lex": ["dress-shoes"]},
+  "운동화가": {"reading": "un dong hwa ga", "lex": ["sneakers"]},
+  "부츠가": {"reading": "bu cheu ga", "lex": ["boots"]},
+  "신발이": {"reading": "sin ba ri", "lex": ["shoes"]},
+  "음식이": {"reading": "eum si gi", "lex": ["food"]},
+  "더": {
+    "reading": "deo",
+    "description": {"label": "Meaning", "text": "More, in a comparison."}
+  },
+  "많아요": {"reading": "ma na yo", "lex": ["many"]},
+  "적어요": {"reading": "jeo geo yo", "lex": ["few"]},
+  "작아요": {"reading": "ja ga yo", "lex": ["small"]},
+  "싸요": {"reading": "ssa yo", "lex": ["cheap"]},
+  "비싸요": {"reading": "bi ssa yo", "lex": ["expensive"]},
+  "비쌌어요": {"reading": "bi ssa sseo yo", "lex": ["expensive"]},
+  "맛있어요": {"reading": "ma si sseo yo", "lex": ["tasty"]},
+  "맛없어요": {"reading": "ma deop sseo yo", "lex": ["not-tasty"]},
+  "무거워요": {
+    "reading": "mu geo wo yo",
+    "description": {"label": "Meaning", "text": "Is heavy."}
+  },
+  "입어요": {"reading": "i beo yo", "lex": ["wear-clothes"]},
+  "신어요": {"reading": "si neo yo", "lex": ["wear-shoes"]},
+  "쓰": {
+    "reading": "sseu",
+    "lex": ["wear-head", "write"],
+    "contexts": {
+      "eu716": {"label": "Stem", "text": "The stem of 쓰다, to wear a hat."}
+    }
+  },
+  "크": {"reading": "keu", "lex": ["big"]},
+  "아": {
+    "reading": "a",
+    "contexts": {
+      "eu703 eu710": {
+        "text": "The first syllable of 아프다 has the vowel ㅏ, which selects 아."
+      }
+    }
+  },
+  "나": {
+    "reading": "na",
+    "contexts": {
+      "eu705 eu712": {"text": "First syllable of 나쁘다, with the vowel ㅏ."}
+    }
+  },
+  "라": {
+    "reading": "ra",
+    "contexts": {
+      "ps703": {"text": "The last syllable of 카메라."}
+    }
+  },
+  "써요": {
+    "reading": "sseo yo",
+    "lex": ["write", "wear-head"],
+    "contexts": {
+      "wr701 wr702 wr703 wr705 eu716 tr703": {
+        "text": "Wear or put on a hat or glasses."
+      },
+      "wr706": {"text": "With 이름, write a name. With 모자, wear a hat."}
+    }
+  },
+  "커요": "keo yo",
+  "아파요": "a pa yo",
+  "바빠요": "ba ppa yo",
+  "나빠요": "na ppa yo",
+  "예뻐요": "ye ppeo yo",
+  "배고파요": "bae go pa yo",
+  "썼어요": {"reading": "sseo sseo yo", "lex": ["wear-head", "write"]},
+  "컸어요": "keo sseo yo",
+  "아팠어요": "a pa sseo yo",
+  "바빴어요": "ba ppa sseo yo",
+  "나빴어요": "na ppa sseo yo",
+  "예뻤어요": "ye ppeo sseo yo",
+  "배고팠어요": "bae go pa sseo yo",
+  "크고": {
+    "reading": "keu go",
+    "lex": ["big"],
+    "description": {"label": "Meaning", "text": "Is big and..."}
+  },
+  "쓰고": {"reading": "sseu go", "lex": ["wear-head"]},
+  "입고": {"reading": "ip kko", "lex": ["wear-clothes"]},
+  "신고": {"reading": "sin kko", "lex": ["wear-shoes"]},
+  "입어": {"reading": "i beo", "lex": ["wear-clothes"]},
+  "신어": {"reading": "si neo", "lex": ["wear-shoes"]},
+  "써": {"reading": "sseo", "lex": ["wear-head"]},
+  "마셔": {"reading": "ma syeo", "lex": ["drink"]},
+  "먹어": {"reading": "meo geo", "lex": ["eat"]},
+  "읽어": {"reading": "il geo", "lex": ["read"]},
+  "배워": {"reading": "bae wo", "lex": ["learn"]},
+  "가르쳐": {"reading": "ga reu cheo", "lex": ["teach"]},
+  "들어": {"reading": "deu reo", "lex": ["listen"]},
+  "들어요": {"reading": "deu reo yo", "lex": ["listen"]},
+  "공부해": {"reading": "gong bu hae", "lex": ["study"]},
+  "운동해": {"reading": "un dong hae", "lex": ["exercise"]},
+  "와": {"reading": "wa", "lex": ["come"]},
+  "보세요": {
+    "reading": "bo se yo",
+    "description": {
+      "label": "Usage",
+      "text": "After an action in 아 or 어, invites someone to try it."
+    }
+  },
+  "프": "peu",
+  "파": "pa",
+  "바": "ba",
+  "쁘": "ppeu",
+  "빠": "ppa",
+  "예": "ye",
+  "컸": "keot",
+
+  "쓰어요": null,
+  "크어요": null,
+  "카요": null,
+  "아퍼요": null,
+  "아프어요": null,
+  "바뻐요": null,
+  "바쁘어요": null,
+  "나뻐요": null,
+  "나쁘어요": null,
+  "예빠요": null,
+  "예쁘어요": null,
+  "배고퍼요": null,
+  "배고프어요": null,
+  "쓰었어요": null,
+  "썻어요": null,
+  "크었어요": null,
+  "컷어요": null,
+  "아펐어요": null,
+  "아프었어요": null,
+  "바뻤어요": null,
+  "바쁘었어요": null,
+  "나뻤어요": null,
+  "나쁘었어요": null,
+  "예빴어요": null,
+  "예쁘었어요": null,
+  "배고펐어요": null,
+  "배고프었어요": null,
+  "커고": null,
+  "써고": null,
+  "쓰어": null,
+  "듣어": null,
+
+  "손님": {
+    "reading": "son nim",
+    "description": {"label": "Meaning", "text": "Customer or guest."}
+  },
+  "직원": {
+    "reading": "ji gwon",
+    "description": {"label": "Meaning", "text": "Employee or member of staff."}
+  },
+  "영수증": {
+    "reading": "yeong su jeung",
+    "description": {"label": "Meaning", "text": "Receipt."}
+  },
+  "수량": {
+    "reading": "su ryang",
+    "description": {"label": "Meaning", "text": "Quantity or number of items."}
+  },
+  "가격": {
+    "reading": "ga gyeok",
+    "description": {
+      "label": "Meaning",
+      "text": "Price. On these receipts the heading specifies the price for one item."
+    }
+  },
+  "원이에요": {
+    "reading": "wo ni e yo",
+    "description": {"label": "Meaning", "text": "Is the stated amount in won."}
+  },
+  "원짜리": {
+    "reading": "won jja ri",
+    "description": {
+      "label": "Usage",
+      "text": "Describes an item costing the preceding amount in won."
+    }
+  },
+  "개에": {
+    "reading": "gae e",
+    "lex": ["count-item"],
+    "description": {"label": "Price", "text": "For the stated number of items."}
+  },
+  "잔에": {
+    "reading": "ja ne",
+    "lex": ["count-cup"],
+    "description": {"label": "Price", "text": "For the stated number of cups or glasses."}
+  },
+  "개를": {"reading": "gae reul", "lex": ["count-item"]},
+  "개도": {"reading": "gae do", "lex": ["count-item"]},
+  "비누는": {"reading": "bi nu neun", "lex": ["soap"]},
+  "마트에서": {"reading": "ma teu e seo", "lex": ["mart"]},
+  "가게에서": {"reading": "ga ge e seo", "lex": ["store"]},
+  "가게에": {"reading": "ga ge e", "lex": ["store"]},
+  "시내에": {"reading": "si nae e", "lex": ["downtown"]},
+  "아이스크림은": {"reading": "a i seu keu ri meun", "lex": ["ice-cream"]},
+
+  "켤레": "kyeol le",
+  "벌": "beol",
+  "자루": "ja ru",
+  "권": "gwon",
+  "장": "jang",
+  "우표": "u pyo",
+  "양말": "yang mal",
+  "자동차": "ja dong cha",
+
+  "열하나": {
+    "reading": "yeol ha na",
+    "description": {"label": "Number", "text": "11, native Korean."}
+  },
+  "열한": {
+    "reading": "yeol han",
+    "description": {"label": "Number", "text": "Eleven before a counter."}
+  },
+  "열둘": {
+    "reading": "yeol dul",
+    "description": {"label": "Number", "text": "12, native Korean."}
+  },
+  "열두": {
+    "reading": "yeol du",
+    "description": {"label": "Number", "text": "Twelve before a counter."}
+  },
+  "스물": {
+    "reading": "seu mul",
+    "description": {"label": "Number", "text": "20 when counting on its own."}
+  },
+  "스무": {
+    "reading": "seu mu",
+    "description": {"label": "Number", "text": "20 before a counter."}
+  },
+  "스물하나": {
+    "reading": "seu mul ha na",
+    "description": {"label": "Number", "text": "21, native Korean."}
+  },
+  "스물다섯": {
+    "reading": "seu mul da seot",
+    "description": {"label": "Number", "text": "25, native Korean."}
+  },
+  "서른": {
+    "reading": "seo reun",
+    "description": {"label": "Number", "text": "30, native Korean."}
+  },
+  "서른넷": {
+    "reading": "seo reun net",
+    "description": {"label": "Number", "text": "34, native Korean."}
+  },
+  "마흔": {
+    "reading": "ma heun",
+    "description": {"label": "Number", "text": "40, native Korean."}
+  },
+  "마흔둘": {
+    "reading": "ma heun dul",
+    "description": {"label": "Number", "text": "42, native Korean."}
+  },
+  "쉰": {
+    "reading": "swin",
+    "description": {"label": "Number", "text": "50, native Korean."}
+  },
+  "쉰여섯": {
+    "reading": "swin nyeo seot",
+    "description": {"label": "Number", "text": "56: 쉰 plus 여섯."}
+  },
+  "예순": {
+    "reading": "ye sun",
+    "description": {"label": "Number", "text": "60, native Korean."}
+  },
+  "예순셋": {
+    "reading": "ye sun set",
+    "description": {"label": "Number", "text": "63, native Korean."}
+  },
+  "일흔": {
+    "reading": "il heun",
+    "description": {"label": "Number", "text": "70, native Korean."}
+  },
+  "일흔일곱": {
+    "reading": "il heun nil gop",
+    "description": {"label": "Number", "text": "77: 일흔 plus 일곱."}
+  },
+  "여든": {
+    "reading": "yeo deun",
+    "description": {"label": "Number", "text": "80, native Korean."}
+  },
+  "여든여덟": {
+    "reading": "yeo deun nyeo deol",
+    "description": {"label": "Number", "text": "88: 여든 plus 여덟."}
+  },
+  "아흔": {
+    "reading": "a heun",
+    "description": {"label": "Number", "text": "90, native Korean."}
+  },
+  "아흔아홉": {
+    "reading": "a heu na hop",
+    "description": {"label": "Number", "text": "99: 아흔 plus 아홉."}
+  },
+
+  "십일": {
+    "reading": "si bil",
+    "description": {"label": "Number", "text": "11"}
+  },
+  "십이": {
+    "reading": "si bi",
+    "description": {"label": "Number", "text": "12"}
+  },
+  "십사": {
+    "reading": "sip ssa",
+    "description": {"label": "Number", "text": "14"}
+  },
+  "십오": {
+    "reading": "si bo",
+    "description": {"label": "Number", "text": "15"}
+  },
+  "십구": {
+    "reading": "sip kku",
+    "description": {"label": "Number", "text": "19"}
+  },
+  "이십": {
+    "reading": "i sip",
+    "description": {"label": "Number", "text": "20"}
+  },
+  "이십일": {
+    "reading": "i si bil",
+    "description": {"label": "Number", "text": "21"}
+  },
+  "이십사": {
+    "reading": "i sip ssa",
+    "description": {"label": "Number", "text": "24"}
+  },
+  "이십오": {
+    "reading": "i si bo",
+    "description": {"label": "Number", "text": "25"}
+  },
+  "삼십": {
+    "reading": "sam sip",
+    "description": {"label": "Number", "text": "30"}
+  },
+  "삼십이": {
+    "reading": "sam si bi",
+    "description": {"label": "Number", "text": "32"}
+  },
+  "삼십오": {
+    "reading": "sam si bo",
+    "description": {"label": "Number", "text": "35"}
+  },
+  "삼십팔": {
+    "reading": "sam sip pal",
+    "description": {"label": "Number", "text": "38"}
+  },
+  "사십": {
+    "reading": "sa sip",
+    "description": {"label": "Number", "text": "40"}
+  },
+  "사십일": {
+    "reading": "sa si bil",
+    "description": {"label": "Number", "text": "41"}
+  },
+  "사십오": {
+    "reading": "sa si bo",
+    "description": {"label": "Number", "text": "45"}
+  },
+  "사십칠": {
+    "reading": "sa sip chil",
+    "description": {"label": "Number", "text": "47"}
+  },
+  "오십": {
+    "reading": "o sip",
+    "description": {"label": "Number", "text": "50"}
+  },
+  "오십이": {
+    "reading": "o si bi",
+    "description": {"label": "Number", "text": "52"}
+  },
+  "오십오": {
+    "reading": "o si bo",
+    "description": {"label": "Number", "text": "55"}
+  },
+  "오십구": {
+    "reading": "o sip kku",
+    "description": {"label": "Number", "text": "59"}
+  },
+  "칠십": {
+    "reading": "chil ssip",
+    "description": {"label": "Number", "text": "70"}
+  },
+
+  "백": {
+    "reading": "baek",
+    "description": {"label": "Number", "text": "100"}
+  },
+  "이백": {
+    "reading": "i baek",
+    "description": {"label": "Number", "text": "200"}
+  },
+  "삼백": {
+    "reading": "sam baek",
+    "description": {"label": "Number", "text": "300"}
+  },
+  "사백": {
+    "reading": "sa baek",
+    "description": {"label": "Number", "text": "400"}
+  },
+  "오백": {
+    "reading": "o baek",
+    "description": {"label": "Number", "text": "500"}
+  },
+  "칠백": {
+    "reading": "chil baek",
+    "description": {"label": "Number", "text": "700"}
+  },
+  "팔백": {
+    "reading": "pal baek",
+    "description": {"label": "Number", "text": "800"}
+  },
+  "천": {
+    "reading": "cheon",
+    "description": {"label": "Number", "text": "1,000"}
+  },
+  "천이백": {
+    "reading": "cheo ni baek",
+    "description": {"label": "Number", "text": "1,200"}
+  },
+  "천사백": {
+    "reading": "cheon sa baek",
+    "description": {"label": "Number", "text": "1,400"}
+  },
+  "천오백": {
+    "reading": "cheo no baek",
+    "description": {"label": "Number", "text": "1,500"}
+  },
+  "이천": {
+    "reading": "i cheon",
+    "description": {"label": "Number", "text": "2,000"}
+  },
+  "이천육백": {
+    "reading": "i cheon nyuk ppaek",
+    "description": {"label": "Number", "text": "2,600"}
+  },
+  "삼천": {
+    "reading": "sam cheon",
+    "description": {"label": "Number", "text": "3,000"}
+  },
+  "삼천오": {
+    "reading": "sam cheo no",
+    "description": {"label": "Number", "text": "3,005"}
+  },
+  "삼천오십": {
+    "reading": "sam cheo no sip",
+    "description": {"label": "Number", "text": "3,050"}
+  },
+  "삼천사백": {
+    "reading": "sam cheon sa baek",
+    "description": {"label": "Number", "text": "3,400"}
+  },
+  "삼천오백": {
+    "reading": "sam cheo no baek",
+    "description": {"label": "Number", "text": "3,500"}
+  },
+  "사천": {
+    "reading": "sa cheon",
+    "description": {"label": "Number", "text": "4,000"}
+  },
+  "사천일": {
+    "reading": "sa cheo nil",
+    "description": {"label": "Number", "text": "4,001"}
+  },
+  "사천십": {
+    "reading": "sa cheon sip",
+    "description": {"label": "Number", "text": "4,010"}
+  },
+  "사천백": {
+    "reading": "sa cheon baek",
+    "description": {"label": "Number", "text": "4,100"}
+  },
+  "사천삼백": {
+    "reading": "sa cheon sam baek",
+    "description": {"label": "Number", "text": "4,300"}
+  },
+  "오천": {
+    "reading": "o cheon",
+    "description": {"label": "Number", "text": "5,000"}
+  },
+  "오천백": {
+    "reading": "o cheon baek",
+    "description": {"label": "Number", "text": "5,100"}
+  },
+  "오천삼백": {
+    "reading": "o cheon sam baek",
+    "description": {"label": "Number", "text": "5,300"}
+  },
+  "육천": {
+    "reading": "yuk cheon",
+    "description": {"label": "Number", "text": "6,000"}
+  },
+  "육천이": {
+    "reading": "yuk cheo ni",
+    "description": {"label": "Number", "text": "6,002"}
+  },
+  "육천이십": {
+    "reading": "yuk cheo ni sip",
+    "description": {"label": "Number", "text": "6,020"}
+  },
+  "육천이백": {
+    "reading": "yuk cheo ni baek",
+    "description": {"label": "Number", "text": "6,200"}
+  },
+  "칠천": {
+    "reading": "chil cheon",
+    "description": {"label": "Number", "text": "7,000"}
+  },
+  "칠천팔백": {
+    "reading": "chil cheon pal baek",
+    "description": {"label": "Number", "text": "7,800"}
+  },
+  "팔천": {
+    "reading": "pal cheon",
+    "description": {"label": "Number", "text": "8,000"}
+  },
+  "팔천칠백": {
+    "reading": "pal cheon chil baek",
+    "description": {"label": "Number", "text": "8,700"}
+  },
+  "구천": {
+    "reading": "gu cheon",
+    "description": {"label": "Number", "text": "9,000"}
+  },
+  "구천사백": {
+    "reading": "gu cheon sa baek",
+    "description": {"label": "Number", "text": "9,400"}
+  },
+  "만": {
+    "reading": "man",
+    "description": {"label": "Number", "text": "10,000"}
+  },
+  "만오천": {
+    "reading": "ma no cheon",
+    "description": {"label": "Number", "text": "15,000"}
+  },
+  "이만": {
+    "reading": "i man",
+    "description": {"label": "Number", "text": "20,000"}
+  },
+  "삼만": {
+    "reading": "sam man",
+    "description": {"label": "Number", "text": "30,000"}
+  },
+  "사만": {
+    "reading": "sa man",
+    "description": {"label": "Number", "text": "40,000"}
+  },
+  "오만": {
+    "reading": "o man",
+    "description": {"label": "Number", "text": "50,000"}
+  },
+  "육만": {
+    "reading": "yung man",
+    "description": {"label": "Number", "text": "60,000"}
+  },
+  "칠만": {
+    "reading": "chil man",
+    "description": {"label": "Number", "text": "70,000"}
+  },
+  "팔만": {
+    "reading": "pal man",
+    "description": {"label": "Number", "text": "80,000"}
+  },
+  "십만": {
+    "reading": "sim man",
+    "description": {"label": "Number", "text": "100,000"}
+  },
+  "십일만": {
+    "reading": "si bil man",
+    "description": {"label": "Number", "text": "110,000"}
+  },
+  "십사만": {
+    "reading": "sip ssa man",
+    "description": {"label": "Number", "text": "140,000"}
+  },
+  "십오만": {
+    "reading": "si bo man",
+    "description": {"label": "Number", "text": "150,000"}
+  },
+  "십구만": {
+    "reading": "sip kku man",
+    "description": {"label": "Number", "text": "190,000"}
+  },
+  "이십만": {
+    "reading": "i sim man",
+    "description": {"label": "Number", "text": "200,000"}
+  },
+  "이십오만": {
+    "reading": "i si bo man",
+    "description": {"label": "Number", "text": "250,000"}
+  },
+  "삼십만": {
+    "reading": "sam sim man",
+    "description": {"label": "Number", "text": "300,000"}
+  },
+  "오십이만": {
+    "reading": "o si bi man",
+    "description": {"label": "Number", "text": "520,000"}
+  },
+  "오십칠만": {
+    "reading": "o sip chil man",
+    "description": {"label": "Number", "text": "570,000"}
+  },
+  "육십만": {
+    "reading": "yuk ssim man",
+    "description": {"label": "Number", "text": "600,000"}
+  },
+  "육십팔만": {
+    "reading": "yuk ssip pal man",
+    "description": {"label": "Number", "text": "680,000"}
+  },
+  "칠십만": {
+    "reading": "chil ssim man",
+    "description": {"label": "Number", "text": "700,000"}
+  },
+  "칠십오만": {
+    "reading": "chil ssi bo man",
+    "description": {"label": "Number", "text": "750,000"}
+  },
+  "백만": {
+    "reading": "baeng man",
+    "description": {"label": "Number", "text": "1,000,000"}
+  },
+  "천만": {
+    "reading": "cheon man",
+    "description": {"label": "Number", "text": "10,000,000"}
+  }
+}

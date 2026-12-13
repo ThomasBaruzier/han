@@ -1,0 +1,1446 @@
+{
+  "lesson": 7,
+  "rules": {
+    "shopping.point": {
+      "kind": "usage",
+      "label": "Point to an item with 이, 그 or 저",
+      "template": "custom",
+      "family": "demonstratives",
+      "teach": [
+        "Before a noun, use 이 near the speaker, 그 near the listener,",
+        "and 저 for something away from both.",
+        "그 can also refer back to something already mentioned."
+      ],
+      "feedback": {"units": ["lex:this", "lex:that-near", "lex:that-far"]}
+    },
+    "shopping.wear": {
+      "kind": "usage",
+      "label": "Choose 입다, 신다 or 쓰다 for an item",
+      "template": "custom",
+      "family": "clothing-actions",
+      "teach": [
+        "Use 입다 for clothing on the body, 신다 for footwear,",
+        "and 쓰다 for a hat or glasses."
+      ],
+      "feedback": {
+        "units": ["lex:wear-clothes", "lex:wear-shoes", "lex:wear-head"]
+      }
+    },
+    "shopping.have": {
+      "kind": "usage",
+      "label": "Ask about possession or availability",
+      "template": "custom",
+      "family": "existence",
+      "requires": ["lex:have", "lex:not-have"],
+      "teach": [
+        "In a shop, 있어요 can mean an item is available.",
+        "없어요 means it is not available."
+      ],
+      "feedback": {"units": ["lex:have", "lex:not-have"]}
+    },
+    "shopping.describe": {
+      "kind": "usage",
+      "label": "Compare size, quantity, price and taste",
+      "template": "custom",
+      "family": "descriptions",
+      "teach": "Identify what is being compared before choosing the adjective."
+    },
+    "present.eu": {
+      "label": "Present: drop final ㅡ before 아요 or 어요",
+      "evidence": ["a", "eo"],
+      "template": "present",
+      "family": "present-forms",
+      "requires": ["foundation.final-vowel"],
+      "teach": [
+        "Drop the final stem vowel ==ㅡ== before 아요 or 어요.",
+        "Look one syllable back: ㅏ or ㅗ selects 아, otherwise use 어.",
+        "If there is no preceding syllable, use 어."
+      ],
+      "work": "> {stem}~~다~~ → {result}",
+      "feedback": {"units": ["foundation.final-vowel"]}
+    },
+    "past.eu": {
+      "label": "Past: drop final ㅡ before 았어요 or 었어요",
+      "template": "past",
+      "family": "past-forms",
+      "requires": ["foundation.final-vowel"],
+      "teach": [
+        "Drop the final stem vowel ==ㅡ== before the past ending.",
+        "Use 았어요 after a preceding ㅏ or ㅗ and 었어요 otherwise.",
+        "With no preceding syllable, use 었어요. Keep the past marker ㅆ."
+      ],
+      "work": "> {stem}~~다~~ → {result}",
+      "feedback": {"units": ["foundation.final-vowel"]}
+    },
+    "trial.form": {
+      "label": "Form a suggestion to try an action with 아/어 보세요",
+      "template": "custom",
+      "family": "trying-actions",
+      "teach": [
+        "For these verbs, take the polite present form without 요.",
+        "Add 보세요 to invite someone to try the action."
+      ]
+    },
+    "trial.use": {
+      "kind": "usage",
+      "label": "Choose an appropriate invitation to try something",
+      "template": "custom",
+      "family": "trying-actions",
+      "requires": ["trial.form"],
+      "teach": [
+        "Choose an action that fits the situation.",
+        "한번 before the action invites someone to give it a try."
+      ],
+      "feedback": {"units": ["lex:try-once"]}
+    },
+    "price.read": {
+      "kind": "usage",
+      "label": "Read prices using Sino-Korean numbers",
+      "template": "custom",
+      "family": "money",
+      "teach": [
+        "Use Sino-Korean numbers before 원.",
+        "천 is 1,000 and 만 is 10,000."
+      ],
+      "feedback": {"units": ["lex:won-1000", "lex:won-10000"]}
+    },
+    "price.bundle": {
+      "kind": "usage",
+      "label": "Interpret the price for a stated quantity",
+      "template": "custom",
+      "family": "money",
+      "teach": [
+        "The quantity before 에 tells you what the stated price covers.",
+        "Check whether that quantity is one item or a whole bundle."
+      ]
+    },
+    "shopping.exchange": {
+      "kind": "usage",
+      "label": "Ask a price, compare items and make a purchase",
+      "template": "custom",
+      "family": "shopping-dialogues",
+      "teach": [
+        "Match the reply to the customer's current decision:",
+        "asking the price, considering another item or buying it."
+      ]
+    }
+  },
+  "pools": {
+    "garments": ["t-shirt", "skirt", "dress", "jeans", "trousers", "hat"],
+    "footwear-and-accessories": [
+      "boots", "sneakers", "dress-shoes", "hat", "sunglasses", "bag"
+    ],
+    "wearing-verbs": ["wear-clothes", "wear-shoes", "wear-head", "buy", "sell"],
+    "toiletries": ["soap", "towel", "tissue", "toothpaste", "toothbrush"],
+    "sweet-foods": ["candy", "chocolate", "ice-cream", "cake", "cookie", "watermelon"],
+    "pointing": ["this", "that-near", "that-far", "what-kind"],
+    "shopping-words": ["then", "too-much", "all", "try-once", "usually", "but"],
+    "descriptions": ["many", "few", "big", "small", "cheap", "expensive"],
+    "states": ["hurt", "busy", "hungry", "bad", "pretty", "good", "big"],
+    "won-values": [
+      "won-10", "won-50", "won-100", "won-500", "won-1000", "won-5000",
+      "won-10000", "won-50000", "won-100000", "won-1000000", "won-10000000"
+    ],
+    "special-counters": [
+      "count-pair", "count-garment", "count-machine",
+      "count-long", "count-book", "count-sheet"
+    ]
+  },
+  "passages": {
+    "seven-shopping": [
+      "어제 시내에 갔어요. 옷 가게에서 청바지를 샀어요.",
+      "그리고 신발 가게에 갔어요. 구두를 사고 싶었어요.",
+      "하지만 구두가 너무 비쌌어요. 구두는 안 샀어요."
+    ],
+    "seven-hats": [
+      "손님: 이 모자는 얼마예요?",
+      "\n직원: 삼만 원이에요. 한번 써 보세요.",
+      "\n손님: 너무 비싸요. 저 모자는 얼마예요?",
+      "\n직원: 이만 원이에요.",
+      "\n손님: 그럼 이만 원짜리 모자 주세요."
+    ],
+    "seven-market": [
+      "제니퍼 씨는 마트에서 치약 한 개를 샀어요. 이천 원이에요.",
+      "비누 두 개도 샀어요. 비누는 두 개에 삼천 원이에요.",
+      "아이스크림은 안 샀어요."
+    ]
+  },
+  "groups": [
+    {
+      "template": "vocabulary",
+      "category": "shopping",
+      "direction": "en-ko",
+      "pool": "garments",
+      "items": {
+        "fq701": "t-shirt",
+        "fq703": {"data": ["jeans"], "contrasts": ["trousers"]},
+        "fq704": {"data": ["skirt"], "contrasts": ["dress"]},
+        "fq705": {
+          "data": ["trousers"],
+          "contrasts": ["jeans"],
+          "note": "바지 is general. 청바지 means jeans specifically.",
+          "feedback": {"units": ["lex:jeans"]}
+        },
+        "fq708": {"data": ["dress"], "contrasts": ["skirt"]}
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "shopping",
+      "direction": "en-ko",
+      "pool": "footwear-and-accessories",
+      "items": {
+        "fq702": {"data": ["sunglasses", "t-shirt"], "contrasts": ["hat"]},
+        "fq706": {"data": ["boots"], "contrasts": ["sneakers", "dress-shoes"]},
+        "fq707": {"data": ["sneakers"], "contrasts": ["boots", "dress-shoes"]}
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "shopping",
+      "direction": "ko-en",
+      "pool": "wearing-verbs",
+      "items": {
+        "fq709": {
+          "data": ["wear-clothes"],
+          "contrasts": ["wear-shoes", "wear-head"],
+          "note": "Use 입다 for a shirt, trousers, a skirt or a dress."
+        },
+        "fq710": {
+          "data": ["wear-shoes"],
+          "contrasts": ["wear-clothes", "wear-head"],
+          "note": "Use 신다 for something worn on the feet."
+        },
+        "fq711": {
+          "data": ["wear-head", "write"],
+          "prompt": "What does 쓰다 mean in 모자를 쓰다?",
+          "contrasts": ["write", "wear-clothes"],
+          "feedback": {"units": ["lex:hat"]}
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "shopping",
+      "direction": "ko-en",
+      "items": {
+        "fq712": {
+          "data": ["write", "wear-head", "read", "listen", "see"],
+          "prompt": "What does 쓰다 mean in 이름을 쓰다?",
+          "contrasts": ["wear-head"],
+          "feedback": {"units": ["lex:name"]}
+        },
+        "fq713": {
+          "data": ["mart", "market", "department-store", "convenience-store", "bookstore"],
+          "contrasts": ["market"],
+          "note": "마트 usually refers to a supermarket. 시장 means a market.",
+          "feedback": {"units": ["lex:market"]}
+        },
+        "fq719": {
+          "data": ["snack", "meal-noun", "beverage", "fruit", "bread", "sandwich"],
+          "contrasts": ["meal-noun", "beverage"],
+          "note": "과자 refers to snack foods such as biscuits or crackers."
+        },
+        "fq724": ["goods", "store", "money", "total", "position"],
+        "fq725": {
+          "data": ["ask-price", "how-about", "request-this", "offer-order", "ask-time"],
+          "contrasts": ["how-about", "request-this"]
+        },
+        "fq726": {
+          "data": ["how-about", "ask-price", "request-this", "offer-order", "ask-time"],
+          "contrasts": ["ask-price"]
+        },
+        "fq727": {
+          "data": ["request-this", "ask-price", "how-about", "wait-moment", "offer-order"],
+          "contrasts": ["ask-price", "offer-order"]
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "shopping",
+      "direction": "ko-en",
+      "pool": "toiletries",
+      "items": {
+        "fq714": "soap",
+        "fq715": {"data": ["towel"], "contrasts": ["tissue"]},
+        "fq716": {"data": ["tissue"], "contrasts": ["towel"]},
+        "fq717": {"data": ["toothpaste"], "contrasts": ["toothbrush"]},
+        "fq718": {"data": ["toothbrush"], "contrasts": ["toothpaste"]}
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "shopping",
+      "direction": "ko-en",
+      "pool": "sweet-foods",
+      "items": {
+        "fq720": {"data": ["candy"], "contrasts": ["chocolate"]},
+        "fq721": {"data": ["chocolate"], "contrasts": ["candy"]},
+        "fq722": {"data": ["ice-cream"], "contrasts": ["cake"]},
+        "fq723": {"data": ["cake"], "contrasts": ["ice-cream"]}
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "en-ko",
+      "pool": "pointing",
+      "items": {
+        "fq728": "this",
+        "fq729": "that-near",
+        "fq730": "that-far"
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "en-ko",
+      "pool": "shopping-words",
+      "items": {
+        "fq731": {"data": ["then"], "contrasts": ["but"]},
+        "fq732": "too-much",
+        "fq733": "all",
+        "fq734": "try-once",
+        "fq735": {"data": ["but", "and", "together"], "contrasts": ["and", "then"]}
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "actions",
+      "direction": "en-ko",
+      "items": {
+        "fq736": {
+          "data": ["have", "not-have", "buy", "give", "sell"],
+          "contrasts": ["not-have"]
+        },
+        "fq737": {
+          "data": ["not-have", "have", "buy", "sell", "give"],
+          "contrasts": ["have"]
+        },
+        "fq738": {
+          "data": ["tasty", "not-tasty", "cheap", "expensive", "many", "hungry"],
+          "contrasts": ["not-tasty"]
+        },
+        "fq739": {
+          "data": ["not-tasty", "tasty", "expensive", "cheap", "small", "hungry"],
+          "contrasts": ["tasty"]
+        },
+        "fq746": ["listen", "read", "write", "see", "teach"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "actions",
+      "direction": "en-ko",
+      "pool": "descriptions",
+      "items": {
+        "fq740": {"data": ["many"], "contrasts": ["few", "big"]},
+        "fq741": {"data": ["few"], "contrasts": ["many", "small"]},
+        "fq742": {"data": ["big"], "contrasts": ["small", "many"]},
+        "fq743": {"data": ["small"], "contrasts": ["big", "few"]},
+        "fq744": {"data": ["cheap", "tasty"], "contrasts": ["expensive"]},
+        "fq745": {"data": ["expensive", "not-tasty"], "contrasts": ["cheap"]}
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "actions",
+      "direction": "en-ko",
+      "pool": "states",
+      "items": {
+        "fq747": {"data": ["hurt"], "contrasts": ["hungry"]},
+        "fq748": "busy",
+        "fq749": {"data": ["bad"], "contrasts": ["good"]},
+        "fq750": "pretty",
+        "fq751": {"data": ["hungry", "tasty"], "contrasts": ["hurt"]}
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "money",
+      "direction": "ko-en",
+      "items": {
+        "fq752": ["total", "money", "goods", "store", "number"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "money",
+      "direction": "ko-en",
+      "pool": "won-values",
+      "items": {
+        "fq753": {"data": ["won-10"], "contrasts": ["won-100"]},
+        "fq754": {"data": ["won-50"], "contrasts": ["won-500"]},
+        "fq755": {"data": ["won-100"], "contrasts": ["won-10", "won-1000"]},
+        "fq756": {"data": ["won-500"], "contrasts": ["won-50", "won-5000"]},
+        "fq757": {"data": ["won-1000"], "contrasts": ["won-100", "won-10000"]},
+        "fq758": {"data": ["won-5000"], "contrasts": ["won-500", "won-50000"]},
+        "fq759": {"data": ["won-10000"], "contrasts": ["won-1000", "won-100000"]},
+        "fq760": {"data": ["won-50000"], "contrasts": ["won-5000", "won-10000"]},
+        "fq761": {"data": ["won-100000"], "contrasts": ["won-10000", "won-1000000"]},
+        "fq762": {
+          "data": ["won-1000000"],
+          "contrasts": ["won-100000", "won-10000000"]
+        },
+        "fq763": {
+          "data": ["won-10000000"],
+          "contrasts": ["won-1000000", "won-100000"]
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "numbers",
+      "direction": "en-ko",
+      "tier": 3,
+      "pool": "special-counters",
+      "items": {
+        "fq764": {"data": ["count-pair"], "contrasts": ["count-garment"]},
+        "fq765": {"data": ["count-garment"], "contrasts": ["count-pair"]},
+        "fq766": "count-machine",
+        "fq767": "count-long",
+        "fq768": {"data": ["count-book"], "contrasts": ["count-sheet"]},
+        "fq769": {"data": ["count-sheet"], "contrasts": ["count-book"]}
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "shopping",
+      "direction": "ko-en",
+      "tier": 3,
+      "items": {
+        "fq770": ["stamp", "book", "pencil", "letter", "tissue", "clock"],
+        "fq771": ["socks", "sneakers", "boots", "dress-shoes", "trousers"],
+        "fq772": ["car", "camera", "laptop", "mobile-phone", "clock"]
+      }
+    },
+    {
+      "rule": "shopping.point",
+      "category": "shopping",
+      "exam": "shopping",
+      "items": {
+        "dm701": {
+          "prompt": [
+            "You are holding a hat. The listener is across the room.",
+            "How do you say \"this hat\"?"
+          ],
+          "choices": ["이 모자", "그 모자", "저 모자", "제 모자"],
+          "choiceGloss": [
+            "This hat", "That hat near you or already mentioned",
+            "That hat over there", "My hat"
+          ],
+          "feedback": {"units": ["lex:hat", "lex:my-humble"]},
+          "explanation": "The hat is with the speaker, so use 이 모자."
+        },
+        "dm702": {
+          "prompt": [
+            "The salesperson is holding a skirt far from you.",
+            "Address them and say \"that skirt near you\"."
+          ],
+          "choices": ["그 치마", "이 치마", "저 치마", "제 치마"],
+          "choiceGloss": [
+            "That skirt near you", "This skirt", "That skirt over there", "My skirt"
+          ],
+          "feedback": {"units": ["lex:skirt", "lex:my-humble"]},
+          "explanation": "The skirt is near the listener, not the speaker."
+        },
+        "dm703": {
+          "prompt": [
+            "You and a friend are together. A bag is across the shop,",
+            "far from both of you. Point it out."
+          ],
+          "choices": ["저 가방", "이 가방", "그 가방", "제 가방"],
+          "choiceGloss": [
+            "That bag over there", "This bag", "That bag near you", "My bag"
+          ],
+          "feedback": {"units": ["lex:bag", "lex:my-humble"]},
+          "explanation": "저 before 가방 points to a distant bag."
+        },
+        "dm704": {
+          "prompt": "What does the second 저 do in 저는 저 모자를 사고 싶어요?",
+          "choices": [
+            "Points to a hat over there",
+            "Refers to the speaker as I",
+            "Identifies the speaker's own hat",
+            "Marks the hat as the object"
+          ],
+          "requires": ["lex:that-far", "lex:hat"],
+          "presentation": {"units": ["topic.vowel", "object.vowel", "desire.form"]},
+          "feedback": {"units": ["lex:i-polite", "lex:hat"]},
+          "explanation": [
+            "> ==저는== ++저 모자를++ 사고 싶어요.",
+            "\nI want to buy that hat over there.",
+            "The first 저 is the speaker. The second modifies 모자."
+          ]
+        },
+        "dm705": {
+          "prompt": [
+            "A friend has just mentioned a dress, but it is not in sight.",
+            "Refer back to the dress they mentioned."
+          ],
+          "choices": ["그 원피스", "이 원피스", "저 원피스", "제 원피스"],
+          "choiceGloss": [
+            "That previously mentioned dress", "This dress",
+            "That dress over there", "My dress"
+          ],
+          "feedback": {"units": ["lex:dress", "lex:my-humble"]},
+          "explanation": "The dress is identified by the earlier conversation, not by its location."
+        }
+      }
+    },
+    {
+      "rule": "shopping.wear",
+      "category": "shopping",
+      "exam": "shopping",
+      "items": {
+        "wr701": {
+          "prompt": "Complete the expression for putting on a T-shirt.\n티셔츠를 (   ).",
+          "choices": ["입어요", "신어요", "써요", "사요", "봐요"],
+          "choiceLex": ["wear-clothes", "wear-shoes", "wear-head", "buy", "see"],
+          "contrasts": ["신어요", "써요"],
+          "requires": ["lex:t-shirt"],
+          "feedback": {"units": ["lex:t-shirt"]},
+          "explanation": "> 티셔츠를 ++입어요++. - I put on a T-shirt."
+        },
+        "wr702": {
+          "prompt": "Which verb means to put on the sneakers?\n운동화를 (   ).",
+          "choices": ["신어요", "입어요", "써요", "사요", "팔아요"],
+          "choiceLex": ["wear-shoes", "wear-clothes", "wear-head", "buy", "sell"],
+          "contrasts": ["입어요", "써요"],
+          "requires": ["lex:sneakers"],
+          "feedback": {"units": ["lex:sneakers"]},
+          "explanation": "> 운동화를 ++신어요++. - I put on sneakers."
+        },
+        "wr703": {
+          "prompt": "Complete the expression for wearing sunglasses.\n선글라스를 (   ).",
+          "choices": ["써요", "입어요", "신어요", "봐요", "사요"],
+          "choiceLex": ["wear-head", "wear-clothes", "wear-shoes", "see", "buy"],
+          "contrasts": ["입어요", "신어요"],
+          "requires": ["lex:sunglasses"],
+          "feedback": {"units": ["lex:sunglasses"]},
+          "explanation": "> 선글라스를 ++써요++. - I wear sunglasses."
+        },
+        "wr704": {
+          "prompt": "Which pair of items both take 신다 when you put them on?",
+          "choices": [
+            "구두하고 부츠", "부츠하고 바지", "치마하고 원피스",
+            "모자하고 선글라스", "운동화하고 티셔츠"
+          ],
+          "choiceGloss": [
+            "Dress shoes and boots", "Boots and trousers", "A skirt and a dress",
+            "A hat and sunglasses", "Sneakers and a T-shirt"
+          ],
+          "contrasts": ["부츠하고 바지", "운동화하고 티셔츠"],
+          "requires": ["lex:dress-shoes", "lex:boots"],
+          "feedback": {"units": ["lex:dress-shoes", "lex:boots", "join.nouns"]},
+          "explanation": "구두 and 부츠 are both worn on the feet."
+        },
+        "wr705": {
+          "prompt": "Which pair of wearing verbs fits 청바지 and 모자, in that order?",
+          "choices": [
+            "입다 / 쓰다", "쓰다 / 입다", "입다 / 신다",
+            "신다 / 쓰다", "쓰다 / 신다"
+          ],
+          "contrasts": ["입다 / 신다", "신다 / 쓰다"],
+          "requires": ["lex:jeans", "lex:hat"],
+          "feedback": {"units": ["lex:jeans", "lex:hat"]},
+          "explanation": [
+            "> 청바지를 ++입어요++. - I put on jeans.",
+            "\n> 모자를 ++써요++. - I put on a hat."
+          ]
+        },
+        "wr706": {
+          "prompt": "What changes between 이름을 써요 and 모자를 써요?",
+          "choices": [
+            "The first means write, the second means wear.",
+            "The first means wear, the second means write.",
+            "The first is present, the second is past.",
+            "The first is a request, the second is a suggestion."
+          ],
+          "requires": ["lex:write", "lex:wear-head"],
+          "feedback": {"units": ["lex:write", "lex:name", "lex:hat"]},
+          "explanation": [
+            "Both use 써요. The object establishes the sense of 쓰다.",
+            "\n> ==이름을== 써요. - I write a name.",
+            "\n> ==모자를== 써요. - I wear a hat."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "subject.consonant",
+      "pool": "subject-markers",
+      "items": {
+        "ps701": {
+          "data": [
+            "shop-book",
+            "책(   ) 있어요?",
+            "> 책++이++ 있어요? - Do you have a book?\n책 ends with ㄱ."
+          ],
+          "feedback": {"units": ["lex:book", "lex:have"]}
+        },
+        "ps702": {
+          "data": [
+            "shop-bag",
+            "가방(   ) 없어요.",
+            "> 가방++이++ 없어요. - I don't have a bag.\n방 ends with ㅇ."
+          ],
+          "feedback": {"units": ["lex:bag", "lex:not-have"]}
+        }
+      }
+    },
+    {
+      "rule": "subject.vowel",
+      "pool": "subject-markers",
+      "items": {
+        "ps703": {
+          "data": [
+            "shop-camera",
+            "카메라(   ) 있어요?",
+            "> 카메라++가++ 있어요? - Do you have a camera?\n라 ends in a vowel."
+          ],
+          "feedback": {"units": ["lex:camera", "lex:have"]}
+        },
+        "ps704": {
+          "data": [
+            "shop-hat",
+            "모자(   ) 없어요.",
+            "> 모자++가++ 없어요. - I don't have a hat.\n자 ends in a vowel."
+          ],
+          "feedback": {"units": ["lex:hat", "lex:not-have"]}
+        }
+      }
+    },
+    {
+      "rule": "shopping.have",
+      "category": "shopping",
+      "exam": "shopping",
+      "items": {
+        "ps705": {
+          "prompt": [
+            "You have a watch but no camera. Answer the question.",
+            "\n카메라가 있어요?"
+          ],
+          "choices": [
+            "아니요, 없어요.", "네, 있어요.", "아니요, 시계가 없어요.",
+            "네, 카메라가 있어요."
+          ],
+          "choiceGloss": [
+            "No, I don't.", "Yes, I do.", "No, I don't have a watch.",
+            "Yes, I have a camera."
+          ],
+          "requires": ["lex:camera", "lex:clock"],
+          "presentation": {"units": ["subject.vowel"]},
+          "feedback": {"units": ["lex:camera", "lex:clock"]},
+          "explanation": "The question is about the camera. You do not have one."
+        },
+        "ps706": {
+          "prompt": [
+            "A customer asks 구두 있어요? The shop has dress shoes.",
+            "Which reply confirms that?"
+          ],
+          "choices": [
+            "네, 구두가 있어요.", "아니요, 구두가 없어요.",
+            "네, 운동화가 있어요.", "아니요, 부츠가 없어요."
+          ],
+          "choiceGloss": [
+            "Yes, we have dress shoes.", "No, we don't have dress shoes.",
+            "Yes, we have sneakers.", "No, we don't have boots."
+          ],
+          "requires": ["lex:dress-shoes"],
+          "feedback": {"units": ["lex:dress-shoes", "subject.vowel"]},
+          "explanation": "구두 있어요? is a conversational form of 구두가 있어요?"
+        },
+        "ps707": {
+          "prompt": [
+            "가방은 있어요. 하지만 모자는 없어요.",
+            "\nWhich description matches the available stock?"
+          ],
+          "choices": [
+            "Bags but no hats", "Hats but no bags", "Both bags and hats",
+            "Neither bags nor hats"
+          ],
+          "requires": ["lex:hat", "lex:bag", "lex:but"],
+          "presentation": {"units": ["topic.consonant", "topic.vowel"]},
+          "feedback": {"units": ["lex:hat", "lex:bag", "lex:but"]},
+          "explanation": "하지만 introduces the contrast. Hats are the missing item."
+        },
+        "ps708": {
+          "prompt": [
+            "Which question asks where the camera is, rather than whether",
+            "the shop has one?"
+          ],
+          "choices": [
+            "카메라가 어디에 있어요?", "카메라가 있어요?",
+            "카메라가 얼마예요?", "카메라를 사고 싶어요?"
+          ],
+          "choiceGloss": [
+            "Where is the camera?", "Do you have a camera?",
+            "How much is the camera?", "Do you want to buy a camera?"
+          ],
+          "choiceRefs": {
+            "카메라가 얼마예요?": {"feedback": {"units": ["lex:ask-price"]}},
+            "카메라를 사고 싶어요?": {"presentation": {"units": ["desire.form"]}}
+          },
+          "requires": ["lex:camera", "lex:where"],
+          "feedback": {"units": ["location.static", "lex:where", "lex:camera"]},
+          "explanation": [
+            "어디에 asks for a location.",
+            "Without it, 카메라가 있어요? can be answered with yes or no."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "shopping.describe",
+      "category": "shopping",
+      "exam": "contextual-application",
+      "items": {
+        "ad701": {
+          "prompt": "Two bags have the same price. How do you say this one is bigger?",
+          "choices": [
+            "이 가방이 더 커요.", "이 가방이 더 작아요.",
+            "이 가방이 더 비싸요.", "이 가방이 더 싸요."
+          ],
+          "choiceGloss": [
+            "This bag is bigger.", "This bag is smaller.",
+            "This bag is more expensive.", "This bag is cheaper."
+          ],
+          "requires": ["lex:big", "lex:small"],
+          "feedback": {"units": ["lex:big", "lex:small"]},
+          "explanation": "더 means more. 크다 describes size, not price."
+        },
+        "ad702": {
+          "prompt": [
+            "A shop has a large number of shoes, not necessarily large shoes.",
+            "Which statement expresses the quantity?"
+          ],
+          "choices": [
+            "신발이 많아요.", "신발이 커요.", "신발이 작아요.", "신발이 적어요."
+          ],
+          "choiceGloss": [
+            "There are many shoes.", "The shoes are big.",
+            "The shoes are small.", "There are few shoes."
+          ],
+          "requires": ["lex:many", "lex:few", "lex:shoes"],
+          "feedback": {
+            "units": ["lex:many", "lex:few", "lex:big", "lex:small", "lex:shoes"]
+          },
+          "explanation": "많다 and 적다 describe quantity. 크다 and 작다 describe size."
+        },
+        "ad703": {
+          "prompt": "A customer likes the taste of the food. Which sentence says so?",
+          "choices": [
+            "음식이 맛있어요.", "음식이 맛없어요.",
+            "음식이 비싸요.", "음식이 많아요."
+          ],
+          "choiceGloss": [
+            "The food is delicious.", "The food doesn't taste good.",
+            "The food is expensive.", "There is a lot of food."
+          ],
+          "requires": ["lex:tasty", "lex:not-tasty"],
+          "feedback": {"units": ["lex:tasty", "lex:not-tasty", "lex:food"]},
+          "explanation": [
+            "> 음식이 ++맛있어요++. - The food is delicious.",
+            "\n맛없어요 expresses the opposite judgement about taste."
+          ]
+        },
+        "ad704": {
+          "prompt": "The customer says 너무 비싸요. What is the problem?",
+          "choices": [
+            "The price is too high.", "The item is too small.",
+            "There are too few items.", "The food tastes bad."
+          ],
+          "requires": ["lex:expensive", "lex:too-much"],
+          "feedback": {"units": ["lex:expensive", "lex:too-much"]},
+          "explanation": "비싸요 means expensive. 너무 makes it too expensive here."
+        },
+        "ad705": {
+          "prompt": "Which pair means inexpensive first and expensive second?",
+          "choices": [
+            "싸다 / 비싸다", "비싸다 / 싸다", "적다 / 많다",
+            "작다 / 크다", "맛없다 / 맛있다"
+          ],
+          "contrasts": ["비싸다 / 싸다"],
+          "requires": ["lex:cheap", "lex:expensive"],
+          "feedback": {"units": ["lex:cheap", "lex:expensive"]},
+          "explanation": "싸다 and 비싸다 are opposites describing price."
+        }
+      }
+    },
+    {
+      "rule": "present.eu",
+      "items": {
+        "eu701": {
+          "evidence": "eo",
+          "data": ["wear-head", "++써요++", "쓰어요", "썼어요", "싸요", "쓰다"],
+          "prompt": "Choose the polite present form of 쓰다 in 모자를 쓰다.",
+          "contrasts": ["쓰어요", "썼어요"],
+          "feedback": {"units": ["lex:hat"]},
+          "note": "쓰 has no preceding syllable. Replace ㅡ with ㅓ."
+        },
+        "eu702": {
+          "evidence": "eo",
+          "data": ["big", "++커요++", "크어요", "컸어요", "크다", "카요"],
+          "contrasts": ["크어요", "카요"],
+          "note": "크 has no preceding syllable. Use ㅓ."
+        },
+        "eu703": {
+          "evidence": "a",
+          "data": ["hurt", "아++파요++", "아퍼요", "아프어요", "아팠어요", "아프다"],
+          "contrasts": ["아퍼요", "아프어요"],
+          "note": "The preceding 아 has ㅏ, so 프 becomes 파."
+        },
+        "eu704": {
+          "evidence": "a",
+          "data": ["busy", "바++빠요++", "바뻐요", "바쁘어요", "바빴어요", "바쁘다"],
+          "contrasts": ["바뻐요", "바쁘어요"],
+          "note": "The vowel in 바 is ㅏ. Keep the double consonant ㅃ."
+        },
+        "eu705": {
+          "evidence": "a",
+          "data": ["bad", "나++빠요++", "나뻐요", "나쁘어요", "나빴어요", "나쁘다"],
+          "contrasts": ["나뻐요", "나쁘어요"],
+          "note": "The vowel in 나 is ㅏ, so 쁘 becomes 빠."
+        },
+        "eu706": {
+          "evidence": "eo",
+          "data": ["pretty", "예++뻐요++", "예빠요", "예쁘어요", "예뻤어요", "예쁘다"],
+          "contrasts": ["예빠요", "예쁘어요"],
+          "note": "The vowel in 예 is ㅖ, not ㅏ or ㅗ. Use ㅓ."
+        },
+        "eu707": {
+          "evidence": "a",
+          "data": [
+            "hungry", "배고++파요++", "배고퍼요", "배고프어요", "배고팠어요", "배고프다"
+          ],
+          "contrasts": ["배고퍼요", "배고프어요"],
+          "note": "In 배고프다 the vowel immediately before 프 is ㅗ, so 프 becomes 파."
+        }
+      }
+    },
+    {
+      "rule": "past.eu",
+      "items": {
+        "eu708": {
+          "data": ["wear-head", "++썼어요++", "쓰었어요", "썻어요", "써요", "쓰다"],
+          "prompt": "Choose the polite past form of 쓰다 in 모자를 쓰다.",
+          "contrasts": ["쓰었어요", "썻어요"],
+          "feedback": {"units": ["lex:hat"]},
+          "note": "There is no earlier syllable. Use 었어요 after dropping ㅡ."
+        },
+        "eu709": {
+          "data": ["big", "++컸어요++", "크었어요", "컷어요", "커요", "크다"],
+          "contrasts": ["크었어요", "컷어요"],
+          "note": "There is no earlier vowel. The past form starts with 컸."
+        },
+        "eu710": {
+          "data": ["hurt", "아++팠어요++", "아펐어요", "아프었어요", "아파요", "아프다"],
+          "contrasts": ["아펐어요", "아프었어요"],
+          "feedback": {"units": ["present.eu"]},
+          "note": [
+            "아 selects 았어요.",
+            "\n> ==아파요== - It hurts now.",
+            "\n> ++아팠어요++ - It hurt in the past."
+          ]
+        },
+        "eu711": {
+          "data": [
+            "busy", "바++빴어요++", "바뻤어요", "바쁘었어요", "바빠요", "바쁘다"
+          ],
+          "contrasts": ["바뻤어요", "바쁘었어요"],
+          "note": "The ㅏ in 바 selects 았어요."
+        },
+        "eu712": {
+          "data": ["bad", "나++빴어요++", "나뻤어요", "나쁘었어요", "나빠요", "나쁘다"],
+          "contrasts": ["나뻤어요", "나빠요"],
+          "note": "The ㅏ in 나 selects 았어요."
+        },
+        "eu713": {
+          "data": [
+            "pretty", "예++뻤어요++", "예빴어요", "예쁘었어요", "예뻐요", "예쁘다"
+          ],
+          "contrasts": ["예빴어요", "예쁘었어요"],
+          "note": "The vowel in 예 selects 었어요."
+        },
+        "eu714": {
+          "data": [
+            "hungry", "배고++팠어요++", "배고펐어요", "배고프었어요", "배고파요", "배고프다"
+          ],
+          "contrasts": ["배고펐어요", "배고파요"],
+          "note": "In 배고프다 the vowel immediately before 프 is ㅗ, so use 았어요."
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "forms",
+      "exam": "contextual-application",
+      "items": {
+        "eu715": {
+          "target": "present.eu",
+          "prompt": [
+            "Complete the description with 크다 before 고.",
+            "\n가방이 (   ) 무거워요. - The bag is big and heavy."
+          ],
+          "choices": ["크고", "커고", "컸어요", "커요"],
+          "choiceGloss": [
+            "Is big and", "Incorrect vowel change before 고",
+            "Was big", "Is big"
+          ],
+          "feedback": {"units": ["lex:big", "lex:bag"]},
+          "explanation": [
+            "The ending 고 starts with a consonant. It does not trigger ㅡ deletion.",
+            "\n> 크~~다~~ → 크++고++",
+            "\nCompare 크고 with 커요."
+          ]
+        },
+        "eu716": {
+          "target": "present.eu",
+          "prompt": [
+            "Use 쓰다 to say \"I want to wear a hat\".",
+            "\n모자를 (   ) 싶어요."
+          ],
+          "choices": ["쓰고", "써고", "입고", "신고"],
+          "choiceGloss": [
+            "With 싶어요: want to wear a hat or glasses",
+            "Incorrect vowel change before 고",
+            "With 싶어요: want to put on clothing",
+            "With 싶어요: want to put on footwear"
+          ],
+          "requires": ["desire.form"],
+          "feedback": {"units": ["lex:wear-head", "lex:hat", "desire.form"]},
+          "explanation": [
+            "Use the stem 쓰 before 고 싶어요. There is no 아 or 어 to trigger deletion.",
+            "\n> 모자를 ++쓰고 싶어요++. - I want to wear a hat.",
+            "\nCompare 모자를 써요. - I wear a hat."
+          ]
+        },
+        "eu717": {
+          "target": "past.eu",
+          "prompt": "Say that you were busy yesterday.\n어제 (   ).",
+          "choices": ["바빴어요", "바빠요", "아팠어요", "배고팠어요"],
+          "choiceGloss": ["Was busy", "Am busy", "Was ill", "Was hungry"],
+          "feedback": {"units": ["lex:yesterday", "lex:busy"]},
+          "explanation": [
+            "Choose 바쁘다 for busy and the past form for yesterday.",
+            "\n> 어제 ++바빴어요++. - I was busy yesterday."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "trial.form",
+      "category": "forms",
+      "exam": "present-forms",
+      "items": {
+        "tr701": {
+          "prompt": "Use 입다 to invite someone to try on a skirt.\n치마를 한번 (   ).",
+          "choices": ["입어 보세요", "입고 싶어요", "입어요", "신어 보세요"],
+          "choiceGloss": [
+            "Try it on as clothing", "I want to put it on",
+            "Put it on", "Try it on as footwear"
+          ],
+          "requires": ["lex:wear-clothes"],
+          "feedback": {"units": ["lex:wear-clothes", "lex:skirt"]},
+          "explanation": "> 입어요 → 입어 + 보세요 → ++입어 보세요++"
+        },
+        "tr702": {
+          "prompt": "Form the invitation to try on footwear using 신다.",
+          "choices": ["신어 보세요", "입어 보세요", "써 보세요", "신고 싶어요"],
+          "choiceGloss": [
+            "Try on footwear", "Try on clothing", "Try on a hat or glasses",
+            "I want to wear footwear"
+          ],
+          "requires": ["lex:wear-shoes"],
+          "feedback": {"units": ["lex:wear-shoes"]},
+          "explanation": "> 신어요 → 신어 + 보세요 → ++신어 보세요++"
+        },
+        "tr703": {
+          "prompt": "Use 쓰다 to invite someone to try on a hat.",
+          "choices": ["써 보세요", "쓰어 보세요", "쓰고 싶어요", "신어 보세요"],
+          "choiceGloss": [
+            "Try on a hat", "Incorrect retention of ㅡ",
+            "I want to wear it", "Try on footwear"
+          ],
+          "requires": ["present.eu", "lex:wear-head"],
+          "feedback": {"units": ["present.eu", "lex:wear-head"]},
+          "explanation": [
+            "> 쓰다 → 써요 → ++써 보세요++",
+            "\nDrop ㅡ before 어, just as in 써요."
+          ]
+        },
+        "tr704": {
+          "prompt": "Which expression invites someone to try going somewhere?",
+          "choices": ["가 보세요", "와 보세요", "가고 싶어요", "갈까요"],
+          "choiceGloss": [
+            "Try going", "Try coming", "I want to go", "Shall we go"
+          ],
+          "requires": ["lex:go"],
+          "feedback": {"units": ["lex:go"]},
+          "explanation": "> 가다 → 가요 → ++가 보세요++"
+        },
+        "tr705": {
+          "prompt": "Use 마시다 to suggest trying a drink.",
+          "choices": ["마셔 보세요", "마시고 싶어요", "먹어 보세요", "마실까요"],
+          "choiceGloss": [
+            "Try drinking", "I want to drink", "Try eating", "Shall we drink"
+          ],
+          "requires": ["lex:drink"],
+          "feedback": {"units": ["lex:drink", "present.i-eo"]},
+          "explanation": "> 마시다 → 마셔요 → ++마셔 보세요++"
+        },
+        "tr706": {
+          "prompt": "Use 배우다 to invite someone to try learning something.",
+          "choices": ["배워 보세요", "가르쳐 보세요", "배우고 싶어요", "가 보세요"],
+          "choiceGloss": [
+            "Try learning", "Try teaching", "I want to learn", "Try going"
+          ],
+          "requires": ["lex:learn"],
+          "feedback": {"units": ["lex:learn", "present.u-eo"]},
+          "explanation": "> 배우다 → 배워요 → ++배워 보세요++"
+        },
+        "tr707": {
+          "prompt": "Use 듣다 to suggest listening to something.",
+          "choices": ["들어 보세요", "듣어 보세요", "듣고 싶어요", "읽어 보세요"],
+          "choiceGloss": [
+            "Try listening", "Incorrect retention of ㄷ before 어",
+            "I want to listen", "Try reading"
+          ],
+          "requires": ["lex:listen"],
+          "feedback": {"units": ["lex:listen", "desire.form"]},
+          "explanation": [
+            "For 듣다, ㄷ becomes ㄹ before the vowel 어.",
+            "\n> 듣다 → 들어요 → ++들어 보세요++",
+            "\nBefore the consonant in 고, keep ㄷ: 듣고 싶어요."
+          ]
+        },
+        "tr708": {
+          "prompt": "Which expression means \"try studying\"?",
+          "choices": [
+            "공부해 보세요", "공부하고 싶어요", "운동해 보세요", "공부할까요"
+          ],
+          "choiceGloss": [
+            "Try studying", "I want to study", "Try exercising", "Shall we study"
+          ],
+          "requires": ["lex:study"],
+          "feedback": {"units": ["lex:study", "present.ha"]},
+          "explanation": "> 공부하다 → 공부해요 → ++공부해 보세요++"
+        }
+      }
+    },
+    {
+      "rule": "trial.use",
+      "category": "shopping",
+      "exam": "shopping",
+      "items": {
+        "tr709": {
+          "prompt": [
+            "A customer asks for boots. Invite them to try the boots on.",
+            "\n가: 부츠 있어요?\n나: 네, 있어요. 한번 (   )."
+          ],
+          "choices": ["신어 보세요", "입어 보세요", "써 보세요", "읽어 보세요"],
+          "choiceGloss": [
+            "Try on footwear", "Try on clothing", "Try on a hat or glasses",
+            "Try reading"
+          ],
+          "requires": ["shopping.wear", "lex:boots"],
+          "presentation": {"units": ["shopping.have"]},
+          "feedback": {"units": ["lex:boots", "lex:wear-shoes", "shopping.wear"]},
+          "explanation": "부츠 are worn on the feet, so the verb is 신다."
+        },
+        "tr710": {
+          "prompt": [
+            "The customer wants to see how the jeans fit.",
+            "Which invitation matches the item?"
+          ],
+          "choices": [
+            "청바지를 한번 입어 보세요.", "청바지를 한번 신어 보세요.",
+            "청바지를 한번 써 보세요.", "청바지를 사고 싶어요."
+          ],
+          "choiceGloss": [
+            "Try on the jeans.",
+            "Uses the verb for footwear, not jeans.",
+            "Uses the verb for hats or glasses, not jeans.",
+            "I want to buy jeans."
+          ],
+          "requires": ["shopping.wear", "lex:jeans"],
+          "feedback": {"units": ["shopping.wear", "lex:jeans", "lex:wear-clothes"]},
+          "explanation": "Jeans are clothing. Use 입어 보세요, not 신어 or 써."
+        },
+        "tr711": {
+          "prompt": "Which item fits this invitation to try wearing it?\n한번 써 보세요.",
+          "choices": ["선글라스", "운동화", "원피스", "치마", "부츠"],
+          "choiceLex": ["sunglasses", "sneakers", "dress", "skirt", "boots"],
+          "contrasts": ["운동화", "원피스"],
+          "requires": ["shopping.wear"],
+          "feedback": {"units": ["lex:wear-head", "shopping.wear"]},
+          "explanation": "Of the listed items, only sunglasses are worn with 쓰다."
+        }
+      }
+    },
+    {
+      "rule": "trial.use",
+      "category": "actions",
+      "exam": "contextual-application",
+      "items": {
+        "tr712": {
+          "prompt": "A friend asks for music to listen to. Recommend this music.",
+          "choices": [
+            "이 음악을 한번 들어 보세요.", "이 책을 한번 읽어 보세요.",
+            "이 음악을 듣고 싶어요.", "우유를 한번 마셔 보세요."
+          ],
+          "choiceGloss": [
+            "Try listening to this music.", "Try reading this book.",
+            "I want to listen to this music.", "Try drinking milk."
+          ],
+          "requires": ["lex:listen"],
+          "feedback": {"units": ["lex:listen", "lex:music", "desire.form"]},
+          "explanation": "들어 보세요 recommends listening. 듣고 싶어요 states a desire."
+        },
+        "tr713": {
+          "prompt": "Suggest that a friend try reading a particular book.",
+          "choices": [
+            "이 책을 한번 읽어 보세요.", "이 책을 읽고 싶어요.",
+            "이 책을 샀어요.", "이 책을 읽을까요?"
+          ],
+          "choiceGloss": [
+            "Try reading this book.", "I want to read this book.",
+            "I bought this book.", "Shall we read this book?"
+          ],
+          "requires": ["lex:read"],
+          "choiceRefs": {
+            "이 책을 읽고 싶어요.": {"presentation": {"units": ["desire.form"]}},
+            "이 책을 읽을까요?": {"presentation": {"units": ["suggest.consonant"]}}
+          },
+          "feedback": {"units": ["lex:read", "lex:book"]},
+          "explanation": "> 읽다 → 읽어요 → ++읽어 보세요++"
+        }
+      }
+    },
+    {
+      "rule": "price.read",
+      "category": "money",
+      "exam": "shopping",
+      "items": {
+        "px701": {
+          "prompt": "Which amount is 만오천 원?",
+          "choices": ["15,000 won", "1,500 won", "50,000 won", "10,500 won"],
+          "feedback": {"units": ["lex:won-5000"]},
+          "explanation": "만 is 10,000 and 오천 is 5,000. Add them to get 15,000."
+        },
+        "px702": {
+          "prompt": "How do you read a price of 87,000 won?",
+          "choices": ["팔만 칠천 원", "칠만 팔천 원", "팔천칠백 원", "팔만 칠백 원"],
+          "choiceGloss": ["87,000 won", "78,000 won", "8,700 won", "80,700 won"],
+          "explanation": [
+            "Eight groups of 10,000 make 80,000. Add seven groups of 1,000.",
+            "\n> ==팔만== ++칠천++ 원 - 87,000 won"
+          ]
+        },
+        "px703": {
+          "prompt": "Which amount is 사천백 원?",
+          "choices": ["4,100 won", "4,010 won", "4,001 won", "41,000 won"],
+          "feedback": {"units": ["lex:won-100"]},
+          "explanation": "사천 is 4,000. 백 is 100, not ten or one."
+        },
+        "px704": {
+          "prompt": "Which reading matches 34,000 won?",
+          "choices": ["삼만 사천 원", "사만 삼천 원", "삼천사백 원", "삼만 사백 원"],
+          "choiceGloss": ["34,000 won", "43,000 won", "3,400 won", "30,400 won"],
+          "explanation": "> ==삼만== ++사천++ 원 - 30,000 plus 4,000"
+        },
+        "px705": {
+          "prompt": "A watch costs 십만 천 원. What is its price?",
+          "choices": ["101,000 won", "110,000 won", "11,000 won", "100,100 won"],
+          "feedback": {"units": ["lex:won-100000"]},
+          "explanation": "십만 is 100,000. 천 adds another 1,000."
+        }
+      }
+    },
+    {
+      "rule": "price.bundle",
+      "category": "money",
+      "exam": "shopping",
+      "items": {
+        "px706": {
+          "prompt": "사과 세 개에 이천 원이에요.\nWhat does the price cover?",
+          "choices": [
+            "Three apples for 2,000 won total",
+            "Three apples at 2,000 won each",
+            "Two apples for 3,000 won total",
+            "One apple for 3,000 won"
+          ],
+          "requires": ["quantity.short", "price.read"],
+          "feedback": {"units": ["lex:apple", "lex:native-3", "lex:count-item"]},
+          "explanation": "> ==세 개에== 이천 원이에요. - It is 2,000 won for three."
+        },
+        "px707": {
+          "prompt": "비누 다섯 개에 삼천오백 원이에요.\nWhat do five bars cost?",
+          "choices": ["3,500 won", "17,500 won", "5,300 won", "35,000 won"],
+          "requires": ["price.read", "lex:soap"],
+          "feedback": {"units": ["lex:soap", "lex:native-5", "lex:count-item"]},
+          "explanation": "The price is already for five. Do not multiply it by five."
+        },
+        "px708": {
+          "prompt": [
+            "아이스크림 세 개에 사천 원이에요.",
+            "\nHow much do two identical three-item bundles cost?"
+          ],
+          "choices": ["8,000 won", "4,000 won", "12,000 won", "24,000 won"],
+          "requires": ["price.read", "lex:ice-cream"],
+          "feedback": {"units": ["lex:ice-cream", "lex:native-3"]},
+          "explanation": [
+            "세 개에 사천 원 prices one three-item bundle at 4,000 won.",
+            "Two bundles cost 8,000 won."
+          ]
+        },
+        "px709": {
+          "prompt": [
+            "The menu says 커피 한 잔에 사천백 원이에요.",
+            "What is the price of two cups at that rate?"
+          ],
+          "choices": ["8,200 won", "4,100 won", "8,100 won", "4,200 won"],
+          "requires": ["lex:count-cup", "price.read"],
+          "feedback": {"units": ["lex:coffee", "lex:count-cup", "lex:native-1"]},
+          "explanation": "한 잔에 gives the price for one cup. Double 4,100 to get 8,200."
+        },
+        "px710": {
+          "prompt": "Choose the statement that prices three items at 10,000 won total.",
+          "choices": [
+            "세 개에 만 원이에요.", "한 개에 만 원이에요.",
+            "세 개에 천 원이에요.", "두 개에 만 원이에요."
+          ],
+          "choiceGloss": [
+            "10,000 won for three.", "10,000 won for one.",
+            "1,000 won for three.", "10,000 won for two."
+          ],
+          "requires": ["quantity.short", "lex:won-10000"],
+          "feedback": {"units": ["lex:native-3", "lex:won-10000", "lex:count-item"]},
+          "explanation": "세 개에 specifies the quantity. 만 원 is the entire price."
+        }
+      }
+    },
+    {
+      "rule": "shopping.exchange",
+      "category": "shopping",
+      "exam": "shopping",
+      "items": {
+        "sh701": {
+          "prompt": "Ask the price of this hat, not whether it is available.",
+          "choices": [
+            "이 모자는 얼마예요?", "이 모자가 있어요?",
+            "이 모자는 어때요?", "이 모자 주세요."
+          ],
+          "choiceGloss": [
+            "How much is this hat?", "Do you have this hat?",
+            "How about this hat?", "This hat, please."
+          ],
+          "requires": ["lex:ask-price", "lex:hat"],
+          "feedback": {"units": ["lex:ask-price", "lex:hat", "shopping.have"]},
+          "explanation": "얼마예요 asks how much. 있어요 asks about availability here."
+        },
+        "sh702": {
+          "prompt": [
+            "The customer says 너무 비싸요.",
+            "Suggest a different hat over there."
+          ],
+          "choices": [
+            "그럼 저 모자는 어때요?", "이 모자는 얼마예요?",
+            "저 모자 주세요.", "네, 모자가 없어요."
+          ],
+          "choiceGloss": [
+            "Then how about that hat over there?", "How much is this hat?",
+            "That hat over there, please.", "Yes, there are no hats."
+          ],
+          "requires": ["shopping.point", "lex:how-about", "lex:then"],
+          "feedback": {"units": ["lex:then", "lex:how-about", "lex:that-far"]},
+          "explanation": "그럼 introduces an alternative. 어때요 asks for an opinion."
+        },
+        "sh703": {
+          "prompt": "The customer has decided to buy the item in hand. Choose the request.",
+          "choices": ["이거 주세요.", "얼마예요?", "어때요?", "한번 써 보세요."],
+          "choiceGloss": [
+            "I'll take this, please.", "How much is it?", "How is it?", "Try it on."
+          ],
+          "requires": ["lex:request-this"],
+          "feedback": {"units": ["lex:request-this", "request.order"]},
+          "explanation": "이거 refers to this item. 주세요 makes the request."
+        },
+        "sh704": {
+          "prompt": "Which reply gives the price of the shoes?\n구두가 얼마예요?",
+          "choices": [
+            "오만 원이에요.", "네, 있어요.", "한번 신어 보세요.", "구두가 좋아요."
+          ],
+          "choiceGloss": [
+            "They are 50,000 won.", "Yes, we have them.",
+            "Try them on.", "The shoes are good."
+          ],
+          "requires": ["lex:ask-price", "lex:won-50000", "lex:dress-shoes"],
+          "feedback": {"units": ["lex:ask-price", "lex:won-50000"]},
+          "explanation": "A price question calls for an amount. 오만 is 50,000."
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "forms",
+      "kind": "context",
+      "exam": "past-forms",
+      "items": {
+        "pa701": {
+          "example": "past:shopping:completed-purchase",
+          "prompt": [
+            "Which sentence reports a completed purchase of jeans?",
+            "\n어제 옷 가게에서 뭐 했어요?"
+          ],
+          "choices": [
+            "청바지를 샀어요.",
+            "청바지를 사고 싶었어요.",
+            "청바지를 사요.",
+            "구두를 샀어요.",
+            "청바지를 한번 입어 보세요."
+          ],
+          "choiceGloss": [
+            "I bought jeans.",
+            "I wanted to buy jeans.",
+            "I buy jeans.",
+            "I bought dress shoes.",
+            "Try on the jeans."
+          ],
+          "contrasts": ["청바지를 사고 싶었어요.", "청바지를 사요."],
+          "requires": ["lex:buy", "lex:jeans", "lex:yesterday"],
+          "coverage": ["past.a-merge", "past-event-interpretation", "completed-purchase"],
+          "presentation": {"units": ["location.action", "past.ha"]},
+          "choiceRefs": {
+            "청바지를 한번 입어 보세요.": {"presentation": {"units": ["trial.use"]}}
+          },
+          "feedback": {
+            "units": ["lex:buy", "lex:jeans", "past.a-merge", "desire.form"]
+          },
+          "explanation": [
+            "> 청바지를 ++샀어요++. - I bought jeans.",
+            "\n> 청바지를 ==사고 싶었어요==. - I wanted to buy jeans.",
+            "\nOnly the first statement confirms the purchase."
+          ]
+        },
+        "pa702": {
+          "example": "past:shopping:expensive-shoes",
+          "prompt": [
+            "Describe yesterday's price: The dress shoes were too expensive.",
+            "\n어제 구두가 너무 (   )."
+          ],
+          "choices": ["비쌌어요", "비싸요", "컸어요", "작아요", "많아요"],
+          "choiceGloss": [
+            "Were expensive", "Are expensive", "Were big", "Are small", "Are numerous"
+          ],
+          "contrasts": ["비싸요", "컸어요"],
+          "requires": ["lex:expensive", "lex:dress-shoes", "lex:yesterday"],
+          "coverage": ["past.a-merge", "past-description", "shopping:price"],
+          "presentation": {"units": ["subject.vowel"]},
+          "feedback": {
+            "units": ["past.a-merge", "lex:expensive", "lex:yesterday", "lex:too-much"]
+          },
+          "explanation": [
+            "The description is about price, not size. 어제 places it in the past.",
+            "\n> 비싸요 → ++비쌌어요++",
+            "\n> 어제 구두가 너무 비쌌어요. - The dress shoes were too expensive yesterday."
+          ]
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "reading",
+      "kind": "reading",
+      "items": {
+        "rr701": {
+          "passage": "seven-shopping",
+          "prompt": "What did the speaker actually buy?",
+          "choices": ["청바지", "구두", "부츠", "운동화", "원피스"],
+          "choiceLex": ["jeans", "dress-shoes", "boots", "sneakers", "dress"],
+          "contrasts": ["구두"],
+          "requires": ["lex:jeans", "lex:buy"],
+          "coverage": ["reading:completed-purchase"],
+          "presentation": {"units": ["location.destination", "location.action"]},
+          "feedback": {"units": ["lex:buy", "lex:but", "lex:dress-shoes"]},
+          "explanation": [
+            "> 청바지를 ==샀어요==. - I bought jeans.",
+            "\nThe speaker wanted dress shoes but explicitly did not buy them."
+          ]
+        },
+        "rr702": {
+          "passage": "seven-shopping",
+          "prompt": "Why didn't the speaker buy dress shoes?",
+          "choices": [
+            "They were too expensive.", "The shop had none.",
+            "They were too small.", "The speaker did not visit a shoe shop."
+          ],
+          "requires": ["lex:expensive", "lex:dress-shoes", "lex:too-much"],
+          "coverage": ["reading:reason-for-decision"],
+          "presentation": {"units": ["location.destination", "location.action"]},
+          "feedback": {"units": ["lex:expensive", "lex:too-much"]},
+          "explanation": "> 구두가 ==너무 비쌌어요==. - The shoes were too expensive."
+        },
+        "rr703": {
+          "passage": "seven-hats",
+          "prompt": "Which hat does the customer choose in the end?",
+          "choices": [
+            "The 20,000 won hat", "The 30,000 won hat",
+            "Both hats", "Neither hat"
+          ],
+          "requires": ["price.read", "shopping.exchange"],
+          "coverage": ["reading:choice-after-comparison"],
+          "presentation": {"units": ["shopping.exchange", "trial.use"]},
+          "feedback": {"units": ["price.read", "lex:hat", "request.order"]},
+          "explanation": [
+            "The final request names the price of the chosen item.",
+            "\n> ==이만 원짜리== 모자 주세요. - The 20,000 won hat, please."
+          ]
+        },
+        "rr704": {
+          "passage": "seven-hats",
+          "prompt": "What does the employee first invite the customer to do?",
+          "choices": [
+            "Try on the first hat", "Buy two hats",
+            "Try on a pair of shoes", "Pay 20,000 won immediately"
+          ],
+          "requires": ["trial.use", "lex:hat"],
+          "coverage": ["reading:shop-invitation"],
+          "presentation": {"units": ["shopping.exchange", "trial.use"]},
+          "feedback": {"units": ["lex:wear-head", "lex:try-once"]},
+          "explanation": "> 한번 ==써 보세요==. - Try it on."
+        },
+        "rr705": {
+          "passage": "seven-market",
+          "prompt": "How much do the purchases cost altogether?",
+          "choices": ["5,000 won", "8,000 won", "3,000 won", "7,000 won"],
+          "requires": ["price.bundle", "price.read"],
+          "coverage": ["reading:purchase-total"],
+          "presentation": {"units": ["price.bundle", "also"]},
+          "feedback": {"units": ["lex:toothpaste", "lex:soap", "lex:total"]},
+          "explanation": [
+            "The toothpaste costs 2,000 won. Both bars of soap cost 3,000 total.",
+            "Add the two prices once: 2,000 + 3,000 = 5,000."
+          ]
+        },
+        "rr706": {
+          "passage": "seven-market",
+          "prompt": "Which item is explicitly mentioned but not purchased?",
+          "choices": ["아이스크림", "비누", "치약", "수건", "칫솔"],
+          "choiceLex": ["ice-cream", "soap", "toothpaste", "towel", "toothbrush"],
+          "contrasts": ["비누", "치약"],
+          "requires": ["lex:ice-cream", "lex:buy"],
+          "coverage": ["reading:negative-purchase"],
+          "presentation": {"units": ["price.bundle", "also"]},
+          "feedback": {"units": ["lex:ice-cream", "lex:buy"]},
+          "explanation": [
+            "> 아이스크림은 ==안 샀어요==. - She did not buy ice cream.",
+            "\nThe passage never mentions buying a towel or a toothbrush."
+          ]
+        }
+      }
+    }
+  ]
+}

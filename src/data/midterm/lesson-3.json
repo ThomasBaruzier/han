@@ -1,0 +1,1661 @@
+{
+  "lesson": 3,
+  "rules": {
+    "past.consonant-a": {
+      "label": "Past: consonant-ending stem + 았어요",
+      "template": "past",
+      "family": "past-forms",
+      "requires": ["foundation.final-vowel"],
+      "teach": [
+        "Remove the dictionary ending ~~다~~.",
+        "For these regular stems, use ++았어요++ after final stem vowel ==ㅏ/ㅗ==",
+        "and ++었어요++ otherwise.",
+        "\nHere the vowel is =={vowel}==. Keep the stem's consonants."
+      ],
+      "work": "> {stem}~~다~~ → {stem} + ++았어요++ → {result}",
+      "feedback": {"units": ["foundation.final-vowel", "past.consonant-eo"]}
+    },
+    "past.consonant-eo": {
+      "label": "Past: consonant-ending stem + 었어요",
+      "template": "past",
+      "family": "past-forms",
+      "requires": ["foundation.final-vowel"],
+      "teach": [
+        "Remove the dictionary ending ~~다~~.",
+        "For these regular stems, use ++았어요++ after final stem vowel ==ㅏ/ㅗ==",
+        "and ++었어요++ otherwise.",
+        "\nHere the vowel is =={vowel}==. Keep the stem's consonants."
+      ],
+      "work": "> {stem}~~다~~ → {stem} + ++었어요++ → {result}",
+      "feedback": {"units": ["foundation.final-vowel", "past.consonant-a"]}
+    },
+    "past.a-merge": {
+      "label": "Past: final ㅏ merges with 았어요",
+      "template": "past",
+      "family": "past-forms",
+      "requires": ["foundation.final-vowel"],
+      "teach": [
+        "Remove the dictionary ending ~~다~~. The stem ends in ㅏ.",
+        "Merge ==ㅏ + ㅏ → ㅏ== and keep the past marker ==ㅆ==."
+      ],
+      "work": "> {stem}~~다~~ → {stem} + ++았어요++ → {result}",
+      "feedback": {"units": ["foundation.final-vowel"]}
+    },
+    "past.o-a": {
+      "label": "Past: ㅗ + 았어요 contraction",
+      "template": "past",
+      "family": "past-forms",
+      "requires": ["foundation.final-vowel"],
+      "teach": [
+        "Remove the dictionary ending ~~다~~. The stem ends in ㅗ, so add 았어요.",
+        "Contract ==ㅗ + ㅏ → ㅘ== and keep the past marker ==ㅆ==."
+      ],
+      "work": "> {stem}~~다~~ → {stem} + ++았어요++ → {result}",
+      "feedback": {"units": ["foundation.final-vowel"]}
+    },
+    "past.u-eo": {
+      "label": "Past: ㅜ + 었어요 contraction",
+      "template": "past",
+      "family": "past-forms",
+      "requires": ["foundation.final-vowel"],
+      "teach": [
+        "Remove the dictionary ending ~~다~~. The stem ends in ㅜ, so add 었어요.",
+        "Contract ==ㅜ + ㅓ → ㅝ== and keep the past marker ==ㅆ==."
+      ],
+      "work": "> {stem}~~다~~ → {stem} + ++었어요++ → {result}",
+      "feedback": {"units": ["foundation.final-vowel"]}
+    },
+    "past.i-eo": {
+      "label": "Past: ㅣ + 었어요 contraction",
+      "template": "past",
+      "family": "past-forms",
+      "requires": ["foundation.final-vowel"],
+      "teach": [
+        "Remove the dictionary ending ~~다~~. The stem ends in ㅣ, so add 었어요.",
+        "Contract ==ㅣ + ㅓ → ㅕ== and keep the past marker ==ㅆ==."
+      ],
+      "work": "> {stem}~~다~~ → {stem} + ++었어요++ → {result}",
+      "feedback": {"units": ["foundation.final-vowel"]}
+    },
+    "past.wi-eo": {
+      "label": "Past: 쉬 + 었어요 → 쉬었어요",
+      "template": "past",
+      "family": "past-forms",
+      "requires": ["foundation.final-vowel"],
+      "teach": [
+        "Remove the dictionary ending ~~다~~.",
+        "The vowel in 쉬 is ==ㅟ==. Add ++었어요++ in separate syllables."
+      ],
+      "work": "> {stem}~~다~~ → {stem} + ++었어요++ → {result}",
+      "feedback": {"units": ["foundation.final-vowel"]}
+    },
+    "past.ha": {
+      "label": "Past: 하다 → 했어요",
+      "template": "past",
+      "family": "past-forms",
+      "teach": [
+        "For 하다 (to do) and its compounds, replace ~~하다~~ with ++했어요++",
+        "for the contracted polite past. Keep the past marker ==ㅆ==."
+      ],
+      "work": "> {prefix}~~하다~~ → {result}",
+      "feedback": {"units": ["lex:do"]}
+    },
+    "past.ae-eo": {
+      "label": "Past: 보내다 → 보냈어요",
+      "template": "past",
+      "family": "past-forms",
+      "requires": ["foundation.final-vowel"],
+      "teach": [
+        "Remove the dictionary ending ~~다~~. The stem ends in ㅐ.",
+        "Contract ==ㅐ + ㅓ → ㅐ== and keep the past marker ==ㅆ==."
+      ],
+      "work": "> {stem}~~다~~ → {stem} + ++었어요++ → {result}",
+      "feedback": {"units": ["foundation.final-vowel"]}
+    }
+  },
+  "pools": {
+    "extra-places": [
+      "police-station", "fire-station", "post-office", "gas-station",
+      "subway-station", "airport", "parking-lot", "art-museum"
+    ],
+    "extra-actions": [
+      "drive", "marry", "make", "sit", "open", "close", "give", "receive",
+      "sell", "send"
+    ]
+  },
+  "passages": {
+    "asako-market": "아사코 씨는 어제 시장에 갔어요. 시장에서 옷을 샀어요.",
+    "photo-times": "지금 사진을 봐요. 어제 공원에서 사진을 찍었어요.",
+    "midterm-library": [
+      "저는 어제 도서관에 갔어요. 도서관에서 책을 읽었어요.",
+      "오늘은 서점에 가요. 서점에서 책을 사요."
+    ],
+    "midterm-drinks": [
+      "저는 커피숍에서 피에르 씨를 만나요.",
+      "저는 커피를 마셔요. 피에르 씨는 주스를 마셔요."
+    ],
+    "midterm-evening": [
+      "어제 요시 씨는 친구 집에 갔어요. 친구 집에서 밥을 먹었어요.",
+      "그리고 노래방에 갔어요. 노래방에서 노래를 했어요."
+    ],
+    "midterm-plans": [
+      "아사코 씨는 오늘 공원에 가요. 제니퍼 씨도 공원에 가요.",
+      "아사코 씨는 사진을 찍어요. 제니퍼 씨는 운동해요."
+    ],
+    "midterm-camera": [
+      "어제 친구가 공원에서 사진을 찍었어요.",
+      "저는 지금 집에서 사진을 봐요."
+    ]
+  },
+  "groups": [
+    {
+      "template": "vocabulary",
+      "category": "places",
+      "direction": "en-ko",
+      "pool": "retail",
+      "items": {
+        "pl013": ["market", "downtown", "restaurant", "school"],
+        "pl014": {
+          "data": ["convenience-store", "library"],
+          "contrasts": ["department-store"]
+        },
+        "pl015": {
+          "data": ["department-store"],
+          "contrasts": ["convenience-store"]
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "places",
+      "direction": "en-ko",
+      "pool": "town",
+      "items": {
+        "pl016": {
+          "data": ["bank", "bank-employee", "office-worker"],
+          "prompt": "Which word names a bank, not a bank employee?",
+          "contrasts": ["bank-employee"],
+          "note": "은행 is the place. 은행원 is a person who works there.",
+          "feedback": {"units": ["lex:bank-employee"]}
+        },
+        "pl017": {"data": ["hospital"], "contrasts": ["pharmacy"]},
+        "pl018": {
+          "data": ["pharmacy", "convenience-store"],
+          "contrasts": ["hospital"]
+        },
+        "pl019": ["cinema", "dormitory"],
+        "pl020": "karaoke-room",
+        "pl022": ["park", "market"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "places",
+      "direction": "ko-en",
+      "items": {
+        "pl009": {
+          "data": [
+            "friend-home", "home", "dormitory", "school",
+            "classroom", "coffee-shop", "library"
+          ],
+          "contrasts": ["home"],
+          "note": "친구 tells you whose home it is.",
+          "feedback": {"units": ["lex:friend", "lex:home"]}
+        },
+        "pl024": [
+          "downtown", "market", "country", "dormitory",
+          "place", "park", "department-store"
+        ],
+        "pl025": {
+          "tier": 2,
+          "data": ["place", "person", "name", "country", "school", "friend", "home"]
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "places",
+      "direction": "en-ko",
+      "tier": 3,
+      "pool": "extra-places",
+      "items": {
+        "pl029": {
+          "data": ["police-station", "hospital"],
+          "contrasts": ["fire-station"]
+        },
+        "pl030": {
+          "data": ["fire-station"],
+          "contrasts": ["police-station"]
+        },
+        "pl033": "subway-station",
+        "pl035": ["airport", "park"],
+        "pl036": ["art-museum", "library", "cinema", "gym"],
+        "pl037": "gas-station",
+        "pl040": ["parking-lot", "sports-field", "swimming-pool"],
+        "pl041": ["post-office", "bank", "pharmacy"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "places",
+      "direction": "en-ko",
+      "tier": 3,
+      "items": {
+        "pl031": {
+          "data": [
+            "amusement-park", "park", "sports-field", "parking-lot",
+            "art-museum", "swimming-pool", "cinema"
+          ],
+          "contrasts": ["park"]
+        },
+        "pl032": [
+          "restroom", "classroom", "dormitory", "restaurant",
+          "campus-shop", "library", "coffee-shop"
+        ],
+        "pl034": [
+          "swimming-pool", "gym", "sports-field", "park",
+          "art-museum", "amusement-park", "cinema"
+        ],
+        "pl038": [
+          "hotel", "home", "dormitory", "company", "restaurant", "coffee-shop"
+        ],
+        "pl039": [
+          "clothing-store", "bookstore", "bakery", "pharmacy",
+          "supermarket", "department-store", "market"
+        ],
+        "pl042": [
+          "pc-cafe", "karaoke-room", "coffee-shop", "cinema",
+          "library", "bookstore", "art-museum"
+        ],
+        "pl043": {
+          "data": ["supermarket"],
+          "pool": "retail",
+          "contrasts": ["market"]
+        },
+        "pl044": {
+          "data": [
+            "sports-field", "gym", "swimming-pool", "park",
+            "amusement-park", "parking-lot", "art-museum"
+          ],
+          "contrasts": ["gym"]
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "places",
+      "direction": "ko-en",
+      "tier": 3,
+      "items": {
+        "pl045": {
+          "data": [
+            "theater", "gym", "library", "department-store",
+            "sports-field", "karaoke-room", "coffee-shop"
+          ],
+          "note": "극장 means theater. 영화관 specifically names a movie theater.",
+          "feedback": {"units": ["lex:cinema"]}
+        },
+        "pl046": {
+          "data": [
+            "company", "office-worker", "bank-employee", "civil-servant",
+            "school", "department-store", "bank"
+          ],
+          "contrasts": ["office-worker"],
+          "note": "회사 is a company. 회사원 is a company employee.",
+          "feedback": {"units": ["lex:office-worker"]}
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "ko-en",
+      "items": {
+        "ev014": {
+          "data": ["party"],
+          "pool": "activities"
+        },
+        "ev018": {
+          "data": ["apple", "bread", "milk", "coffee"],
+          "pool": "fruit",
+          "prompt": "What does 사과 mean in 시장에서 사과를 사요?",
+          "note": [
+            "> 시장에서 사과를 사요. - I buy apples at the market.",
+            "\nThe shopping context selects the fruit meaning.",
+            "A plural ending is not required here."
+          ],
+          "feedback": {"units": ["lex:market", "lex:buy"]}
+        },
+        "ev028": {
+          "tier": 2,
+          "data": ["beer", "juice", "milk", "coffee", "cola"]
+        },
+        "ev031": {
+          "data": ["yesterday"],
+          "pool": "time-words",
+          "contrasts": ["today"]
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "ko-en",
+      "tier": 3,
+      "items": {
+        "ev048": {
+          "data": ["camera"],
+          "pool": "objects",
+          "contrasts": ["photo"]
+        },
+        "ev049": ["hat", "bag", "clothes", "book", "camera", "photo", "computer"],
+        "ev050": {
+          "data": ["letter", "movie"],
+          "pool": "objects"
+        },
+        "ev051": ["fruit", "bread", "milk", "meal", "kimchi", "beverage", "coffee"],
+        "ev052": {
+          "data": ["game"],
+          "pool": "activities"
+        },
+        "ev053": {
+          "data": ["take-walk", "shop", "hike", "shower", "exercise", "rest", "wait"],
+          "contrasts": ["hike"],
+          "note": [
+            "산책을 하다 and 산책하다 both mean to take a walk.",
+            "The first expression uses the object particle 을."
+          ],
+          "feedback": {"units": ["lex:do", "object.consonant"]}
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "actions",
+      "direction": "ko-en",
+      "pool": "movement",
+      "items": {
+        "ac001": {"data": ["go"], "contrasts": ["come"]},
+        "ac002": {"data": ["come"], "contrasts": ["go"]},
+        "ac019": ["rest", "read", "study"],
+        "ac021": ["wait", "read"],
+        "ac029": ["shop", "cook", "read"],
+        "ac030": ["hike", "shower", "study", "exercise"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "actions",
+      "direction": "ko-en",
+      "pool": "household-actions",
+      "items": {
+        "ac015": {
+          "data": ["homework", "shop", "study"],
+          "note": [
+            "숙제하다 and 숙제를 하다 both mean to do homework.",
+            "The second separates the activity noun from 하다."
+          ],
+          "feedback": {"units": ["lex:do", "lex:homework-noun"]}
+        },
+        "ac022": ["phone", "photograph", "teach", "shop"],
+        "ac023": {
+          "data": ["clean", "sing"],
+          "contrasts": ["laundry"]
+        },
+        "ac024": {
+          "data": ["laundry"],
+          "contrasts": ["clean"]
+        },
+        "ac025": ["cook", "eat", "drink", "shop"],
+        "ac027": ["shower", "wash-face"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "actions",
+      "direction": "ko-en",
+      "items": {
+        "ac026": {
+          "data": ["sing", "study", "exercise", "phone", "cook", "clean", "rest"],
+          "note": [
+            "노래하다 and 노래를 하다 both mean to sing.",
+            "The second separates the activity noun from 하다."
+          ],
+          "feedback": {"units": ["lex:do"]}
+        },
+        "hw301": {
+          "tier": 2,
+          "data": ["have-party", "sing", "cook", "exercise", "shop"],
+          "note": "> 파티 - party → 파티++하다++ - to have a party",
+          "feedback": {"units": ["lex:party", "lex:do"]}
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "actions",
+      "direction": "ko-en",
+      "tier": 3,
+      "items": {
+        "ac016": ["converse", "photograph", "read", "drive", "study", "wait", "teach"],
+        "ac017": ["speak", "buy", "wait", "read", "phone", "exercise", "study"],
+        "ac018": ["work", "rest", "sleep", "shop", "study", "exercise", "cook"],
+        "ac020": {
+          "data": ["sleep", "sit", "wait", "come", "rest", "work", "wash-face"],
+          "contrasts": ["rest"]
+        },
+        "ac028": {
+          "data": ["wash-face"],
+          "pool": "household-actions",
+          "contrasts": ["shower"],
+          "note": "세수하다 specifically means to wash one's face."
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "actions",
+      "direction": "ko-en",
+      "tier": 3,
+      "pool": "extra-actions",
+      "items": {
+        "ac031": {
+          "data": ["drive", "exercise", "wait", "work"],
+          "contrasts": ["exercise"],
+          "note": "Compare the spelling: 운전하다 - to drive; 운동하다 - to exercise.",
+          "feedback": {"units": ["lex:exercise"]}
+        },
+        "ac032": ["marry", "meet", "go"],
+        "ac033": ["make", "buy"],
+        "ac034": ["sit", "sleep", "come"],
+        "ac035": {"data": ["open"], "contrasts": ["close"]},
+        "ac036": {"data": ["close"], "contrasts": ["open"]},
+        "ac037": {"data": ["give", "buy"], "contrasts": ["receive"]},
+        "ac038": {"data": ["receive"], "contrasts": ["give", "send"]},
+        "ac039": {"data": ["sell", "buy"], "contrasts": ["buy"]}
+      }
+    },
+    {
+      "template": "custom",
+      "category": "actions",
+      "kind": "usage",
+      "exam": "vocabulary",
+      "items": {
+        "ac040": {
+          "tier": 3,
+          "target": "lex:send:en-ko",
+          "example": "meaning:send:letter-present",
+          "prompt": "Complete \"I send a letter\": 편지를 (   ).",
+          "choices": ["보내요", "읽어요", "받아요", "봐요", "줘요"],
+          "choiceLex": ["send", "read", "receive", "see", "give"],
+          "contrasts": ["받아요"],
+          "feedback": {"units": ["lex:letter", "lex:receive"]},
+          "explanation": [
+            "> 편지를 ++보내요++. - I send a letter.",
+            "\n> 편지를 ==받아요==. - I receive a letter."
+          ]
+        },
+        "gr033": {
+          "target": "lex:come:en-ko",
+          "example": "meaning:come:coffee-shop-present",
+          "prompt": "Say Sang-u comes to the coffee shop:\n상우 씨는 커피숍에 (   ).",
+          "choices": ["와요", "가요", "봐요", "해요", "왔어요"],
+          "choiceLex": ["come", "go", "see", "do", "come"],
+          "contrasts": ["가요", "왔어요"],
+          "presentation": {"units": ["location.destination"]},
+          "feedback": {"units": ["lex:coffee-shop", "lex:name-title", "lex:go"]},
+          "explanation": [
+            "> 상우 씨는 커피숍에 ++와요++. - Sang-u comes to the coffee shop.",
+            "\n가요 means goes. 왔어요 means came."
+          ]
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "places",
+      "kind": "context",
+      "items": {
+        "mc301": {
+          "target": "lex:bookstore:en-ko",
+          "example": "place:bookstore:purchase",
+          "prompt": "Which place specifically names a shop that sells books?",
+          "choices": ["서점", "도서관", "매점", "교실", "빵집"],
+          "choiceLex": ["bookstore", "library", "campus-shop", "classroom", "bakery"],
+          "contrasts": ["도서관"],
+          "explanation": [
+            "> 서점에서 책을 사요. - I buy a book at a bookstore.",
+            "\nA library is 도서관. Both places have books."
+          ],
+          "feedback": {
+            "units": ["lex:book", "lex:buy", "lex:library", "location.action"]
+          }
+        },
+        "mc302": {
+          "tier": 3,
+          "target": "lex:gym:en-ko",
+          "example": "place:gym:indoor",
+          "prompt": "Which word means an indoor gymnasium, not an outdoor field?",
+          "choices": ["체육관", "운동장", "공원", "영화관", "수영장"],
+          "choiceLex": ["gym", "sports-field", "park", "cinema", "swimming-pool"],
+          "contrasts": ["운동장"],
+          "feedback": {"units": ["lex:sports-field"]},
+          "explanation": [
+            "체육관 is a gymnasium. 운동장 is an outdoor sports field.",
+            "Both can be places to exercise."
+          ]
+        },
+        "mc303": {
+          "tier": 3,
+          "target": "lex:post-office:en-ko",
+          "example": "place:post-office:letter",
+          "prompt": "Which place provides postal services such as sending letters?",
+          "choices": ["우체국", "은행", "경찰서", "약국", "소방서"],
+          "choiceLex": ["post-office", "bank", "police-station", "pharmacy", "fire-station"],
+          "explanation": "> 우체국에서 편지를 보내요. - I send a letter at the post office.",
+          "feedback": {"units": ["lex:letter", "lex:send", "location.action"]}
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "actions",
+      "kind": "usage",
+      "items": {
+        "mc304": {
+          "target": "lex:see:en-ko",
+          "example": "meaning:see:photo-present",
+          "prompt": "Complete \"I look at a photograph\": 사진을 (   ).",
+          "choices": ["봐요", "찍어요", "사요", "보내요", "받아요"],
+          "choiceLex": ["see", "photograph", "buy", "send", "receive"],
+          "contrasts": ["찍어요"],
+          "feedback": {"units": ["lex:photo", "lex:photograph", "lex:take-photo"]},
+          "explanation": [
+            "> 사진을 ++봐요++. - I look at a photograph.",
+            "\n> 사진을 ==찍어요==. - I take a photograph."
+          ]
+        },
+        "mc305": {
+          "target": "lex:learn:en-ko",
+          "example": "meaning:learn:english",
+          "prompt": "Complete \"I learn English\": 영어를 (   ).",
+          "choices": ["배워요", "가르쳐요", "읽어요", "말해요", "봐요"],
+          "choiceLex": ["learn", "teach", "read", "speak", "see"],
+          "contrasts": ["가르쳐요"],
+          "feedback": {"units": ["lex:english-language", "lex:teach"]},
+          "explanation": [
+            "> 영어를 ++배워요++. - I learn English.",
+            "\n> 영어를 ==가르쳐요==. - I teach English."
+          ]
+        },
+        "mc306": {
+          "target": "lex:come:ko-en",
+          "example": "meaning:come:here",
+          "prompt": [
+            "I am at the coffee shop. What does the sentence mean?",
+            "\n케빈 씨는 커피숍에 와요."
+          ],
+          "choices": [
+            "Kevin comes to the coffee shop.",
+            "Kevin goes to the coffee shop.",
+            "Kevin came to the coffee shop.",
+            "Kevin went to the coffee shop.",
+            "Kevin comes from the coffee shop."
+          ],
+          "contrasts": [
+            "Kevin goes to the coffee shop.",
+            "Kevin came to the coffee shop."
+          ],
+          "presentation": {"units": ["location.destination"]},
+          "feedback": {"units": ["lex:coffee-shop", "lex:go", "location.destination"]},
+          "explanation": [
+            "The speaker is at the destination. 와요 describes coming here.",
+            "\n> 케빈 씨는 커피숍에 ++와요++. - Kevin comes to the coffee shop.",
+            "\n왔어요 is past. 가요 and 갔어요 describe going."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "location.destination",
+      "pool": "particles",
+      "items": {
+        "mg301": {
+          "data": [
+            "library",
+            "도서관(   ) 가요.",
+            "> 도서관++에++ 가요. - I go to the library."
+          ],
+          "feedback": {"units": ["lex:library", "lex:go"]}
+        },
+        "mg302": {
+          "data": [
+            "come-home",
+            "친구가 집(   ) 와요.",
+            "> 친구가 집++에++ 와요. - A friend comes to the house."
+          ],
+          "prompt": "Mark the destination, not the origin: 친구가 집(   ) 와요.",
+          "feedback": {"units": ["lex:friend", "lex:home", "lex:come"]}
+        },
+        "mg303": {
+          "data": [
+            "cinema-past",
+            "어제 영화관(   ) 갔어요.",
+            [
+              "The tense changes the verb, not the destination marker.",
+              "\n> 어제 영화관++에++ 갔어요. - I went to the cinema yesterday."
+            ]
+          ],
+          "feedback": {"units": ["lex:yesterday", "lex:cinema", "lex:go"]}
+        }
+      }
+    },
+    {
+      "rule": "location.action",
+      "pool": "particles",
+      "items": {
+        "mg304": {
+          "data": [
+            "library",
+            "도서관(   ) 책을 읽어요.",
+            "> 도서관++에서++ 책을 읽어요. - I read a book at the library."
+          ],
+          "prompt": "Mark where the reading happens: 도서관(   ) 책을 읽어요.",
+          "feedback": {"units": ["lex:library", "lex:book", "lex:read"]}
+        },
+        "mg305": {
+          "data": [
+            "home",
+            "집(   ) 숙제를 해요.",
+            "> 집++에서++ 숙제를 해요. - I do homework at home."
+          ],
+          "prompt": "Mark where the activity happens: 집(   ) 숙제를 해요.",
+          "feedback": {"units": ["lex:home", "lex:homework"]}
+        },
+        "mg306": {
+          "data": [
+            "cinema-past",
+            "어제 영화관(   ) 영화를 봤어요.",
+            [
+              "> 어제 영화관++에서++ 영화를 봤어요.",
+              "\nI watched a movie at the cinema yesterday."
+            ]
+          ],
+          "prompt": "Mark the action location: 어제 영화관(   ) 영화를 봤어요.",
+          "feedback": {
+            "units": ["lex:yesterday", "lex:cinema", "lex:movie", "lex:see"]
+          }
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "grammar",
+      "kind": "context",
+      "exam": "particles-identity",
+      "items": {
+        "gr013": {
+          "target": "location.action",
+          "example": "location:restaurant-meal:role",
+          "prompt": "식당에서 밥을 먹어요.\nWhich role does 식당에서 have?",
+          "choices": [
+            "The place where the eating happens",
+            "The destination of a journey",
+            "The food being eaten",
+            "The person who eats"
+          ],
+          "requires": ["lex:restaurant", "lex:eat"],
+          "feedback": {"units": ["lex:restaurant", "lex:meal", "lex:eat"]},
+          "explanation": [
+            "++에서++ marks where an action happens.",
+            "\n> 식당++에서++ 밥을 먹어요. - I eat a meal at a restaurant."
+          ]
+        },
+        "gr014": {
+          "target": "location.destination",
+          "example": "location:school-go:interpretation",
+          "prompt": "학교에 가요.\nChoose its meaning.",
+          "choices": [
+            "I go to school.", "I go from school.",
+            "I come to school.", "I come from school."
+          ],
+          "requires": ["lex:school", "lex:go"],
+          "feedback": {"units": ["lex:school", "lex:go"]},
+          "explanation": [
+            "++에++ marks where someone goes. The verb means go, not come.",
+            "\n> 학교++에++ 가요. - I go to school."
+          ]
+        },
+        "gr015": {
+          "target": "location.action",
+          "example": "location:park-photo-past:phrase",
+          "prompt": "어제 공원에서 사진을 찍었어요.\nWhich part tells you where the action happened?",
+          "choices": ["공원에서", "어제", "사진을", "찍었어요"],
+          "choiceGloss": [
+            "In the park", "Yesterday", "Photographs, marked as the object",
+            "Took photographs"
+          ],
+          "requires": ["lex:park", "lex:take-photo"],
+          "feedback": {"units": ["lex:park", "lex:take-photo", "lex:yesterday", "lex:photo"]},
+          "explanation": [
+            "++에서++ marks where the action happened.",
+            "\n> 어제 공원++에서++ 사진을 찍었어요. - I took photographs in the park yesterday."
+          ]
+        },
+        "gr016": {
+          "target": "location.destination",
+          "example": "location:park-go-past:interpretation",
+          "prompt": "어제 공원에 갔어요.\nChoose its meaning.",
+          "choices": [
+            "I went to the park yesterday.",
+            "I went from the park yesterday.",
+            "I came to the park yesterday.",
+            "I came from the park yesterday."
+          ],
+          "requires": ["lex:park", "lex:go", "lex:yesterday"],
+          "feedback": {"units": ["lex:park", "lex:go", "lex:yesterday"]},
+          "explanation": [
+            "++에++ marks the destination in the past too.",
+            "\n> 어제 공원++에++ 갔어요. - I went to the park yesterday."
+          ]
+        },
+        "gr032": {
+          "example": "integration:school-learning-particles",
+          "prompt": "Choose the pair that completes the sentence.\n저는 학교(   ) 한국어(   ) 배워요.",
+          "choices": ["에서 / 를", "에 / 를", "에서 / 을", "에 / 을"],
+          "requires": ["location.action", "object.vowel"],
+          "coverage": ["location-particles", "object-particles"],
+          "feedback": {
+            "units": [
+              "location.action", "object.vowel", "foundation.final-consonant",
+              "lex:school", "lex:korean-language", "lex:learn"
+            ]
+          },
+          "explanation": [
+            "++에서++ marks where learning happens.",
+            "한국어 ends in a vowel, so the object takes ++를++.",
+            "\n> 저는 학교++에서++ 한국어++를++ 배워요. - I learn Korean at school."
+          ]
+        },
+        "mg307": {
+          "prompt": [
+            "Mark the destination first and the activity location second.",
+            "\n서점(   ) 가요. 서점(   ) 책을 사요."
+          ],
+          "choices": ["에 / 에서", "에서 / 에", "에 / 에", "에서 / 에서"],
+          "requires": ["location.destination", "location.action"],
+          "coverage": ["location-particles", "bookstore-purchase"],
+          "feedback": {
+            "units": ["location.destination", "location.action", "lex:bookstore"]
+          },
+          "explanation": [
+            "The bookstore is first the destination, then the place of purchase.",
+            "\n> 서점++에++ 가요. 서점++에서++ 책을 사요.",
+            "\nI go to the bookstore. I buy a book there."
+          ]
+        },
+        "mg308": {
+          "prompt": [
+            "Choose the action-location marker, then the object marker.",
+            "\n어제 공원(   ) 사진(   ) 찍었어요."
+          ],
+          "choices": ["에서 / 을", "에 / 을", "에서 / 를", "에 / 를"],
+          "requires": ["location.action", "object.consonant"],
+          "coverage": ["location-particles", "object-particles"],
+          "feedback": {
+            "units": ["location.action", "object.consonant", "lex:take-photo"]
+          },
+          "explanation": [
+            "The photograph was taken in the park. 사진 ends with ㄴ.",
+            "\n> 어제 공원++에서++ 사진++을++ 찍었어요.",
+            "\nI took a photograph in the park yesterday."
+          ]
+        },
+        "mg309": {
+          "prompt": [
+            "Choose the meaning of the two sentences.",
+            "\n학교에서 공부했어요. 그리고 집에 왔어요."
+          ],
+          "choices": [
+            "I studied at school and then came home.",
+            "I studied at home and then came to school.",
+            "I went to school and then studied at home.",
+            "I came home and then studied at school."
+          ],
+          "requires": ["location.action", "location.destination", "lex:come"],
+          "coverage": ["location-particles", "event-order"],
+          "presentation": {"units": ["location.action", "location.destination"]},
+          "feedback": {"units": ["lex:and", "lex:study", "lex:come"]},
+          "explanation": [
+            "에서 marks the place of study. 에 marks the destination.",
+            "\n> 학교++에서++ 공부했어요. 그리고 집++에++ 왔어요.",
+            "\n그리고 connects the two events in the order stated."
+          ]
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "places",
+      "kind": "context",
+      "items": {
+        "gr018": {
+          "prompt": "Choose a reply to: 지금 어디에 가요?",
+          "choices": [
+            "도서관에 가요.", "도서관에서 책을 읽어요.",
+            "저는 학생이에요.", "커피를 마셔요."
+          ],
+          "choiceGloss": [
+            "I am going to the library.", "I read a book at the library.",
+            "I am a student.", "I drink coffee."
+          ],
+          "requires": ["lex:where", "lex:go", "location.destination"],
+          "coverage": ["question:destination"],
+          "presentation": {"units": ["location.destination"]},
+          "choiceRefs": {
+            "도서관에서 책을 읽어요.": {
+              "presentation": {"units": ["location.action"]}
+            },
+            "저는 학생이에요.": {
+              "presentation": {"units": ["identity.consonant"]}
+            }
+          },
+          "feedback": {"units": ["lex:where", "lex:now", "lex:library", "lex:go"]},
+          "explanation": [
+            "> 지금 어디에 가요? - Where are you going now?",
+            "\n++에++ marks the destination. The question asks where you are going,",
+            "not what you do there."
+          ]
+        },
+        "gr019": {
+          "prompt": "Choose a reply to: 어디에서 공부해요?",
+          "choices": [
+            "도서관에서 공부해요.", "도서관에 가요.", "학생이에요.", "커피를 마셔요."
+          ],
+          "choiceGloss": [
+            "I study at the library.", "I go to the library.",
+            "I am a student.", "I drink coffee."
+          ],
+          "requires": ["lex:where", "lex:study", "location.action"],
+          "coverage": ["question:action-location"],
+          "presentation": {"units": ["location.action"]},
+          "choiceRefs": {
+            "도서관에 가요.": {"presentation": {"units": ["location.destination"]}},
+            "학생이에요.": {"presentation": {"units": ["identity.consonant"]}}
+          },
+          "feedback": {"units": ["lex:where", "lex:library", "lex:study"]},
+          "explanation": [
+            "> 어디에서 공부해요? - Where do you study?",
+            "\n++에서++ marks where the studying happens."
+          ]
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "grammar",
+      "kind": "context",
+      "items": {
+        "gr034": {
+          "prompt": "Which English sentence matches 제니퍼는 공원에서 친구를 만나요?",
+          "choices": [
+            "Jennifer meets a friend in the park.",
+            "Jennifer goes to a friend's house.",
+            "Jennifer buys a photograph at the park.",
+            "Jennifer studies Korean with a teacher."
+          ],
+          "requires": ["lex:park", "lex:friend", "lex:meet"],
+          "coverage": ["sentence-roles"],
+          "presentation": {"units": ["location.action", "object.vowel"]},
+          "feedback": {"units": ["lex:park", "lex:friend", "lex:meet"]},
+          "explanation": [
+            "> 제니퍼는 공원에서 친구를 만나요. - Jennifer meets a friend in the park.",
+            "\n공원에서 tells you where the meeting happens.",
+            "친구를 identifies the person Jennifer meets."
+          ]
+        },
+        "gr035": {
+          "example": "integration:market-purchases",
+          "prompt": "Which pair means \"I went to the market. I bought apples there\" ?",
+          "choices": [
+            "시장에 갔어요. 시장에서 사과를 샀어요.",
+            "공원에 갔어요. 공원에서 사과를 샀어요.",
+            "시장에 갔어요. 시장에서 옷을 샀어요.",
+            "공원에 갔어요. 공원에서 옷을 샀어요."
+          ],
+          "choiceGloss": [
+            "I went to the market. I bought apples there.",
+            "I went to the park. I bought apples there.",
+            "I went to the market. I bought clothes there.",
+            "I went to the park. I bought clothes there."
+          ],
+          "choiceRefs": {
+            "시장에 갔어요. 시장에서 사과를 샀어요.": {
+              "presentation": {"units": ["location.destination", "location.action"]}
+            },
+            "공원에 갔어요. 공원에서 사과를 샀어요.": {
+              "presentation": {"units": ["location.destination", "location.action"]}
+            },
+            "시장에 갔어요. 시장에서 옷을 샀어요.": {
+              "presentation": {"units": ["location.destination", "location.action"]}
+            },
+            "공원에 갔어요. 공원에서 옷을 샀어요.": {
+              "presentation": {"units": ["location.destination", "location.action"]}
+            }
+          },
+          "requires": ["lex:market", "lex:apple", "lex:go", "lex:buy"],
+          "coverage": ["sentence-meaning:market-purchase", "past-context"],
+          "feedback": {"units": ["lex:market", "lex:apple", "lex:go", "lex:buy"]},
+          "explanation": [
+            "Check both the place and the purchase.",
+            "\n> 시장++에++ 갔어요. 시장++에서++ 사과를 샀어요.",
+            "\nThe speaker went to the market and bought apples there."
+          ]
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "forms",
+      "kind": "context",
+      "exam": "contextual-application",
+      "feedback": {"units": ["past.ha"]},
+      "items": {
+        "gr021": {
+          "prompt": "Choose a reply to: 어제 뭐 했어요?",
+          "choices": [
+            "어제 운동했어요.", "오늘 운동해요.", "저는 학생이에요.", "지금 운동해요."
+          ],
+          "choiceGloss": [
+            "I exercised yesterday.", "I exercise today.",
+            "I am a student.", "I am exercising now."
+          ],
+          "requires": ["lex:yesterday", "lex:exercise"],
+          "coverage": ["question:past-action"],
+          "presentation": {"units": ["past.ha"]},
+          "choiceRefs": {
+            "오늘 운동해요.": {"presentation": {"units": ["present.ha"]}},
+            "저는 학생이에요.": {"presentation": {"units": ["identity.consonant"]}},
+            "지금 운동해요.": {"presentation": {"units": ["present.ha"]}}
+          },
+          "feedback": {"units": ["lex:yesterday", "lex:what", "lex:exercise"]},
+          "explanation": [
+            "> 어제 뭐 했어요? - What did you do yesterday?",
+            "\nAnswer with a past activity.",
+            "\n> 운동~~하다~~ → 운동++했어요++"
+          ]
+        },
+        "vf032": {
+          "prompt": "Choose the sentence meaning \"I did homework yesterday\".",
+          "choices": [
+            "어제 숙제했어요.", "오늘 숙제해요.", "지금 숙제해요.", "어제 운동했어요."
+          ],
+          "choiceGloss": [
+            "I did homework yesterday.", "I do homework today.",
+            "I am doing homework now.", "I exercised yesterday."
+          ],
+          "requires": ["lex:yesterday", "lex:homework"],
+          "coverage": ["past-event-interpretation", "past.ha"],
+          "choiceRefs": {
+            "어제 숙제했어요.": {"presentation": {"units": ["past.ha"]}},
+            "오늘 숙제해요.": {"presentation": {"units": ["present.ha"]}},
+            "지금 숙제해요.": {"presentation": {"units": ["present.ha"]}},
+            "어제 운동했어요.": {"presentation": {"units": ["past.ha"]}}
+          },
+          "feedback": {"units": ["lex:yesterday", "lex:homework"]},
+          "explanation": [
+            "The time is 어제 and the activity is homework.",
+            "\n> 숙제~~하다~~ → 숙제++했어요++",
+            "\nReplace 하다 with 했어요 for the contracted polite past."
+          ]
+        },
+        "vf034": {
+          "prompt": "Choose the sentence meaning \"I did laundry at home yesterday\".",
+          "choices": [
+            "어제 집에서 빨래했어요.",
+            "오늘 집에서 빨래해요.",
+            "어제 집에서 청소했어요.",
+            "지금 집에서 빨래해요."
+          ],
+          "choiceGloss": [
+            "I did laundry at home yesterday.",
+            "I do laundry at home today.",
+            "I cleaned at home yesterday.",
+            "I am doing laundry at home now."
+          ],
+          "requires": ["lex:yesterday", "lex:home", "lex:laundry"],
+          "coverage": ["past-event-interpretation", "past.ha"],
+          "choiceRefs": {
+            "어제 집에서 빨래했어요.": {"presentation": {"units": ["past.ha"]}},
+            "오늘 집에서 빨래해요.": {"presentation": {"units": ["present.ha"]}},
+            "어제 집에서 청소했어요.": {"presentation": {"units": ["past.ha"]}},
+            "지금 집에서 빨래해요.": {"presentation": {"units": ["present.ha"]}}
+          },
+          "feedback": {"units": ["lex:yesterday", "lex:home", "lex:laundry"]},
+          "explanation": [
+            "집에서 gives the location. 어제 places the activity in the past.",
+            "\n> 빨래~~하다~~ → 빨래++했어요++ - did laundry"
+          ]
+        },
+        "vf037": {
+          "prompt": "Choose the sentence meaning \"I shopped at the department store yesterday\".",
+          "choices": [
+            "어제 백화점에서 쇼핑했어요.",
+            "오늘 백화점에서 쇼핑해요.",
+            "지금 백화점에 가요.",
+            "어제 시장에서 쇼핑했어요."
+          ],
+          "choiceGloss": [
+            "I shopped at the department store yesterday.",
+            "I shop at the department store today.",
+            "I am going to the department store now.",
+            "I shopped at the market yesterday."
+          ],
+          "requires": ["lex:yesterday", "lex:department-store", "lex:shop"],
+          "coverage": ["past-event-interpretation", "past.ha"],
+          "choiceRefs": {
+            "어제 백화점에서 쇼핑했어요.": {
+              "presentation": {"units": ["past.ha", "location.action"]}
+            },
+            "오늘 백화점에서 쇼핑해요.": {
+              "presentation": {"units": ["present.ha", "location.action"]}
+            },
+            "지금 백화점에 가요.": {
+              "presentation": {"units": ["location.destination"]}
+            },
+            "어제 시장에서 쇼핑했어요.": {
+              "presentation": {"units": ["past.ha", "location.action"]}
+            }
+          },
+          "feedback": {"units": ["lex:yesterday", "lex:department-store", "lex:shop"]},
+          "explanation": [
+            "Look for both 백화점에서 and the past form of the shopping verb.",
+            "\n> 쇼핑~~하다~~ → 쇼핑++했어요++ - shopped"
+          ]
+        }
+      }
+    },
+    {
+      "rule": "present.ha",
+      "contracted": true,
+      "items": {
+        "mv301": {
+          "data": ["homework", "숙제++해요++", "숙제했어요", "숙제하다", "숙제하요"],
+          "prompt": "Use 숙제하다 in the contracted polite present: 집에서 (   ).",
+          "accepted": ["숙제하여요"]
+        },
+        "mv302": {
+          "data": ["phone", "전화++해요++", "전화하요", "전화하다", "전화했어요"],
+          "accepted": ["전화하여요"]
+        },
+        "mv303": {
+          "data": ["clean", "청소++해요++", "청소하요", "청소했어요", "청소하다"],
+          "accepted": ["청소하여요"]
+        },
+        "mv304": {
+          "data": ["laundry", "빨래++해요++", "빨래했어요", "빨래하다", "빨래하요"],
+          "accepted": ["빨래하여요"]
+        },
+        "mv305": {
+          "data": ["cook", "요리++해요++", "요리하요", "요리했어요", "요리하다"],
+          "accepted": ["요리하여요"]
+        },
+        "mv306": {
+          "data": ["sing", "노래++해요++", "노래하다", "노래했어요", "노래하요"],
+          "prompt": "Use 노래하다 in the contracted polite present.\n노래방에서 (   ).",
+          "accepted": ["노래하여요"]
+        },
+        "mv307": {
+          "data": ["shower", "샤워++해요++", "샤워하요", "샤워했어요", "샤워하다"],
+          "accepted": ["샤워하여요"]
+        },
+        "mv308": {
+          "data": ["shop", "쇼핑++해요++", "쇼핑했어요", "쇼핑하다", "쇼핑하요"],
+          "prompt": "Use 쇼핑하다 in the contracted polite present.\n백화점에서 (   ).",
+          "accepted": ["쇼핑하여요"]
+        },
+        "mv309": {
+          "data": ["hike", "등산++해요++", "등산하다", "등산하요", "등산했어요"],
+          "accepted": ["등산하여요"]
+        }
+      }
+    },
+    {
+      "rule": "present.ha",
+      "contracted": true,
+      "tier": 3,
+      "items": {
+        "mv310": {
+          "data": [
+            "converse", "이야기++해요++", "이야기하다", "이야기했어요", "이야기하요"
+          ],
+          "accepted": ["이야기하여요"]
+        },
+        "mv311": {
+          "data": ["speak", "말++해요++", "말하다", "말했어요", "말하요"],
+          "accepted": ["말하여요"]
+        },
+        "mv312": {
+          "data": ["wash-face", "세수++해요++", "세수했어요", "세수하요", "세수하다"],
+          "accepted": ["세수하여요"]
+        },
+        "mv313": {
+          "data": ["drive", "운전++해요++", "운전하다", "운전했어요", "운전하요"],
+          "accepted": ["운전하여요"]
+        },
+        "mv314": {
+          "data": ["marry", "결혼++해요++", "결혼했어요", "결혼하다", "결혼하요"],
+          "accepted": ["결혼하여요"]
+        }
+      }
+    },
+    {
+      "rule": "past.consonant-a",
+      "items": {
+        "vf053": {
+          "data": ["receive", "받++았어요++", "받었어요", "받아요", "발았어요", "받다"],
+          "prompt": "받다 means \"to receive\". Choose its polite past form.",
+          "contrasts": ["받었어요", "발았어요"],
+          "note": "This verb keeps ==ㄷ== in the past too."
+        },
+        "vf057": {
+          "data": ["close", "닫++았어요++", "닫었어요", "닫아요", "달았어요", "닫다"],
+          "prompt": "닫다 means \"to close\". Choose its polite past form.",
+          "contrasts": ["닫었어요", "달았어요"],
+          "note": "This verb keeps ==ㄷ== in the past too."
+        },
+        "mv319": {
+          "tier": 3,
+          "data": ["sit", "앉++았어요++", "앉었어요", "앉아요", "앉앗어요", "앉다"],
+          "contrasts": ["앉었어요"],
+          "note": "Keep the written ㄵ in 앉. The past marker is ㅆ."
+        },
+        "mv320": {
+          "tier": 3,
+          "data": ["sell", "팔++았어요++", "팔었어요", "팔아요", "팔앗어요", "팔다"],
+          "contrasts": ["팔었어요"],
+          "note": "Keep the final ㄹ before the vowel ending."
+        }
+      }
+    },
+    {
+      "rule": "past.consonant-eo",
+      "items": {
+        "vf021": {
+          "data": ["eat", "먹++었어요++", "먹아요", "먹어요", "먹았어요", "먹다"],
+          "contrasts": ["먹았어요", "먹어요"]
+        },
+        "vf023": {
+          "data": ["read", "읽++었어요++", "읽았어요", "읽어요", "읽엇어요", "읽다"],
+          "contrasts": ["읽았어요", "읽엇어요"],
+          "note": "Keep the written cluster ==ㄺ==. The past marker is ==ㅆ==, not ㅅ."
+        },
+        "vf024": {
+          "data": ["photograph", "찍++었어요++", "찍았어요", "찍어요", "찍엇어요", "찍다"],
+          "contrasts": ["찍았어요", "찍어요"]
+        },
+        "mv321": {
+          "tier": 3,
+          "data": [
+            "make", "만들++었어요++", "만들았어요", "만들어요", "만들엇어요", "만들다"
+          ],
+          "contrasts": ["만들았어요"],
+          "note": "The vowel in 들 is ㅡ. Keep the final ㄹ."
+        },
+        "mv322": {
+          "tier": 3,
+          "data": ["open", "열++었어요++", "열았어요", "열어요", "열엇어요", "열다"],
+          "contrasts": ["열았어요"],
+          "note": "The stem is 열. Keep ㄹ and add 었어요."
+        }
+      }
+    },
+    {
+      "rule": "past.a-merge",
+      "items": {
+        "vf016": {
+          "data": ["go", "++갔어요++", "갔아요", "가요", "가었어요", "가다"],
+          "contrasts": ["가요", "갔아요"]
+        },
+        "vf019": {
+          "data": ["buy", "++샀어요++", "샀아요", "사요", "사었어요", "사다"],
+          "contrasts": ["사요", "샀아요"]
+        },
+        "vf020": {
+          "data": ["meet", "만++났어요++", "만났아요", "만나요", "만나었어요", "만나다"],
+          "contrasts": ["만나요", "만났아요"]
+        },
+        "vf044": {
+          "tier": 3,
+          "data": ["sleep", "++잤어요++", "잤아요", "자요", "자었어요", "자다"],
+          "contrasts": ["잤아요"],
+          "choiceRefs": {
+            "자요": {"presentation": {"units": ["present.a-merge"]}}
+          }
+        }
+      }
+    },
+    {
+      "rule": "past.o-a",
+      "contracted": true,
+      "items": {
+        "vf017": {
+          "data": ["come", "++왔어요++", "왔아요", "와요", "오었어요", "오다"],
+          "contrasts": ["와요", "왔아요"]
+        },
+        "vf018": {
+          "data": ["see", "++봤어요++", "봤아요", "봐요", "보었어요", "보다"],
+          "accepted": ["보았어요"],
+          "contrasts": ["봐요", "봤아요"]
+        }
+      }
+    },
+    {
+      "rule": "past.u-eo",
+      "contracted": true,
+      "items": {
+        "vf025": {
+          "data": ["learn", "배++웠어요++", "배웠아요", "배워요", "배왔어요", "배우다"],
+          "accepted": ["배우었어요"],
+          "contrasts": ["배워요", "배왔어요"]
+        },
+        "vf059": {
+          "tier": 3,
+          "data": ["give", "++줬어요++", "줘요", "주았어요", "줬아요", "주다"],
+          "accepted": ["주었어요"],
+          "contrasts": ["줘요", "주았어요"]
+        }
+      }
+    },
+    {
+      "rule": "past.i-eo",
+      "contracted": true,
+      "items": {
+        "vf022": {
+          "data": ["drink", "마++셨어요++", "마셨아요", "마셔요", "마샀어요", "마시다"],
+          "accepted": ["마시었어요"],
+          "contrasts": ["마셔요", "마샀어요"]
+        },
+        "vf026": {
+          "data": [
+            "teach", "가르++쳤어요++", "가르쳤아요", "가르쳐요", "가르찼어요", "가르치다"
+          ],
+          "accepted": ["가르치었어요"],
+          "contrasts": ["가르쳐요", "가르찼어요"]
+        },
+        "vf028": {
+          "data": [
+            "wait", "기다++렸어요++", "기다렸아요", "기다려요", "기다랐어요", "기다리다"
+          ],
+          "accepted": ["기다리었어요"],
+          "contrasts": ["기다려요", "기다랐어요"]
+        }
+      }
+    },
+    {
+      "rule": "past.wi-eo",
+      "items": {
+        "vf027": {
+          "data": ["rest", "쉬++었어요++", "쉬았어요", "쉬어요", "쉬엇어요", "쉬다"],
+          "contrasts": ["쉬어요", "쉬엇어요"]
+        }
+      }
+    },
+    {
+      "rule": "past.ha",
+      "contracted": true,
+      "items": {
+        "vf029": {
+          "data": ["do", "++했어요++", "했아요", "해요", "햇어요", "하다"],
+          "accepted": ["하였어요"],
+          "contrasts": ["해요", "햇어요"]
+        },
+        "vf030": {
+          "data": ["study", "공부++했어요++", "공부했아요", "공부해요", "공부하었어요", "공부하다"],
+          "accepted": ["공부하였어요"],
+          "contrasts": ["공부해요", "공부하었어요"]
+        },
+        "vf031": {
+          "data": ["exercise", "운동++했어요++", "운동햇어요", "운동해요", "운동하었어요", "운동하다"],
+          "accepted": ["운동하였어요"],
+          "contrasts": ["운동햇어요"],
+          "choiceRefs": {
+            "운동해요": {"presentation": {"units": ["present.ha"]}}
+          }
+        },
+        "vf033": {
+          "data": ["cook", "요리++했어요++", "요리했아요", "요리해요", "요리하었어요", "요리하다"],
+          "accepted": ["요리하였어요"],
+          "contrasts": ["요리하었어요"],
+          "choiceRefs": {
+            "요리해요": {"presentation": {"units": ["present.ha"]}}
+          }
+        },
+        "vf035": {
+          "data": ["sing", "노래++했어요++", "노래햇어요", "노래해요", "노래하었어요", "노래하다"],
+          "accepted": ["노래하였어요"],
+          "contrasts": ["노래햇어요"],
+          "choiceRefs": {
+            "노래해요": {"presentation": {"units": ["present.ha"]}}
+          }
+        },
+        "vf036": {
+          "data": ["shower", "샤워++했어요++", "샤워했아요", "샤워해요", "샤워하었어요", "샤워하다"],
+          "accepted": ["샤워하였어요"],
+          "contrasts": ["샤워하었어요"],
+          "choiceRefs": {
+            "샤워해요": {"presentation": {"units": ["present.ha"]}}
+          }
+        },
+        "vf038": {
+          "data": ["clean", "청소++했어요++", "청소햇어요", "청소해요", "청소하었어요", "청소하다"],
+          "accepted": ["청소하였어요"],
+          "contrasts": ["청소햇어요"],
+          "choiceRefs": {
+            "청소해요": {"presentation": {"units": ["present.ha"]}}
+          }
+        },
+        "vf039": {
+          "data": ["phone", "전화++했어요++", "전화했아요", "전화해요", "전화하었어요", "전화하다"],
+          "accepted": ["전화하였어요"],
+          "contrasts": ["전화하었어요"],
+          "choiceRefs": {
+            "전화해요": {"presentation": {"units": ["present.ha"]}}
+          }
+        },
+        "vf040": {
+          "data": ["hike", "등산++했어요++", "등산햇어요", "등산해요", "등산하었어요", "등산하다"],
+          "accepted": ["등산하였어요"],
+          "contrasts": ["등산햇어요"],
+          "choiceRefs": {
+            "등산해요": {"presentation": {"units": ["present.ha"]}}
+          }
+        },
+        "mv315": {
+          "data": ["homework", "숙제++했어요++", "숙제해요", "숙제햇어요", "숙제하었어요", "숙제하다"],
+          "prompt": "Use 숙제하다 in the contracted polite past: 어제 (   ).",
+          "accepted": ["숙제하였어요"],
+          "contrasts": ["숙제해요", "숙제햇어요"]
+        },
+        "mv316": {
+          "data": ["laundry", "빨래++했어요++", "빨래해요", "빨래했아요", "빨래하었어요", "빨래하다"],
+          "accepted": ["빨래하였어요"],
+          "contrasts": ["빨래해요"]
+        },
+        "mv317": {
+          "data": ["shop", "쇼핑++했어요++", "쇼핑해요", "쇼핑햇어요", "쇼핑하었어요", "쇼핑하다"],
+          "prompt": "Use 쇼핑하다 in the contracted polite past.\n어제 시장에서 (   ).",
+          "accepted": ["쇼핑하였어요"],
+          "contrasts": ["쇼핑해요", "쇼핑햇어요"]
+        }
+      }
+    },
+    {
+      "rule": "past.ha",
+      "contracted": true,
+      "tier": 3,
+      "items": {
+        "vf041": {
+          "data": ["speak", "말++했어요++", "말했아요", "말해요", "말하었어요", "말하다"],
+          "accepted": ["말하였어요"],
+          "contrasts": ["말하었어요"],
+          "choiceRefs": {
+            "말해요": {"presentation": {"units": ["present.ha"]}}
+          }
+        },
+        "vf042": {
+          "data": [
+            "converse", "이야기++했어요++", "이야기햇어요",
+            "이야기해요", "이야기하었어요", "이야기하다"
+          ],
+          "accepted": ["이야기하였어요"],
+          "contrasts": ["이야기햇어요"],
+          "choiceRefs": {
+            "이야기해요": {"presentation": {"units": ["present.ha"]}}
+          }
+        },
+        "vf045": {
+          "data": ["wash-face", "세수++했어요++", "세수했아요", "세수해요", "세수하었어요", "세수하다"],
+          "accepted": ["세수하였어요"],
+          "contrasts": ["세수하었어요"],
+          "choiceRefs": {
+            "세수해요": {"presentation": {"units": ["present.ha"]}}
+          }
+        },
+        "vf046": {
+          "data": ["drive", "운전++했어요++", "운전햇어요", "운전해요", "운전하었어요", "운전하다"],
+          "accepted": ["운전하였어요"],
+          "contrasts": ["운전햇어요"],
+          "choiceRefs": {
+            "운전해요": {"presentation": {"units": ["present.ha"]}}
+          }
+        },
+        "vf047": {
+          "data": ["marry", "결혼++했어요++", "결혼했아요", "결혼해요", "결혼하었어요", "결혼하다"],
+          "accepted": ["결혼하였어요"],
+          "contrasts": ["결혼하었어요"],
+          "choiceRefs": {
+            "결혼해요": {"presentation": {"units": ["present.ha"]}}
+          }
+        },
+        "mv318": {
+          "data": ["work", "일++했어요++", "일해요", "일햇어요", "일하었어요", "일하다"],
+          "accepted": ["일하였어요"],
+          "contrasts": ["일해요", "일햇어요"]
+        }
+      }
+    },
+    {
+      "rule": "past.ae-eo",
+      "tier": 3,
+      "contracted": true,
+      "items": {
+        "vf055": {
+          "data": ["send", "보++냈어요++", "보냈아요", "보내요", "보냇어요", "보내다"],
+          "accepted": ["보내었어요"],
+          "contrasts": ["보내요", "보냇어요"]
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "places",
+      "kind": "reading",
+      "items": {
+        "rd005": {
+          "passage": "asako-market",
+          "prompt": "어디에 갔어요?",
+          "choices": [
+            "시장에 갔어요.", "백화점에 갔어요.", "학교에 갔어요.", "도서관에 갔어요."
+          ],
+          "choiceGloss": [
+            "She went to the market.", "She went to the department store.",
+            "She went to school.", "She went to the library."
+          ],
+          "requires": ["lex:where", "lex:go", "location.destination"],
+          "coverage": ["reading:past-destination"],
+          "presentation": {"units": ["location.destination", "location.action"]},
+          "feedback": {"units": ["lex:where", "lex:go", "lex:market"]},
+          "explanation": [
+            "> 어디에 갔어요? - Where did Asako go?",
+            "\n> 시장++에++ 갔어요. - She went to the market.",
+            "\nThe first sentence gives the destination."
+          ]
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "actions",
+      "kind": "reading",
+      "items": {
+        "rd006": {
+          "passage": "asako-market",
+          "prompt": "시장에서 뭐 했어요?",
+          "choices": [
+            "옷을 샀어요.", "사진을 찍었어요.", "밥을 먹었어요.", "친구를 만났어요."
+          ],
+          "choiceGloss": [
+            "She bought clothes.", "She took photographs.",
+            "She ate a meal.", "She met a friend."
+          ],
+          "requires": ["lex:what", "lex:buy", "location.action"],
+          "coverage": ["reading:past-activity"],
+          "presentation": {"units": ["location.destination", "location.action"]},
+          "feedback": {"units": ["lex:what", "lex:buy", "lex:clothes", "lex:market"]},
+          "explanation": [
+            "> 시장에서 뭐 했어요? - What did Asako do at the market?",
+            "\n> 옷을 ++샀어요++. - She bought clothes.",
+            "\nThe second sentence gives the activity, not just the destination."
+          ]
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "forms",
+      "kind": "reading",
+      "items": {
+        "rd007": {
+          "passage": "photo-times",
+          "prompt": "What did the speaker do yesterday?",
+          "choices": [
+            "Took photographs in the park.",
+            "Looked at photographs at home.",
+            "Looked at photographs in the park.",
+            "Went shopping in the park."
+          ],
+          "requires": ["lex:yesterday", "lex:park", "lex:take-photo"],
+          "coverage": ["reading:present-versus-past", "photo-actions"],
+          "presentation": {"units": ["location.action"]},
+          "feedback": {
+            "units": [
+              "lex:now", "lex:yesterday", "lex:park",
+              "lex:photo", "lex:take-photo", "lex:see"
+            ]
+          },
+          "explanation": [
+            "> ==어제== 공원에서 사진을 ==찍었어요==. - I took photographs in the park yesterday.",
+            "\n> ==지금== 사진을 ==봐요==. - I am looking at photographs now.",
+            "\nKeep the two times and actions separate."
+          ]
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "reading",
+      "kind": "reading",
+      "items": {
+        "mr301": {
+          "passage": "midterm-library",
+          "prompt": "Where did the speaker read a book yesterday?",
+          "choices": ["도서관", "서점", "학교", "기숙사", "매점"],
+          "choiceLex": ["library", "bookstore", "school", "dormitory", "campus-shop"],
+          "contrasts": ["서점"],
+          "requires": ["lex:read", "lex:yesterday", "location.action"],
+          "coverage": ["reading:time-and-place"],
+          "presentation": {"units": ["location.destination", "location.action"]},
+          "feedback": {"units": ["lex:read", "lex:yesterday", "lex:library", "lex:bookstore"]},
+          "explanation": [
+            "> ==도서관에서== 책을 읽었어요. - I read a book at the library.",
+            "\nThe bookstore is today's destination, not yesterday's reading location."
+          ]
+        },
+        "mr302": {
+          "passage": "midterm-library",
+          "prompt": "오늘 서점에서 뭐 해요?",
+          "choices": [
+            "책을 사요.", "책을 읽어요.", "친구를 만나요.",
+            "사진을 찍어요.", "커피를 마셔요."
+          ],
+          "choiceGloss": [
+            "I buy a book.", "I read a book.", "I meet a friend.",
+            "I take a photograph.", "I drink coffee."
+          ],
+          "contrasts": ["책을 읽어요."],
+          "requires": ["lex:today", "lex:bookstore", "lex:buy"],
+          "coverage": ["reading:time-and-activity"],
+          "presentation": {"units": ["location.destination", "location.action"]},
+          "feedback": {"units": ["lex:today", "lex:bookstore", "lex:buy"]},
+          "explanation": [
+            "The question asks about today, not yesterday.",
+            "\n> 서점에서 책을 ==사요==. - I buy a book at the bookstore."
+          ]
+        },
+        "mr303": {
+          "passage": "midterm-drinks",
+          "prompt": "Which drink belongs to Pierre in this passage?",
+          "choices": ["주스", "커피", "우유", "콜라", "맥주"],
+          "choiceLex": ["juice", "coffee", "milk", "cola", "beer"],
+          "contrasts": ["커피"],
+          "requires": ["lex:drink", "lex:juice", "topic.vowel"],
+          "coverage": ["reading:person-and-drink"],
+          "presentation": {"units": ["topic.vowel", "location.action"]},
+          "feedback": {"units": ["lex:drink", "lex:name-title", "lex:coffee"]},
+          "explanation": [
+            "> ==피에르 씨는== 주스를 마셔요. - Pierre drinks juice.",
+            "\nThe speaker drinks coffee."
+          ]
+        },
+        "mr304": {
+          "passage": "midterm-evening",
+          "prompt": "Which two events happened in the stated order?",
+          "choices": [
+            "Yoshi ate at a friend's house, then sang at a karaoke room.",
+            "Yoshi sang at a karaoke room, then ate at a friend's house.",
+            "Yoshi ate at a restaurant, then sang at a friend's house.",
+            "Yoshi met a friend at a restaurant, then went home."
+          ],
+          "requires": ["lex:friend-home", "lex:karaoke-room", "lex:and"],
+          "coverage": ["reading:event-order"],
+          "presentation": {"units": ["location.destination", "location.action"]},
+          "feedback": {
+            "units": ["lex:friend-home", "lex:karaoke-room", "lex:sing", "lex:eat"]
+          },
+          "explanation": [
+            "> 친구 집에서 밥을 먹었어요. - Yoshi ate at a friend's house.",
+            "\n> 노래방에서 노래를 했어요. - Yoshi sang at a karaoke room.",
+            "\n그리고 links the first activity to what came next."
+          ]
+        },
+        "mr305": {
+          "passage": "midterm-plans",
+          "prompt": "What do Asako and Jennifer both do today?",
+          "choices": [
+            "Go to the park.", "Take photographs.", "Exercise.", "Meet at the gym."
+          ],
+          "requires": ["also", "lex:park", "lex:go"],
+          "coverage": ["reading:shared-destination"],
+          "presentation": {"units": ["also", "location.destination"]},
+          "feedback": {"units": ["lex:park", "lex:go"]},
+          "explanation": [
+            "> 제니퍼 씨++도++ 공원에 가요. - Jennifer goes to the park too.",
+            "\nThey share a destination, but their activities differ."
+          ]
+        },
+        "mr306": {
+          "passage": "midterm-camera",
+          "prompt": "Which statement does the passage support?",
+          "choices": [
+            "A friend took photos yesterday. The speaker is viewing photos now.",
+            "The speaker took photos yesterday. A friend is viewing photos now.",
+            "The speaker and a friend are taking photographs now.",
+            "The speaker took a photograph at home yesterday."
+          ],
+          "requires": ["lex:photo", "lex:take-photo", "lex:see"],
+          "coverage": ["reading:person-and-time", "photo-actions"],
+          "presentation": {"units": ["location.action"]},
+          "feedback": {"units": ["lex:friend", "lex:take-photo", "lex:see", "lex:now"]},
+          "explanation": [
+            "> 어제 ==친구가== 공원에서 사진을 찍었어요.",
+            "\nA friend took photos in the park yesterday.",
+            "\n> ==저는== 지금 집에서 사진을 봐요.",
+            "\nThe speaker is looking at photos at home now.",
+            "The passage does not say whether they are the same photos."
+          ]
+        }
+      }
+    }
+  ]
+}

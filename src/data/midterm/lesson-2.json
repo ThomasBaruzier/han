@@ -1,0 +1,1074 @@
+{
+  "lesson": 2,
+  "rules": {
+    "present.consonant-a": {
+      "label": "Present: consonant-ending stem + 아요",
+      "template": "present",
+      "family": "present-forms",
+      "requires": ["foundation.final-vowel"],
+      "teach": [
+        "Remove the dictionary ending ~~다~~.",
+        "For these regular stems, use ++아요++ after final stem vowel ==ㅏ/ㅗ==",
+        "and ++어요++ otherwise.",
+        "\nHere the vowel is =={vowel}==. Keep the stem's consonants."
+      ],
+      "work": "> {stem}~~다~~ → {stem} + ++아요++ → {result}",
+      "feedback": {"units": ["foundation.final-vowel", "present.consonant-eo"]}
+    },
+    "present.consonant-eo": {
+      "label": "Present: consonant-ending stem + 어요",
+      "template": "present",
+      "family": "present-forms",
+      "requires": ["foundation.final-vowel"],
+      "teach": [
+        "Remove the dictionary ending ~~다~~.",
+        "For these regular stems, use ++아요++ after final stem vowel ==ㅏ/ㅗ==",
+        "and ++어요++ otherwise.",
+        "\nHere the vowel is =={vowel}==. Keep the stem's consonants."
+      ],
+      "work": "> {stem}~~다~~ → {stem} + ++어요++ → {result}",
+      "feedback": {"units": ["foundation.final-vowel", "present.consonant-a"]}
+    },
+    "present.a-merge": {
+      "label": "Present: final ㅏ merges with 아요",
+      "template": "present",
+      "family": "present-forms",
+      "requires": ["foundation.final-vowel"],
+      "teach": [
+        "Remove the dictionary ending ~~다~~. The stem ends in ㅏ.",
+        "The two adjacent vowels merge: ==ㅏ + ㅏ → ㅏ==."
+      ],
+      "work": "> {stem}~~다~~ → {stem} + ++아요++ → {result}",
+      "feedback": {"units": ["foundation.final-vowel"]}
+    },
+    "present.o-a": {
+      "label": "Present: ㅗ + 아 → ㅘ",
+      "template": "present",
+      "family": "present-forms",
+      "requires": ["foundation.final-vowel"],
+      "teach": [
+        "Remove the dictionary ending ~~다~~. The stem ends in ㅗ, so add 아요.",
+        "Contract the vowels: ==ㅗ + ㅏ → ㅘ==."
+      ],
+      "work": "> {stem}~~다~~ → {stem} + ++아요++ → {result}",
+      "feedback": {"units": ["foundation.final-vowel"]}
+    },
+    "present.u-eo": {
+      "label": "Present: ㅜ + 어 → ㅝ",
+      "template": "present",
+      "family": "present-forms",
+      "requires": ["foundation.final-vowel"],
+      "teach": [
+        "Remove the dictionary ending ~~다~~. The stem ends in ㅜ, so add 어요.",
+        "Contract the vowels: ==ㅜ + ㅓ → ㅝ==."
+      ],
+      "work": "> {stem}~~다~~ → {stem} + ++어요++ → {result}",
+      "feedback": {"units": ["foundation.final-vowel"]}
+    },
+    "present.i-eo": {
+      "label": "Present: ㅣ + 어 → ㅕ",
+      "template": "present",
+      "family": "present-forms",
+      "requires": ["foundation.final-vowel"],
+      "teach": [
+        "Remove the dictionary ending ~~다~~. The stem ends in ㅣ, so add 어요.",
+        "Contract the vowels: ==ㅣ + ㅓ → ㅕ==."
+      ],
+      "work": "> {stem}~~다~~ → {stem} + ++어요++ → {result}",
+      "feedback": {"units": ["foundation.final-vowel"]}
+    },
+    "present.wi-eo": {
+      "label": "Present: 쉬 + 어요 → 쉬어요",
+      "template": "present",
+      "family": "present-forms",
+      "requires": ["foundation.final-vowel"],
+      "teach": [
+        "Remove the dictionary ending ~~다~~.",
+        "The vowel in 쉬 is ==ㅟ==. Add ++어요++ in separate syllables."
+      ],
+      "work": "> {stem}~~다~~ → {stem} + ++어요++ → {result}",
+      "feedback": {"units": ["foundation.final-vowel"]}
+    },
+    "present.ha": {
+      "label": "Present: 하다 → 해요",
+      "template": "present",
+      "family": "present-forms",
+      "teach": [
+        "For 하다 (to do) and its compounds, replace ~~하다~~ with ++해요++",
+        "for the contracted polite present."
+      ],
+      "work": "> {prefix}~~하다~~ → {result}",
+      "feedback": {"units": ["lex:do"]}
+    },
+    "present.ae-eo": {
+      "label": "Present: 보내 + 어요 → 보내요",
+      "template": "present",
+      "family": "present-forms",
+      "requires": ["foundation.final-vowel"],
+      "teach": [
+        "Remove the dictionary ending ~~다~~. The stem ends in ㅐ.",
+        "In the contraction, ==ㅐ + ㅓ → ㅐ==."
+      ],
+      "work": "> {stem}~~다~~ → {stem} + ++어요++ → {result}",
+      "feedback": {"units": ["foundation.final-vowel"]}
+    }
+  },
+  "passages": {
+    "shop-meeting": "저는 매점에서 요시 씨를 만나요. 저는 우유를 사요. 요시 씨는 주스를 사요.",
+    "shop-drinks": "저는 우유를 사요. 요시 씨는 주스를 사요. 우리는 음료수를 마셔요. 그리고 이야기를 해요.",
+    "midterm-teachers": [
+      "저는 소영이에요. 저는 한국 사람이에요.",
+      "저는 한국어를 가르쳐요. 케빈 씨는 한국어를 배워요."
+    ]
+  },
+  "groups": [
+    {
+      "template": "vocabulary",
+      "category": "people",
+      "direction": "ko-en",
+      "items": {
+        "cp028": ["friend", "teacher", "student", "doctor", "person", "professor", "office-worker"],
+        "cp032": {
+          "data": ["we", "i-polite", "friend", "person", "i-plain", "name-title", "teacher"],
+          "note": [
+            "The role changes with context:",
+            "우리는 - we as the topic; 우리를 - us as the object;",
+            "우리 학교 - our school."
+          ],
+          "feedback": {"units": ["lex:school"]}
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "places",
+      "direction": "en-ko",
+      "pool": "campus",
+      "items": {
+        "pl002": {"data": ["classroom"], "contrasts": ["school"]},
+        "pl003": ["language-institute", "cinema"],
+        "pl004": ["dormitory", "restaurant"],
+        "pl005": {
+          "data": ["library"],
+          "contrasts": ["bookstore"],
+          "note": [
+            "도서관 is a library, for reading or borrowing books.",
+            "서점 is a bookstore, for buying them."
+          ],
+          "feedback": {"units": ["lex:bookstore"]}
+        },
+        "pl021": ["gym", "cinema"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "places",
+      "direction": "en-ko",
+      "pool": "retail",
+      "items": {
+        "pl006": {
+          "data": ["bookstore", "library", "school"],
+          "contrasts": ["library"]
+        },
+        "pl007": ["campus-shop", "classroom"],
+        "pl011": "coffee-shop",
+        "pl012": "bakery"
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "places",
+      "direction": "en-ko",
+      "pool": "town",
+      "items": {
+        "pl010": ["restaurant", "dormitory", "bookstore", "school"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "places",
+      "direction": "ko-en",
+      "items": {
+        "pl027": {
+          "data": [
+            "hanhakchon", "gym", "library", "dormitory",
+            "campus-shop", "bookstore", "coffee-shop"
+          ],
+          "prompt": "What does 한학촌 refer to in these course materials?",
+          "note": "This is a proper place name, not a general term for traditional villages."
+        },
+        "pl028": {
+          "data": [
+            "keimyung", "hanhakchon", "department-store", "hospital",
+            "language-institute", "library", "school"
+          ],
+          "tier": 2
+        },
+        "hw201": {
+          "data": ["keimyung-short", "hanhakchon", "library", "language-institute"],
+          "tier": 2,
+          "note": "계명대 is short for 계명대학교.",
+          "feedback": {"units": ["lex:keimyung"]}
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "ko-en",
+      "pool": "objects",
+      "items": {
+        "ev001": ["book", "movie"],
+        "ev002": {
+          "data": ["photo", "movie", "drawing"],
+          "contrasts": ["drawing"],
+          "note": "사진 specifically means a photograph. 그림 means a drawing or illustration.",
+          "feedback": {"units": ["lex:drawing"]}
+        },
+        "ev003": {"data": ["computer"], "contrasts": ["television"]},
+        "ev004": {"data": ["television"], "contrasts": ["computer"]}
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "ko-en",
+      "items": {
+        "ev005": {
+          "data": [
+            "korean-language", "korea", "person", "school",
+            "english-language", "uk", "country"
+          ],
+          "contrasts": ["korea"],
+          "note": [
+            "> 한국 → 한국++어++ - Korean",
+            "\n-어 forms many language names, but not all."
+          ],
+          "feedback": {"units": ["lex:korea"]}
+        },
+        "ev009": {
+          "data": ["movie", "cinema", "photo", "television", "conversation", "drawing"],
+          "contrasts": ["cinema"]
+        },
+        "ev015": {
+          "data": ["meal", "bread", "milk", "kimchi", "apple", "orange", "watermelon"],
+          "prompt": "What does 밥 mean in 밥을 먹어요?",
+          "note": "> 밥을 먹어요. - I eat a meal.",
+          "feedback": {"units": ["lex:eat"]}
+        },
+        "ev027": ["beverage", "meal", "bread", "kimchi", "apple", "grape", "orange"],
+        "ev032": {
+          "data": ["what", "where", "country", "name", "person", "place"],
+          "contrasts": ["where"],
+          "prompt": "What do 뭐 and 무엇 mean?",
+          "note": "뭐 is the shorter conversational form of 무엇."
+        },
+        "ev033": {
+          "data": ["where", "what", "name", "country", "person", "place"],
+          "contrasts": ["what"]
+        },
+        "ev034": ["and", "today", "now", "yesterday", "daytime", "we"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "ko-en",
+      "pool": "activities",
+      "items": {
+        "ev010": {
+          "data": ["study-noun"],
+          "note": [
+            "Some activity nouns form verbs with 하다 (to do).",
+            "\n> 공부 - study → 공부++하다++ - to study"
+          ],
+          "feedback": {"units": ["lex:do", "lex:study"]}
+        },
+        "ev011": {
+          "data": ["exercise-noun"],
+          "note": [
+            "운동하다 and 운동을 하다 both mean \"to exercise\".",
+            "The second separates the noun from 하다 (to do)."
+          ],
+          "feedback": {"units": ["lex:exercise", "lex:do"]}
+        },
+        "ev012": ["conversation", "photo", "place", "country"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "ko-en",
+      "pool": "time-words",
+      "items": {
+        "ev029": {"data": ["today"], "contrasts": ["yesterday"]},
+        "ev030": {"data": ["now"], "contrasts": ["today"]}
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "en-ko",
+      "items": {
+        "ev016": ["bread", "meal", "milk", "kimchi", "apple"],
+        "ev023": ["milk", "juice", "coffee", "meal", "cola", "beer"],
+        "ev024": ["coffee", "milk", "juice", "bread", "cola", "beer"],
+        "ev025": ["juice", "milk", "coffee", "kimchi", "cola", "beer"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "ko-en",
+      "tier": 2,
+      "pool": "fruit",
+      "items": {
+        "ev019": "strawberry",
+        "ev020": "grape",
+        "ev021": "orange",
+        "ev022": "watermelon"
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "ko-en",
+      "tier": 2,
+      "items": {
+        "ev026": ["cola", "coffee", "milk", "beer", "juice"],
+        "mc201": {
+          "data": ["english-language", "uk", "korean-language", "korea", "country"],
+          "contrasts": ["uk"]
+        },
+        "mc202": {
+          "data": ["drawing", "photo", "book", "movie", "letter"],
+          "contrasts": ["photo"],
+          "note": "그림 here means an illustration. 사진 specifically names a photo.",
+          "feedback": {"units": ["lex:photo"]}
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "actions",
+      "direction": "ko-en",
+      "items": {
+        "ac014": {
+          "data": ["exercise", "study", "drive"],
+          "pool": "household-actions",
+          "contrasts": ["drive"],
+          "note": "운동하다 means to exercise. 운전하다 means to drive.",
+          "feedback": {"units": ["lex:drive"]}
+        },
+        "hw202": ["do", "go", "come", "buy", "meet"],
+        "hw203": {
+          "data": ["photograph", "see", "buy", "read", "teach"],
+          "contrasts": ["see"],
+          "prompt": "What does 찍다 mean in 사진을 찍다?",
+          "feedback": {"units": ["lex:photo", "lex:take-photo"]}
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "actions",
+      "kind": "usage",
+      "exam": "vocabulary",
+      "items": {
+        "ac003": {
+          "target": "lex:meet:en-ko",
+          "example": "meaning:meet:friend-present",
+          "prompt": "Complete \"I meet a friend\": 친구를 (   ).",
+          "choices": ["만나요", "기다려요", "가르쳐요", "봐요", "전화해요"],
+          "choiceLex": ["meet", "wait", "teach", "see", "phone"],
+          "contrasts": ["기다려요"],
+          "feedback": {"units": ["lex:friend"]},
+          "explanation": [
+            "> 친구를 ++만나요++. - I meet a friend.",
+            "\n기다려요 means to wait, not to meet."
+          ],
+          "choiceRefs": {
+            "기다려요": {"feedback": {"units": ["lex:wait"]}}
+          }
+        },
+        "ac004": {
+          "target": "lex:buy:en-ko",
+          "example": "meaning:buy:clothes-present",
+          "prompt": "Complete \"I buy clothes\": 옷을 (   ).",
+          "choices": ["사요", "봐요", "읽어요", "먹어요", "팔아요", "만들어요"],
+          "choiceLex": ["buy", "see", "read", "eat", "sell", "make"],
+          "contrasts": ["팔아요"],
+          "feedback": {"units": ["lex:clothes", "lex:sell"]},
+          "explanation": [
+            "> 옷을 ++사요++. - I buy clothes.",
+            "\n> 옷을 ==팔아요==. - I sell clothes."
+          ]
+        },
+        "ac005": {
+          "target": "lex:see:en-ko",
+          "example": "meaning:see:movie-present",
+          "prompt": "Complete \"I watch a movie\": 영화를 (   ).",
+          "choices": ["봐요", "찍어요", "사요", "배워요", "만들어요"],
+          "choiceLex": ["see", "film", "buy", "learn", "make"],
+          "contrasts": ["찍어요"],
+          "feedback": {"units": ["lex:movie", "lex:film"]},
+          "explanation": [
+            "> 영화를 ++봐요++. - I watch a movie.",
+            "\n> 영화를 ==찍어요==. - I film a movie."
+          ]
+        },
+        "ac006": {
+          "target": "lex:eat:en-ko",
+          "example": "meaning:eat:meal-present",
+          "prompt": "Complete \"I eat a meal\": 밥을 (   ).",
+          "choices": ["먹어요", "사요", "봐요", "마셔요", "만들어요"],
+          "choiceLex": ["eat", "buy", "see", "drink", "make"],
+          "contrasts": ["마셔요"],
+          "feedback": {"units": ["lex:meal"]},
+          "explanation": "> 밥을 ++먹어요++. - I eat a meal."
+        },
+        "ac007": {
+          "target": "lex:drink:en-ko",
+          "example": "meaning:drink:coffee-present",
+          "prompt": "Complete \"I drink coffee\": 커피를 (   ).",
+          "choices": ["마셔요", "사요", "봐요", "기다려요", "만들어요", "팔아요"],
+          "choiceLex": ["drink", "buy", "see", "wait", "make", "sell"],
+          "feedback": {"units": ["lex:coffee"]},
+          "explanation": "> 커피를 ++마셔요++. - I drink coffee."
+        },
+        "ac008": {
+          "target": "lex:read:en-ko",
+          "example": "meaning:read:book-present",
+          "prompt": "Complete \"I read a book\": 책을 (   ).",
+          "choices": ["읽어요", "사요", "찍어요", "마셔요", "팔아요", "받아요"],
+          "choiceLex": ["read", "buy", "photograph", "drink", "sell", "receive"],
+          "feedback": {"units": ["lex:book"]},
+          "explanation": "> 책을 ++읽어요++. - I read a book."
+        },
+        "ac009": {
+          "target": "lex:take-photo:en-ko",
+          "example": "usage:take-photo:present",
+          "prompt": "Complete \"I take a photograph\": 사진을 (   ).",
+          "choices": ["찍어요", "봐요", "사요", "읽어요", "보내요", "받아요"],
+          "choiceLex": ["photograph", "see", "buy", "read", "send", "receive"],
+          "contrasts": ["봐요"],
+          "feedback": {"units": ["lex:photo", "lex:photograph", "lex:see"]},
+          "explanation": [
+            "> 사진을 ++찍어요++. - I take a photograph.",
+            "\n> 사진을 ==봐요==. - I look at a photograph."
+          ]
+        },
+        "ac010": {
+          "target": "lex:use-computer:en-ko",
+          "example": "usage:use-computer:present",
+          "prompt": "Complete the expression for using a computer: 컴퓨터를 (   ).",
+          "choices": ["해요", "사요", "봐요", "배워요", "만들어요"],
+          "choiceLex": ["do", "buy", "see", "learn", "make"],
+          "feedback": {"units": ["lex:computer", "lex:do"]},
+          "explanation": [
+            "> 컴퓨터를 ++해요++. - I use a computer.",
+            "\nThe expression uses 하다 (to do)."
+          ]
+        },
+        "ac011": {
+          "target": "lex:study:en-ko",
+          "example": "meaning:study:korean-present",
+          "prompt": "Choose the verb meaning \"study\": 한국어를 (   ).",
+          "choices": ["공부해요", "가르쳐요", "읽어요", "봐요", "말해요"],
+          "choiceLex": ["study", "teach", "read", "see", "speak"],
+          "feedback": {"units": ["lex:korean-language"]},
+          "explanation": "> 한국어를 ++공부해요++. - I study Korean."
+        },
+        "ac012": {
+          "target": "lex:learn:en-ko",
+          "example": "meaning:learn:korean-present",
+          "prompt": "Choose the verb meaning \"learn\", not \"teach\": 한국어를 (   ).",
+          "choices": ["배워요", "가르쳐요", "읽어요", "봐요", "말해요"],
+          "choiceLex": ["learn", "teach", "read", "see", "speak"],
+          "contrasts": ["가르쳐요"],
+          "feedback": {"units": ["lex:korean-language"]},
+          "explanation": "> 한국어를 ++배워요++. - I learn Korean."
+        },
+        "ac013": {
+          "target": "lex:teach:en-ko",
+          "example": "meaning:teach:korean-present",
+          "prompt": "Choose the verb meaning \"teach\", not \"learn\": 한국어를 (   ).",
+          "choices": ["가르쳐요", "배워요", "읽어요", "봐요", "말해요"],
+          "choiceLex": ["teach", "learn", "read", "see", "speak"],
+          "contrasts": ["배워요"],
+          "feedback": {"units": ["lex:korean-language"]},
+          "explanation": "> 한국어를 ++가르쳐요++. - I teach Korean."
+        }
+      }
+    },
+    {
+      "rule": "foundation.final-vowel",
+      "category": "forms",
+      "exam": "present-forms",
+      "items": {
+        "gr038": {
+          "example": "foundation:stem-vowel:learn",
+          "prompt": "Remove 다 from 배우다. What is the final stem vowel?",
+          "choices": ["ㅜ", "ㅐ", "ㅏ", "ㅓ"],
+          "feedback": {"units": ["lex:learn"]},
+          "explanation": [
+            "Inspect the last remaining syllable, not the first.",
+            "\n> 배우~~다~~ → ==ㅜ==",
+            "\nMeaning: \"to learn\"."
+          ]
+        },
+        "gr041": {
+          "example": "foundation:stem-vowel:eat",
+          "prompt": "Remove 다 from 먹다. What is the final stem vowel?",
+          "choices": ["ㅓ", "ㅏ", "ㅗ", "ㅜ"],
+          "feedback": {"units": ["lex:eat"]},
+          "explanation": [
+            "Ignore the consonants when identifying the vowel.",
+            "\n> 먹~~다~~ → ==ㅓ==",
+            "\nMeaning: \"to eat\"."
+          ]
+        },
+        "gr042": {
+          "example": "foundation:stem-vowel:teach",
+          "prompt": "Remove 다 from 가르치다. What is the final stem vowel?",
+          "choices": ["ㅣ", "ㅏ", "ㅓ", "ㅜ"],
+          "feedback": {"units": ["lex:teach"]},
+          "explanation": [
+            "Use the vowel in the last stem syllable, not the first.",
+            "\n> 가르치~~다~~ → ==ㅣ==",
+            "\nMeaning: \"to teach\"."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "object.consonant",
+      "pool": "particles",
+      "items": {
+        "gr009": {
+          "data": [
+            "book",
+            "책(   ) 읽어요.",
+            "책 ends with ==ㄱ==.\n> 책++을++ 읽어요. - I read a book."
+          ],
+          "feedback": {"units": ["lex:book", "lex:read"]}
+        },
+        "gr012": {
+          "data": [
+            "bread",
+            "빵(   ) 먹어요.",
+            "빵 ends with ==ㅇ==.\n> 빵++을++ 먹어요. - I eat bread."
+          ],
+          "feedback": {"units": ["lex:bread", "lex:eat"]}
+        },
+        "gr025": {
+          "data": [
+            "photo",
+            "사진(   ) 찍어요.",
+            "사진 ends with ==ㄴ==.\n> 사진++을++ 찍어요. - I take a photograph."
+          ],
+          "feedback": {"units": ["lex:photo", "lex:take-photo"]}
+        },
+        "gr027": {
+          "data": [
+            "exercise-noun",
+            "운동(   ) 해요.",
+            [
+              "The activity noun ends with ==ㅇ==.",
+              "\n> 운동++을++ 해요. - I exercise.",
+              "\n운동해요 also means \"I exercise\"."
+            ]
+          ],
+          "feedback": {"units": ["lex:exercise-noun", "lex:exercise"]}
+        },
+        "mg202": {
+          "data": [
+            "clothes",
+            "옷(   ) 사요.",
+            "옷 ends with ==ㅅ==.\n> 옷++을++ 사요. - I buy clothes."
+          ],
+          "feedback": {"units": ["lex:clothes", "lex:buy"]}
+        },
+        "mg203": {
+          "data": [
+            "television",
+            "저는 텔레비전(   ) 봐요.",
+            [
+              "The last syllable 전 ends with ==ㄴ==.",
+              "\n> 저는 텔레비전++을++ 봐요. - I watch television."
+            ]
+          ],
+          "feedback": {"units": ["lex:television", "lex:see"]}
+        },
+        "mg204": {
+          "data": [
+            "meal",
+            "요시 씨는 밥(   ) 먹어요.",
+            [
+              "밥 ends with ==ㅂ==. It is the object of 먹어요.",
+              "\n> 요시 씨는 밥++을++ 먹어요. - Yoshi eats a meal."
+            ]
+          ],
+          "feedback": {"units": ["lex:meal", "lex:eat"]}
+        }
+      }
+    },
+    {
+      "rule": "object.vowel",
+      "pool": "particles",
+      "items": {
+        "gr010": {
+          "data": [
+            "coffee",
+            "커피(   ) 마셔요.",
+            "커피 ends in a vowel.\n> 커피++를++ 마셔요. - I drink coffee."
+          ],
+          "feedback": {"units": ["lex:coffee", "lex:drink"]}
+        },
+        "gr011": {
+          "data": [
+            "korean-language",
+            "상우 씨는 한국어(   ) 공부해요.",
+            [
+              "한국어 ends in a vowel.",
+              "\n> 상우 씨는 한국어++를++ 공부해요. - Sang-u studies Korean."
+            ]
+          ],
+          "feedback": {"units": ["lex:korean-language", "lex:study", "lex:name-title"]}
+        },
+        "gr026": {
+          "data": [
+            "friend",
+            "친구(   ) 만나요.",
+            "친구 ends in a vowel.\n> 친구++를++ 만나요. - I meet a friend."
+          ],
+          "feedback": {"units": ["lex:friend", "lex:meet"]}
+        },
+        "mg205": {
+          "data": [
+            "milk",
+            "우유(   ) 마셔요.",
+            "유 ends in a vowel.\n> 우유++를++ 마셔요. - I drink milk."
+          ],
+          "feedback": {"units": ["lex:milk", "lex:drink"]}
+        },
+        "mg206": {
+          "data": [
+            "computer",
+            "지금 컴퓨터(   ) 해요.",
+            [
+              "The last syllable 터 has no final consonant.",
+              "\n> 지금 컴퓨터++를++ 해요. - I am using a computer now."
+            ]
+          ],
+          "feedback": {"units": ["lex:now", "lex:computer", "lex:use-computer"]}
+        },
+        "mg207": {
+          "data": [
+            "person-title",
+            "오늘 피에르 씨(   ) 만나요.",
+            [
+              "The particle follows the title 씨, which ends in a vowel.",
+              "\n> 오늘 피에르 씨++를++ 만나요. - I am meeting Pierre today."
+            ]
+          ],
+          "feedback": {"units": ["lex:today", "lex:name-title", "lex:meet"]}
+        }
+      }
+    },
+    {
+      "rule": "also",
+      "pool": "particles",
+      "items": {
+        "mg201": {
+          "data": [
+            "study-too",
+            "케빈 씨는 한국어를 공부해요. 저(   ) 한국어를 공부해요.",
+            [
+              "Use 도 to add the speaker to the people studying Korean.",
+              "\n> 저++도++ 한국어를 공부해요. - I study Korean too."
+            ]
+          ],
+          "contrasts": ["는"],
+          "feedback": {"units": ["lex:i-polite", "lex:korean-language", "lex:study"]}
+        },
+        "mg211": {
+          "data": [
+            "drink-cola-too",
+            "커피를 마셔요. 콜라(   ) 마셔요.",
+            [
+              "Use 도 instead of 를 to add cola as a second drink.",
+              "\n> 콜라++도++ 마셔요. - I drink cola too."
+            ]
+          ],
+          "contrasts": ["를"],
+          "feedback": {"units": ["lex:coffee", "lex:cola", "lex:drink"]}
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "actions",
+      "kind": "context",
+      "items": {
+        "gr020": {
+          "prompt": "Choose a reply to: 지금 뭐 해요?",
+          "choices": [
+            "지금 책을 읽어요.", "어제 책을 읽었어요.",
+            "저는 학생이에요.", "제니퍼예요."
+          ],
+          "choiceGloss": [
+            "I am reading a book now.", "I read a book yesterday.",
+            "I am a student.", "I am Jennifer."
+          ],
+          "requires": ["lex:now", "lex:what", "lex:read"],
+          "coverage": ["question:present-action"],
+          "choiceRefs": {
+            "저는 학생이에요.": {"presentation": {"units": ["identity.consonant"]}},
+            "제니퍼예요.": {"presentation": {"units": ["identity.vowel"]}}
+          },
+          "feedback": {
+            "units": ["lex:now", "lex:what", "lex:book", "lex:read", "lex:do"]
+          },
+          "explanation": [
+            "> 지금 뭐 해요? - What are you doing now?",
+            "\nAnswer with the current activity, not yesterday's activity."
+          ]
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "grammar",
+      "kind": "context",
+      "exam": "particles-identity",
+      "items": {
+        "gr036": {
+          "prompt": "Choose the topic particle, then the object particle.\n저(   ) 도서관에서 책(   ) 읽어요.",
+          "choices": ["는 / 을", "은 / 을", "는 / 를", "은 / 를"],
+          "requires": ["topic.vowel", "object.consonant"],
+          "coverage": ["topic-particles", "object-particles"],
+          "feedback": {
+            "units": [
+              "topic.vowel", "object.consonant", "foundation.final-consonant",
+              "lex:i-polite", "lex:library", "lex:book", "lex:read"
+            ]
+          },
+          "explanation": [
+            "The topic ends in a vowel: ++는++. The object ends with ==ㄱ==: ++을++.",
+            "\n> 저++는++ 도서관에서 책++을++ 읽어요. - I read a book at the library."
+          ]
+        },
+        "mg208": {
+          "prompt": [
+            "Choose the topic marker, then the object marker.",
+            "\n학생(   ) 커피(   ) 마셔요."
+          ],
+          "choices": ["은 / 를", "는 / 를", "은 / 을", "는 / 을"],
+          "requires": ["topic.consonant", "object.vowel"],
+          "coverage": ["topic-particles", "object-particles"],
+          "feedback": {
+            "units": ["topic.consonant", "object.vowel", "lex:coffee", "lex:drink"]
+          },
+          "explanation": [
+            "학생 ends with ㅇ. 커피 ends in a vowel.",
+            "\n> 학생++은++ 커피++를++ 마셔요. - The student drinks coffee."
+          ]
+        },
+        "mg209": {
+          "prompt": [
+            "Which phrase marks the person being met?",
+            "\n저는 오늘 요시 씨를 만나요."
+          ],
+          "choices": ["요시 씨를", "저는", "오늘", "만나요"],
+          "choiceGloss": [
+            "Yoshi, the object of the verb", "I, the topic", "today", "meet"
+          ],
+          "requires": ["object.vowel", "lex:meet"],
+          "coverage": ["sentence-roles", "object-particles"],
+          "feedback": {"units": ["object.vowel", "lex:name-title", "lex:meet"]},
+          "explanation": [
+            "The person being met is marked with 를 after the title 씨.",
+            "\n> 저는 오늘 요시 씨++를++ 만나요. - I am meeting Yoshi today."
+          ]
+        },
+        "mg210": {
+          "prompt": "Which sentence contains a wrongly attached object particle?",
+          "choices": [
+            "친구을 만나요.", "책을 읽어요.", "사과를 사요.",
+            "밥을 먹어요.", "영화를 봐요."
+          ],
+          "choiceGloss": [
+            "Incorrect particle: I meet a friend.",
+            "I read a book.",
+            "I buy an apple.",
+            "I eat a meal.",
+            "I watch a movie."
+          ],
+          "requires": ["object.consonant", "object.vowel"],
+          "coverage": ["object-particles", "find-error"],
+          "feedback": {"units": ["object.vowel", "object.consonant"]},
+          "explanation": [
+            "The question asks for the error. 친구 ends in a vowel.",
+            "\n> 친구~~을~~ → 친구++를++ 만나요.",
+            "\n책 and 밥 take 을. 사과 and 영화 take 를."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "present.consonant-a",
+      "items": {
+        "vf049": {
+          "tier": 3,
+          "data": ["sit", "앉++아요++", "앉어요", "안자요", "앉았어요", "앉다"],
+          "contrasts": ["앉어요"],
+          "note": "Keep the written consonant cluster ==ㄵ== even though its pronunciation changes."
+        },
+        "vf051": {
+          "data": ["close", "닫++아요++", "닫어요", "달아요", "닫았어요", "닫다"],
+          "contrasts": ["닫어요", "달아요"],
+          "prompt": "닫다 means \"to close\". Choose its polite present form.",
+          "note": "This verb keeps ==ㄷ==. It does not change to ㄹ."
+        },
+        "vf054": {
+          "tier": 3,
+          "data": ["sell", "팔++아요++", "팔어요", "파라요", "팔았어요", "팔다"],
+          "contrasts": ["팔어요", "파라요"],
+          "note": "Keep the written final ==ㄹ== when adding the ending."
+        },
+        "vf056": {
+          "data": ["receive", "받++아요++", "받어요", "발아요", "받았어요", "받다"],
+          "contrasts": ["받어요", "발아요"],
+          "prompt": "받다 means \"to receive\". Choose its polite present form.",
+          "note": "This verb keeps ==ㄷ==. It does not change to ㄹ."
+        }
+      }
+    },
+    {
+      "rule": "present.consonant-eo",
+      "items": {
+        "vf009": {
+          "data": ["read", "읽++어요++", "읽아요", "일거요", "읽었어요", "읽다"],
+          "contrasts": ["읽아요"],
+          "note": "Keep the written consonant cluster ==ㄺ== even though its pronunciation changes."
+        },
+        "vf013": {
+          "data": ["photograph", "찍++어요++", "찍아요", "찍었어요", "찍다"]
+        },
+        "vf014": {
+          "data": ["eat", "먹++어요++", "먹아요", "먹었어요", "먹다"]
+        },
+        "vf048": {
+          "tier": 3,
+          "data": ["make", "만들++어요++", "만들아요", "만드러요", "만들었어요", "만들다"],
+          "contrasts": ["만들아요", "만드러요"],
+          "note": "Keep the written final ==ㄹ== when adding the ending."
+        },
+        "vf050": {
+          "tier": 3,
+          "data": ["open", "열++어요++", "열아요", "여러요", "열었어요", "열다"],
+          "contrasts": ["열아요", "여러요"],
+          "note": "Keep the written final ==ㄹ== when adding the ending."
+        }
+      }
+    },
+    {
+      "rule": "present.a-merge",
+      "items": {
+        "vf007": ["go", "가++요++", "가어요", "갔어요", "가다"],
+        "vf011": ["buy", "사++요++", "사어요", "샀어요", "사다"],
+        "vf012": ["meet", "만나++요++", "만나어요", "만났어요", "만나다"],
+        "mv201": {
+          "tier": 3,
+          "data": ["sleep", "자++요++", "자어요", "잤어요", "자다"]
+        }
+      }
+    },
+    {
+      "rule": "present.o-a",
+      "contracted": true,
+      "items": {
+        "vf001": {
+          "data": ["see", "++봐요++", "보어요", "봤어요", "보요", "보다"],
+          "accepted": ["보아요"],
+          "contrasts": ["보요"]
+        },
+        "vf006": {
+          "data": ["come", "++와요++", "오어요", "왔어요", "오요", "오다"],
+          "contrasts": ["오요"]
+        }
+      }
+    },
+    {
+      "rule": "present.u-eo",
+      "contracted": true,
+      "items": {
+        "vf003": {
+          "data": ["learn", "배++워요++", "배와요", "배웠어요", "배우요", "배우다"],
+          "accepted": ["배우어요"],
+          "contrasts": ["배우요"]
+        },
+        "vf052": {
+          "tier": 3,
+          "data": ["give", "++줘요++", "줬어요", "주아요", "줘어요", "주다"],
+          "accepted": ["주어요"],
+          "contrasts": ["줘어요"]
+        }
+      }
+    },
+    {
+      "rule": "present.i-eo",
+      "contracted": true,
+      "items": {
+        "vf002": {
+          "data": ["drink", "마++셔요++", "마시요", "마샤요", "마셨어요", "마시다"],
+          "accepted": ["마시어요"],
+          "contrasts": ["마시요"]
+        },
+        "vf004": {
+          "data": ["teach", "가르++쳐요++", "가르처요", "가르차요", "가르쳤어요", "가르치다"],
+          "accepted": ["가르치어요"],
+          "contrasts": ["가르처요"]
+        },
+        "vf005": {
+          "data": ["wait", "기다++려요++", "기다리요", "기다라요", "기다렸어요", "기다리다"],
+          "accepted": ["기다리어요"],
+          "contrasts": ["기다리요"]
+        }
+      }
+    },
+    {
+      "rule": "present.wi-eo",
+      "items": {
+        "vf010": ["rest", "쉬++어요++", "쉬아요", "쉬었어요", "쉬다"]
+      }
+    },
+    {
+      "rule": "present.ha",
+      "contracted": true,
+      "items": {
+        "vf008": {
+          "data": ["do", "++해요++", "하요", "했어요", "하다"],
+          "accepted": ["하여요"]
+        },
+        "vf015": {
+          "data": ["study", "공부++해요++", "공부하요", "공부했어요", "공부하다"],
+          "accepted": ["공부하여요"]
+        },
+        "vf043": {
+          "tier": 3,
+          "data": ["work", "일++해요++", "일하요", "일했어요", "일하다"],
+          "accepted": ["일하여요"],
+          "choiceRefs": {
+            "일했어요": {"presentation": {"units": ["past.ha"]}}
+          }
+        },
+        "mv202": {
+          "data": ["exercise", "운동++해요++", "운동하다", "운동하요", "운동했어요"],
+          "prompt": "Use 운동하다 in the contracted polite present: 지금 (   ).",
+          "accepted": ["운동하여요"]
+        }
+      }
+    },
+    {
+      "rule": "present.ae-eo",
+      "tier": 3,
+      "contracted": true,
+      "items": {
+        "vf058": {
+          "data": ["send", "보내++요++", "보내아요", "보냈어요", "보내다"],
+          "accepted": ["보내어요"]
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "places",
+      "kind": "reading",
+      "items": {
+        "rd001": {
+          "passage": "shop-meeting",
+          "prompt": "Where do the speaker and Yoshi meet?",
+          "choices": ["매점", "식당", "서점", "커피숍"],
+          "choiceLex": ["campus-shop", "restaurant", "bookstore", "coffee-shop"],
+          "requires": ["lex:meet", "location.action"],
+          "coverage": ["reading:meeting-location"],
+          "presentation": {"units": ["location.action"]},
+          "feedback": {"units": ["lex:i-polite", "lex:meet", "lex:name-title"]},
+          "explanation": [
+            "> 저는 매점++에서++ 요시 씨를 만나요. - I meet Yoshi at the campus shop.",
+            "\n에서 marks where the meeting happens."
+          ]
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "words",
+      "kind": "reading",
+      "items": {
+        "rd002": {
+          "passage": "shop-meeting",
+          "prompt": "What does Yoshi buy?",
+          "choices": ["주스", "우유", "커피", "빵"],
+          "choiceLex": ["juice", "milk", "coffee", "bread"],
+          "requires": ["lex:buy", "topic.vowel"],
+          "coverage": ["reading:person-and-purchase"],
+          "presentation": {"units": ["location.action"]},
+          "feedback": {"units": ["lex:buy", "lex:name-title", "lex:milk"]},
+          "explanation": [
+            "> ==요시 씨는== 주스를 사요. - Yoshi buys juice.",
+            "\nThe milk purchase belongs to the speaker."
+          ]
+        },
+        "rd003": {
+          "passage": "shop-drinks",
+          "prompt": "Which statement is not supported by the passage?",
+          "choices": [
+            "Yoshi buys milk.",
+            "The speaker buys milk.",
+            "Yoshi buys juice.",
+            "They drink beverages and talk."
+          ],
+          "requires": [
+            "lex:milk", "lex:juice", "lex:buy", "lex:drink", "lex:conversation", "lex:we"
+          ],
+          "coverage": ["reading:person-and-purchase", "reading:stated-information"],
+          "feedback": {"units": ["lex:milk", "lex:juice", "lex:buy"]},
+          "explanation": [
+            "> 저는 ==우유==를 사요. - I buy milk.",
+            "\n> 요시 씨는 ==주스==를 사요. - Yoshi buys juice.",
+            "\nThe passage does not say that Yoshi buys milk."
+          ]
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "reading",
+      "kind": "reading",
+      "items": {
+        "mr201": {
+          "passage": "midterm-teachers",
+          "prompt": "Who teaches Korean and who learns it?",
+          "choices": [
+            "Soyeong teaches and Kevin learns.",
+            "Kevin teaches and Soyeong learns.",
+            "Both teach Korean.",
+            "Both learn Korean."
+          ],
+          "requires": ["lex:teach", "lex:learn", "lex:korean-language"],
+          "coverage": ["reading:teacher-and-learner"],
+          "presentation": {"units": ["identity.consonant"]},
+          "feedback": {"units": ["lex:teach", "lex:learn", "lex:korean-language"]},
+          "explanation": [
+            "The speaker introduces herself as Soyeong.",
+            "\n> 저는 한국어를 ==가르쳐요==. - I teach Korean.",
+            "\n> 케빈 씨는 한국어를 ==배워요==. - Kevin learns Korean."
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1258 @@
+{
+  "lesson": 5,
+  "rules": {
+    "quantity.native": {
+      "kind": "usage",
+      "label": "Use full native numbers for standalone quantities",
+      "template": "custom",
+      "family": "number-systems",
+      "teach": [
+        "For these orders without a separate counter, use the full native number.",
+        "Before a counter, the forms for one through four change."
+      ]
+    },
+    "quantity.short": {
+      "kind": "usage",
+      "label": "Choose the native number form before a counter",
+      "template": "custom",
+      "family": "native-counting",
+      "teach": [
+        "Before these counters, 하나, 둘, 셋 and 넷 become 한, 두, 세 and 네.",
+        "Five through ten keep their full forms."
+      ],
+      "feedback": {
+        "units": ["lex:native-1", "lex:native-2", "lex:native-3", "lex:native-4"]
+      }
+    },
+    "quantity.counter": {
+      "kind": "usage",
+      "label": "Choose a counter for the item or container",
+      "template": "custom",
+      "family": "native-counting",
+      "teach": [
+        "Choose the counter for what is being counted.",
+        "A drink can be counted by the bottle or by the glass."
+      ]
+    },
+    "request.order": {
+      "kind": "usage",
+      "label": "Request an item with 주세요",
+      "template": "custom",
+      "family": "restaurant-orders",
+      "teach": [
+        "Put the item and any quantity before ++주세요++.",
+        "This asks the listener to give you the item."
+      ]
+    },
+    "service.exchange": {
+      "kind": "usage",
+      "label": "Choose a restaurant expression for the speaker's role",
+      "template": "custom",
+      "family": "restaurant-orders",
+      "teach": [
+        "Identify who is speaking and what they need to do next.",
+        "An offer from the server is different from a request by the customer."
+      ]
+    },
+    "desire.form": {
+      "label": "Express a desire with a verb stem and 고 싶어요",
+      "template": "custom",
+      "family": "desire",
+      "teach": [
+        "Remove the dictionary ending ~~다~~ and attach ++고 싶어요++.",
+        "Use the stem, not the polite present form."
+      ]
+    },
+    "desire.reply": {
+      "kind": "usage",
+      "label": "Answer a question about what someone wants",
+      "template": "custom",
+      "family": "desire",
+      "requires": ["desire.form"],
+      "teach": [
+        "Match both the question word and the action.",
+        "뭐 asks what, while 어디 asks where."
+      ],
+      "feedback": {"units": ["lex:what", "lex:where"]}
+    }
+  },
+  "pools": {
+    "meals": [
+      "bibimbap", "gimbap", "ramyeon", "pork-cutlet",
+      "tteokbokki", "dumplings", "udon", "bulgogi", "sandwich"
+    ],
+    "drinks": [
+      "green-tea", "iced-coffee", "coffee", "water", "juice", "milk", "beer", "cola"
+    ],
+    "native-digits": [
+      "native-1", "native-2", "native-3", "native-4", "native-5",
+      "native-6", "native-7", "native-8", "native-9", "native-10"
+    ],
+    "short-numbers": ["한", "두", "세", "네", "다섯", "여섯"],
+    "servings": ["개", "병", "잔", "그릇"],
+    "service-phrases": ["welcome", "offer-order", "wait-moment", "call-server"],
+    "extra-meals": [
+      "cold-noodles", "burger", "pizza", "spaghetti", "fried-chicken",
+      "sandwich", "pork-cutlet", "ramyeon", "udon", "dumplings"
+    ],
+    "tea-and-drinks": [
+      "black-tea", "green-tea", "citron-tea", "iced-coffee",
+      "coffee", "juice", "soda", "cola"
+    ]
+  },
+  "passages": {
+    "cafeteria-lunch": [
+      "피에르 씨는 김밥을 좋아해요. 어제는 김밥을 먹었어요.",
+      "오늘은 학생 식당에서 비빔밥을 먹었어요.",
+      "그리고 커피숍에서 아이스커피를 한 잔 마셨어요."
+    ],
+    "two-orders": [
+      "요시 씨는 라면 한 그릇하고 콜라 한 병을 주문했어요.",
+      "케빈 씨는 김밥 두 개하고 물 한 병을 주문했어요."
+    ],
+    "wanted-and-ate": [
+      "저는 만두를 먹고 싶었어요. 하지만 식당에 만두가 없었어요.",
+      "그래서 우동을 먹었어요. 친구는 라면을 먹었어요."
+    ]
+  },
+  "groups": [
+    {
+      "template": "vocabulary",
+      "category": "food",
+      "direction": "ko-en",
+      "items": {
+        "fq501": ["food", "beverage", "restaurant", "coffee-shop", "market"],
+        "fq510": ["meal-noun", "restaurant", "beverage", "coffee-shop"],
+        "fq511": {
+          "data": ["drinks-menu", "food", "meal-noun", "restaurant"],
+          "note": "음료 labels the drinks section of a menu. 음료수 also means a beverage.",
+          "feedback": {"units": ["lex:beverage"]}
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "food",
+      "direction": "ko-en",
+      "pool": "meals",
+      "items": {
+        "fq502": {"data": ["bibimbap"], "contrasts": ["gimbap"]},
+        "fq503": {"data": ["gimbap"], "contrasts": ["bibimbap"]},
+        "fq504": {"data": ["ramyeon"], "contrasts": ["udon"]},
+        "fq505": {"data": ["pork-cutlet"], "contrasts": ["bulgogi"]},
+        "fq506": "tteokbokki",
+        "fq507": "dumplings",
+        "fq508": {"data": ["udon"], "contrasts": ["ramyeon"]},
+        "fq509": {"data": ["bulgogi"], "contrasts": ["pork-cutlet"]},
+        "fq512": ["sandwich", "bread"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "food",
+      "direction": "en-ko",
+      "pool": "drinks",
+      "items": {
+        "fq513": "green-tea",
+        "fq514": {
+          "data": ["iced-coffee"],
+          "contrasts": ["coffee"],
+          "note": "아이스커피 specifies iced coffee. 커피 alone does not specify the temperature.",
+          "feedback": {"units": ["lex:coffee"]}
+        },
+        "fq515": {"data": ["water"], "contrasts": ["milk"]}
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "food",
+      "direction": "en-ko",
+      "pool": "fruit",
+      "items": {
+        "fq516": ["tomato", "banana"],
+        "fq517": ["banana", "tomato"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "food",
+      "direction": "ko-en",
+      "pool": "service-phrases",
+      "items": {
+        "fq518": {
+          "data": ["welcome", "nice-to-meet"],
+          "prompt": "How is 어서 오세요 used when a customer enters?",
+          "contrasts": ["nice-to-meet"]
+        },
+        "fq519": "offer-order",
+        "fq520": "wait-moment",
+        "fq521": {
+          "data": ["call-server"],
+          "prompt": "A customer calls a server. What does 여기요 mean here?",
+          "note": "When handing something over, 여기요 can mean \"Here you are\"."
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "actions",
+      "direction": "ko-en",
+      "items": {
+        "fq522": {
+          "data": ["like", "eat", "drink", "buy", "cook", "good"],
+          "contrasts": ["good"],
+          "note": "좋아하다 means to like something. 좋다 describes something as good.",
+          "feedback": {"units": ["lex:good"]}
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "numbers",
+      "direction": "en-ko",
+      "pool": "native-digits",
+      "items": {
+        "fq523": "native-1",
+        "fq524": "native-2",
+        "fq525": {"data": ["native-3"], "contrasts": ["native-4"]},
+        "fq526": {"data": ["native-4"], "contrasts": ["native-3"]},
+        "fq527": {"data": ["native-5"], "contrasts": ["native-6"]},
+        "fq528": {"data": ["native-6"], "contrasts": ["native-5", "native-8"]},
+        "fq529": "native-7",
+        "fq530": {"data": ["native-8"], "contrasts": ["native-6"]},
+        "fq531": "native-9",
+        "fq532": "native-10"
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "numbers",
+      "direction": "ko-en",
+      "pool": ["count-item", "count-bottle", "count-cup", "count-bowl"],
+      "items": {
+        "fq533": {
+          "data": ["count-item"],
+          "prompt": "What is 개 counting in 사과 세 개?",
+          "feedback": {"units": ["lex:apple", "lex:native-3"]}
+        },
+        "fq534": {
+          "data": ["count-bottle"],
+          "prompt": "What is 병 counting in 콜라 두 병?",
+          "feedback": {"units": ["lex:cola", "lex:native-2"]}
+        },
+        "fq535": {
+          "data": ["count-cup"],
+          "prompt": "What is 잔 counting in 커피 한 잔?",
+          "feedback": {"units": ["lex:coffee", "lex:native-1"]}
+        },
+        "fq536": {
+          "data": ["count-bowl"],
+          "prompt": "What is 그릇 counting in 비빔밥 두 그릇?",
+          "feedback": {"units": ["lex:bibimbap", "lex:native-2"]}
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "food",
+      "direction": "ko-en",
+      "tier": 3,
+      "pool": "extra-meals",
+      "items": {
+        "fq537": {
+          "data": ["cold-noodles", "gimbap"],
+          "contrasts": ["ramyeon", "udon"]
+        },
+        "fq538": {"data": ["burger"], "contrasts": ["sandwich"]},
+        "fq539": {"data": ["pizza"], "contrasts": ["spaghetti"]},
+        "fq540": {"data": ["spaghetti"], "contrasts": ["udon"]},
+        "fq541": {
+          "data": ["cookie"],
+          "pool": ["bread", "sandwich", "cake", "candy", "chocolate"]
+        },
+        "fq545": {
+          "data": ["fried-chicken", "bulgogi"],
+          "contrasts": ["pork-cutlet"]
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "food",
+      "direction": "ko-en",
+      "tier": 3,
+      "pool": "tea-and-drinks",
+      "items": {
+        "fq542": {"data": ["black-tea"], "contrasts": ["green-tea", "citron-tea"]},
+        "fq543": {"data": ["citron-tea"], "contrasts": ["green-tea", "black-tea"]},
+        "fq544": {
+          "data": ["soda", "beer", "water"],
+          "contrasts": ["cola"],
+          "note": "사이다 usually means a clear lemon-lime soda in Korea."
+        }
+      }
+    },
+    {
+      "rule": "quantity.native",
+      "category": "numbers",
+      "exam": "numbers",
+      "items": {
+        "nu501": {
+          "prompt": "Order one gimbap without adding a counter.\n김밥 (   ) 주세요.",
+          "choices": ["하나", "한", "일", "둘", "두"],
+          "contrasts": ["한", "일"],
+          "requires": ["lex:native-1"],
+          "presentation": {"units": ["request.order"]},
+          "feedback": {
+            "units": ["lex:native-1", "lex:gimbap", "lex:count-item", "quantity.short"]
+          },
+          "explanation": [
+            "> 김밥 ++하나++ 주세요. - One gimbap, please.",
+            "\nWith the counter 개, the same quantity is 한 개."
+          ]
+        },
+        "nu502": {
+          "prompt": "Order two coffees without a counter.\n커피 (   ) 주세요.",
+          "choices": ["둘", "두", "이", "셋", "세"],
+          "contrasts": ["두", "이"],
+          "requires": ["lex:native-2"],
+          "presentation": {"units": ["request.order"]},
+          "feedback": {
+            "units": ["lex:native-2", "lex:coffee", "lex:count-cup", "quantity.short"]
+          },
+          "explanation": [
+            "> 커피 ++둘++ 주세요. - Two coffees, please.",
+            "\nWith 잔, the same order is 커피 두 잔 주세요."
+          ]
+        },
+        "nu503": {
+          "prompt": "Order three sandwiches without a counter.\n샌드위치 (   ) 주세요.",
+          "choices": ["셋", "세", "삼", "둘", "넷"],
+          "contrasts": ["세", "삼"],
+          "requires": ["lex:native-3"],
+          "presentation": {"units": ["request.order"]},
+          "feedback": {"units": ["lex:native-3", "lex:sandwich", "quantity.short"]},
+          "explanation": [
+            "> 샌드위치 ++셋++ 주세요. - Three sandwiches, please.",
+            "\n세 needs a following counter in this pattern."
+          ]
+        },
+        "nu504": {
+          "prompt": "Order four green teas without a counter.\n녹차 (   ) 주세요.",
+          "choices": ["넷", "네", "사", "셋", "다섯"],
+          "contrasts": ["네", "사"],
+          "requires": ["lex:native-4"],
+          "presentation": {"units": ["request.order"]},
+          "feedback": {
+            "units": ["lex:native-4", "lex:green-tea", "lex:count-cup", "quantity.short"]
+          },
+          "explanation": [
+            "> 녹차 ++넷++ 주세요. - Four green teas, please.",
+            "\nWith 잔, say 네 잔."
+          ]
+        },
+        "nu505": {
+          "prompt": "How many servings are requested?\n라면 셋 주세요.",
+          "choices": ["3", "2", "4", "5", "6"],
+          "requires": ["lex:native-3", "lex:ramyeon"],
+          "presentation": {"units": ["request.order"]},
+          "feedback": {"units": ["lex:native-3", "lex:ramyeon"]},
+          "explanation": "셋 is three. The customer is requesting three servings of ramyeon."
+        }
+      }
+    },
+    {
+      "rule": "quantity.short",
+      "category": "numbers",
+      "exam": "numbers",
+      "pool": "short-numbers",
+      "items": {
+        "nu506": {
+          "prompt": "One bowl of bibimbap: 비빔밥 (   ) 그릇",
+          "choices": ["한", "하나", "일"],
+          "contrasts": ["하나", "일"],
+          "requires": ["lex:native-1"],
+          "feedback": {"units": ["lex:bibimbap", "lex:count-bowl"]},
+          "explanation": "> 하나 → ++한++ 그릇 - one bowl"
+        },
+        "nu507": {
+          "prompt": "Two bottles of water: 물 (   ) 병",
+          "choices": ["두", "둘", "이"],
+          "contrasts": ["둘", "이"],
+          "requires": ["lex:native-2"],
+          "feedback": {"units": ["lex:water", "lex:count-bottle"]},
+          "explanation": "> 둘 → ++두++ 병 - two bottles"
+        },
+        "nu508": {
+          "prompt": "Three apples: 사과 (   ) 개",
+          "choices": ["세", "셋", "삼"],
+          "contrasts": ["셋", "삼"],
+          "requires": ["lex:native-3"],
+          "feedback": {"units": ["lex:apple", "lex:count-item"]},
+          "explanation": "> 셋 → ++세++ 개 - three items"
+        },
+        "nu509": {
+          "prompt": "Four cups of coffee: 커피 (   ) 잔",
+          "choices": ["네", "넷", "사"],
+          "contrasts": ["넷", "사"],
+          "requires": ["lex:native-4"],
+          "feedback": {"units": ["lex:coffee", "lex:count-cup"]},
+          "explanation": "> 넷 → ++네++ 잔 - four cups"
+        },
+        "nu510": {
+          "prompt": "Five bananas: 바나나 (   ) 개",
+          "choices": ["다섯", "오", "일곱"],
+          "contrasts": ["오", "여섯"],
+          "requires": ["lex:native-5"],
+          "feedback": {"units": ["lex:banana", "lex:native-5", "lex:count-item"]},
+          "explanation": "> 다섯 → ++다섯++ 개 - five items"
+        },
+        "nu511": {
+          "prompt": "Six glasses of juice: 주스 (   ) 잔",
+          "choices": ["여섯", "육", "여덟"],
+          "contrasts": ["육", "여덟"],
+          "requires": ["lex:native-6"],
+          "feedback": {"units": ["lex:juice", "lex:native-6", "lex:count-cup"]},
+          "explanation": "> 여섯 → ++여섯++ 잔 - six glasses"
+        }
+      }
+    },
+    {
+      "rule": "quantity.counter",
+      "category": "numbers",
+      "exam": "numbers",
+      "pool": "servings",
+      "items": {
+        "ct501": {
+          "prompt": "Count individual apples: 사과 세 (   )",
+          "choices": ["개"],
+          "requires": ["lex:count-item"],
+          "feedback": {"units": ["lex:count-item", "lex:apple", "lex:native-3"]},
+          "explanation": "> 사과 세 ++개++ - three apples"
+        },
+        "ct502": {
+          "prompt": "Count two sealed bottles of cola: 콜라 두 (   )",
+          "choices": ["병"],
+          "requires": ["lex:count-bottle"],
+          "feedback": {"units": ["lex:count-bottle", "lex:cola", "lex:native-2"]},
+          "explanation": "> 콜라 두 ++병++ - two bottles of cola"
+        },
+        "ct503": {
+          "prompt": "Count two glasses of poured cola: 콜라 두 (   )",
+          "choices": ["잔"],
+          "requires": ["lex:count-cup"],
+          "feedback": {
+            "units": ["lex:count-cup", "lex:count-bottle", "lex:cola", "lex:native-2"]
+          },
+          "explanation": [
+            "> 콜라 두 ++잔++ - two glasses of cola",
+            "\n> 콜라 두 ==병== - two bottles of cola",
+            "\nThe drink stays the same. The container changes."
+          ]
+        },
+        "ct504": {
+          "prompt": "Count three bowls of ramyeon: 라면 세 (   )",
+          "choices": ["그릇"],
+          "requires": ["lex:count-bowl"],
+          "feedback": {"units": ["lex:count-bowl", "lex:ramyeon", "lex:native-3"]},
+          "explanation": "> 라면 세 ++그릇++ - three bowls of ramyeon"
+        },
+        "ct505": {
+          "prompt": "Count four cups of green tea: 녹차 네 (   )",
+          "choices": ["잔"],
+          "requires": ["lex:count-cup"],
+          "feedback": {"units": ["lex:green-tea", "lex:count-cup", "lex:native-4"]},
+          "explanation": "> 녹차 네 ++잔++ - four cups of green tea"
+        },
+        "ct506": {
+          "prompt": "Count five bottles of beer: 맥주 다섯 (   )",
+          "choices": ["병"],
+          "requires": ["lex:count-bottle", "lex:native-5"],
+          "feedback": {"units": ["lex:beer", "lex:count-bottle", "lex:native-5"]},
+          "explanation": "> 맥주 다섯 ++병++ - five bottles of beer"
+        },
+        "ct507": {
+          "prompt": "Count eight individual oranges: 오렌지 여덟 (   )",
+          "choices": ["개"],
+          "requires": ["lex:count-item", "lex:native-8"],
+          "feedback": {"units": ["lex:orange", "lex:count-item", "lex:native-8"]},
+          "explanation": "> 오렌지 여덟 ++개++ - eight oranges"
+        },
+        "ct508": {
+          "prompt": "Count one bowl of udon: 우동 한 (   )",
+          "choices": ["그릇"],
+          "requires": ["lex:count-bowl"],
+          "feedback": {"units": ["lex:udon", "lex:count-bowl", "lex:native-1"]},
+          "explanation": "> 우동 한 ++그릇++ - one bowl of udon"
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "numbers",
+      "exam": "numbers",
+      "requires": ["quantity.short", "quantity.counter"],
+      "items": {
+        "ct509": {
+          "prompt": "Which phrase means exactly four bottles of water?",
+          "choices": ["물 네 병", "물 네 잔", "물 세 병", "물 넷 병", "물 두 잔"],
+          "choiceGloss": [
+            "Four bottles of water", "Four glasses of water",
+            "Three bottles of water", "Incorrect form of four before a counter",
+            "Two glasses of water"
+          ],
+          "contrasts": ["물 네 잔", "물 넷 병"],
+          "coverage": ["native-counting", "bottle-and-glass"],
+          "feedback": {
+            "units": [
+              "quantity.short", "quantity.counter", "lex:count-bottle",
+              "lex:native-4", "lex:water"
+            ]
+          },
+          "explanation": [
+            "Use 네 before a counter and 병 for bottles.",
+            "\n> 물 ++네 병++ - four bottles of water"
+          ]
+        },
+        "ct510": {
+          "prompt": [
+            "Choose the counters for two bowls of bibimbap and one cup of coffee.",
+            "\n비빔밥 두 (   )하고 커피 한 (   ) 주세요."
+          ],
+          "choices": ["그릇 / 잔", "잔 / 그릇", "그릇 / 병", "개 / 잔", "병 / 개"],
+          "contrasts": ["잔 / 그릇", "그릇 / 병"],
+          "coverage": ["native-counting", "combined-order"],
+          "presentation": {"units": ["join.nouns", "request.order"]},
+          "feedback": {
+            "units": ["quantity.counter", "lex:count-bowl", "lex:count-cup"]
+          },
+          "explanation": [
+            "Match each counter to its own item.",
+            "\n> 비빔밥 두 ++그릇++하고 커피 한 ++잔++ 주세요."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "request.order",
+      "category": "food",
+      "items": {
+        "or501": {
+          "prompt": "Ask the server for one cup of coffee.",
+          "choices": [
+            "커피 한 잔 주세요.",
+            "커피 한 잔 마셔요.",
+            "커피 한 잔 마시고 싶어요.",
+            "커피 두 잔 주세요."
+          ],
+          "choiceGloss": [
+            "One cup of coffee, please.",
+            "I drink a cup of coffee.",
+            "I want to drink a cup of coffee.",
+            "Two cups of coffee, please."
+          ],
+          "choiceRefs": {
+            "커피 한 잔 마시고 싶어요.": {
+              "presentation": {"units": ["desire.form"]}
+            }
+          },
+          "requires": ["lex:coffee", "lex:count-cup"],
+          "feedback": {"units": ["lex:coffee", "lex:count-cup", "lex:native-1"]},
+          "explanation": [
+            "한 잔 specifies one cup. 주세요 makes a direct request.",
+            "Stating that you want coffee is different from asking the server for it."
+          ]
+        },
+        "or502": {
+          "prompt": "Ask for two bowls of bibimbap.",
+          "choices": [
+            "비빔밥 두 그릇 주세요.",
+            "비빔밥 한 그릇 주세요.",
+            "라면 두 그릇 주세요.",
+            "비빔밥 두 그릇 먹어요.",
+            "비빔밥 세 그릇 주세요."
+          ],
+          "choiceGloss": [
+            "Two bowls of bibimbap, please.",
+            "One bowl of bibimbap, please.",
+            "Two bowls of ramyeon, please.",
+            "I eat two bowls of bibimbap.",
+            "Three bowls of bibimbap, please."
+          ],
+          "contrasts": ["비빔밥 두 그릇 먹어요.", "라면 두 그릇 주세요."],
+          "requires": ["lex:bibimbap", "quantity.short", "quantity.counter"],
+          "feedback": {"units": ["lex:bibimbap", "lex:native-2", "lex:count-bowl"]},
+          "explanation": "> 비빔밥 ++두 그릇++ 주세요. - Two bowls of bibimbap, please."
+        },
+        "or503": {
+          "prompt": "What is the customer asking for?\n콜라 세 병 주세요.",
+          "choices": [
+            "Three bottles of cola", "Three glasses of cola",
+            "Two bottles of cola", "Three bottles of beer",
+            "Four glasses of cola"
+          ],
+          "contrasts": ["Three glasses of cola", "Two bottles of cola"],
+          "requires": ["lex:cola", "lex:count-bottle"],
+          "feedback": {"units": ["lex:cola", "lex:native-3", "lex:count-bottle"]},
+          "explanation": "> 콜라 ==세 병== 주세요. - Three bottles of cola, please."
+        },
+        "or504": {
+          "prompt": [
+            "Use the direct request meaning \"please give me\".",
+            "\n가: 뭐 드릴까요?\n나: 김밥 하나 (   )."
+          ],
+          "choices": ["주세요", "먹어요", "사요", "있어요", "마셔요"],
+          "choiceGloss": [
+            "Please give me", "Eat", "Buy", "Have or be present", "Drink"
+          ],
+          "requires": ["lex:offer-order", "lex:gimbap"],
+          "feedback": {"units": ["lex:offer-order", "lex:gimbap", "lex:native-1"]},
+          "explanation": "> 김밥 하나 ++주세요++. - One gimbap, please."
+        },
+        "or505": {
+          "prompt": "Order one gimbap and two bowls of ramyeon.",
+          "choices": [
+            "김밥 하나하고 라면 두 그릇 주세요.",
+            "김밥 하나하고 라면 두 그릇 있어요.",
+            "김밥 하나하고 라면 한 그릇 주세요.",
+            "김밥 하나하고 우동 두 그릇 주세요."
+          ],
+          "choiceGloss": [
+            "One gimbap and two bowls of ramyeon, please.",
+            "There is one gimbap and two bowls of ramyeon.",
+            "One gimbap and one bowl of ramyeon, please.",
+            "One gimbap and two bowls of udon, please."
+          ],
+          "requires": ["quantity.native", "quantity.short", "join.nouns"],
+          "feedback": {
+            "units": [
+              "join.nouns", "lex:gimbap", "lex:ramyeon", "lex:count-bowl", "lex:have"
+            ]
+          },
+          "explanation": [
+            "하나 counts the gimbap. 두 그릇 counts the ramyeon.",
+            "주세요 requests the food. 있어요 states what is available.",
+            "\n> 김밥 ==하나==하고 라면 ==두 그릇== 주세요."
+          ]
+        },
+        "or511": {
+          "example": "order:tea-and-cola:interpretation",
+          "prompt": [
+            "녹차 두 잔하고 콜라 한 병 주세요.",
+            "\nWhich order should the server bring?"
+          ],
+          "choices": [
+            "Two cups of green tea and one bottle of cola",
+            "One cup of green tea and two bottles of cola",
+            "Two bottles of green tea and one glass of cola",
+            "Two cups of green tea and one glass of cola",
+            "One cup of green tea and one bottle of cola"
+          ],
+          "contrasts": [
+            "One cup of green tea and two bottles of cola",
+            "Two cups of green tea and one glass of cola"
+          ],
+          "requires": ["join.nouns", "quantity.short", "quantity.counter"],
+          "presentation": {"units": ["join.nouns"]},
+          "feedback": {
+            "units": [
+              "lex:green-tea", "lex:cola", "lex:count-cup", "lex:count-bottle",
+              "lex:native-1", "lex:native-2"
+            ]
+          },
+          "explanation": [
+            "Split the order at 하고. Each quantity follows its own drink.",
+            "\n> 녹차 ==두 잔== - two cups of green tea",
+            "\n> 콜라 ==한 병== - one bottle of cola"
+          ]
+        }
+      }
+    },
+    {
+      "rule": "service.exchange",
+      "category": "food",
+      "items": {
+        "or506": {
+          "prompt": "A customer has just entered. Which expression welcomes them?",
+          "choices": [
+            "어서 오세요.", "뭐 드릴까요?", "여기요.", "잠깐만 기다리세요."
+          ],
+          "choiceLex": ["welcome", "offer-order", "call-server", "wait-moment"],
+          "requires": ["lex:welcome"],
+          "explanation": "어서 오세요 is a welcome, not a question about the order."
+        },
+        "or507": {
+          "prompt": "The server is ready to take an order. What can they ask?",
+          "choices": [
+            "뭐 드릴까요?", "어디에 가요?", "이름이 뭐예요?", "지금 뭐 해요?"
+          ],
+          "choiceGloss": [
+            "What can I get you?", "Where are you going?",
+            "What is your name?", "What are you doing now?"
+          ],
+          "requires": ["lex:offer-order"],
+          "feedback": {"units": ["lex:offer-order"]},
+          "explanation": "드릴까요 asks what the server can offer the customer."
+        },
+        "or508": {
+          "prompt": "The order will take a moment. Ask the customer to wait.",
+          "choices": [
+            "잠깐만 기다리세요.", "어서 오세요.", "뭐 드릴까요?", "여기요."
+          ],
+          "choiceLex": ["wait-moment", "welcome", "offer-order", "call-server"],
+          "requires": ["lex:wait-moment"],
+          "feedback": {"units": ["lex:wait"]},
+          "explanation": "잠깐만 means just a moment. 기다리세요 asks someone to wait."
+        },
+        "or509": {
+          "prompt": [
+            "You are seated and want to get the server's attention.",
+            "Which expression calls them over?"
+          ],
+          "choices": [
+            "여기요.", "어서 오세요.", "잠깐만 기다리세요.", "뭐 드릴까요?"
+          ],
+          "choiceLex": ["call-server", "welcome", "wait-moment", "offer-order"],
+          "requires": ["lex:call-server"],
+          "explanation": [
+            "Here 여기요 calls for attention.",
+            "When handing something to someone, it can mean \"Here you are\"."
+          ]
+        },
+        "or510": {
+          "prompt": [
+            "Choose the customer's reply that orders a drink, not a meal.",
+            "\n가: 뭐 드릴까요?\n나: (   )"
+          ],
+          "choices": [
+            "주스 한 잔 주세요.",
+            "우동 한 그릇 주세요.",
+            "김밥 하나 주세요.",
+            "뭐 드릴까요?",
+            "잠깐만 기다리세요."
+          ],
+          "choiceGloss": [
+            "One glass of juice, please.",
+            "One bowl of udon, please.",
+            "One gimbap, please.",
+            "What can I get you?",
+            "Please wait a moment."
+          ],
+          "contrasts": ["우동 한 그릇 주세요.", "뭐 드릴까요?"],
+          "requires": ["lex:juice", "request.order"],
+          "feedback": {
+            "units": ["request.order", "lex:offer-order", "lex:juice", "lex:count-cup"]
+          },
+          "explanation": [
+            "주스 is a drink. The other orders are for food.",
+            "The server asks 뭐 드릴까요? and the customer replies with a request."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "join.nouns",
+      "pool": "noun-links",
+      "presentation": {"units": ["request.order"]},
+      "items": {
+        "jn501": {
+          "data": [
+            "apple-banana",
+            "사과(   ) 바나나 주세요.",
+            "> 사과++하고++ 바나나 주세요. - Apples and bananas, please."
+          ],
+          "feedback": {"units": ["lex:apple", "lex:banana"]}
+        },
+        "jn502": {
+          "data": [
+            "coffee-tea",
+            "커피 한 잔(   ) 녹차 한 잔 주세요.",
+            [
+              "The first phrase ends with the counter 잔.",
+              "\n> 커피 한 잔++하고++ 녹차 한 잔 주세요.",
+              "\nOne cup of coffee and one cup of green tea, please."
+            ]
+          ],
+          "feedback": {"units": ["lex:coffee", "lex:green-tea", "lex:count-cup"]}
+        },
+        "jn503": {
+          "data": [
+            "rice-cakes-ramyeon",
+            "떡볶이 하나(   ) 라면 하나 주세요.",
+            [
+              "Attach 하고 to the end of the first ordered quantity.",
+              "\n> 떡볶이 하나++하고++ 라면 하나 주세요.",
+              "\nOne order of tteokbokki and one of ramyeon, please."
+            ]
+          ],
+          "feedback": {"units": ["lex:tteokbokki", "lex:ramyeon", "lex:native-1"]}
+        }
+      }
+    },
+    {
+      "rule": "also",
+      "pool": "particles",
+      "items": {
+        "jn504": {
+          "data": [
+            "cola-too",
+            "김밥 하나 주세요. 그리고 콜라(   ) 한 병 주세요.",
+            [
+              "The customer is adding cola to an existing order.",
+              "\n> 그리고 콜라++도++ 한 병 주세요.",
+              "\nAnd one bottle of cola too, please."
+            ]
+          ],
+          "contrasts": ["를", "는"],
+          "presentation": {"units": ["request.order"]},
+          "feedback": {"units": ["lex:cola", "lex:and", "lex:count-bottle"]}
+        },
+        "jn505": {
+          "data": [
+            "coffee-too",
+            "친구는 커피를 마셔요. 저(   ) 커피를 마셔요.",
+            [
+              "Both the friend and the speaker drink coffee.",
+              "\n> 저++도++ 커피를 마셔요.",
+              "\nI drink coffee too. Attach 도 to 저 to add the speaker."
+            ]
+          ],
+          "contrasts": ["는", "를"],
+          "feedback": {"units": ["lex:i-polite", "lex:coffee", "lex:drink"]}
+        }
+      }
+    },
+    {
+      "rule": "desire.form",
+      "category": "forms",
+      "exam": "present-forms",
+      "items": {
+        "ds501": {
+          "prompt": "Use 먹다 to say \"I want to eat\" in polite speech.",
+          "choices": ["먹고 싶어요", "먹어요", "먹었어요", "먹고 싶었어요"],
+          "choiceGloss": ["Want to eat", "Eat", "Ate", "Wanted to eat"],
+          "requires": ["lex:eat"],
+          "feedback": {"units": ["lex:eat"]},
+          "explanation": "> 먹~~다~~ → 먹++고 싶어요++"
+        },
+        "ds502": {
+          "prompt": "Use 마시다 to say \"I want to drink\", not \"I drink\".",
+          "choices": ["마시고 싶어요", "마셔요", "마셨어요", "먹고 싶어요"],
+          "choiceGloss": ["Want to drink", "Drink", "Drank", "Want to eat"],
+          "requires": ["lex:drink"],
+          "feedback": {"units": ["lex:drink"]},
+          "explanation": [
+            "> 마시~~다~~ → 마시++고 싶어요++",
+            "\nThe stem stays 마시. Do not start with 마셔요."
+          ]
+        },
+        "ds503": {
+          "prompt": "Say \"I want to go\" using 가다.",
+          "choices": ["가고 싶어요", "오고 싶어요", "가요", "갔어요", "사고 싶어요"],
+          "choiceGloss": [
+            "Want to go", "Want to come", "Go", "Went", "Want to buy"
+          ],
+          "contrasts": ["오고 싶어요", "가요"],
+          "requires": ["lex:go"],
+          "feedback": {"units": ["lex:go"]},
+          "explanation": "> 가~~다~~ → 가++고 싶어요++"
+        },
+        "ds504": {
+          "prompt": "Say \"I want to buy a bag\".\n저는 가방을 (   ).",
+          "choices": ["사고 싶어요", "사요", "샀어요", "보고 싶어요", "가고 싶어요"],
+          "choiceGloss": ["Want to buy", "Buy", "Bought", "Want to see", "Want to go"],
+          "contrasts": ["사요", "보고 싶어요"],
+          "requires": ["lex:buy", "lex:bag"],
+          "presentation": {"units": ["object.consonant"]},
+          "feedback": {"units": ["lex:bag", "lex:buy"]},
+          "explanation": [
+            "> 사~~다~~ → 사++고 싶어요++",
+            "\n> 저는 가방을 ++사고 싶어요++. - I want to buy a bag."
+          ]
+        },
+        "ds505": {
+          "prompt": "Choose the polite present desire form of 읽다.",
+          "choices": ["읽고 싶어요", "읽어요", "읽었어요", "읽고 싶었어요"],
+          "choiceGloss": ["Want to read", "Read", "Read in the past", "Wanted to read"],
+          "requires": ["lex:read"],
+          "feedback": {"units": ["lex:read"]},
+          "explanation": [
+            "Keep both written consonants in 읽.",
+            "\n> 읽~~다~~ → 읽++고 싶어요++"
+          ]
+        },
+        "ds506": {
+          "prompt": "Say \"I want to rest at home\".\n집에서 (   ).",
+          "choices": ["쉬고 싶어요", "쉬어요", "쉬었어요", "자고 싶어요"],
+          "choiceGloss": ["Want to rest", "Rest", "Rested", "Want to sleep"],
+          "requires": ["lex:home", "lex:rest"],
+          "presentation": {"units": ["location.action"]},
+          "feedback": {"units": ["lex:home", "lex:rest"]},
+          "explanation": "> 쉬~~다~~ → 쉬++고 싶어요++"
+        },
+        "ds507": {
+          "prompt": "Use 공부하다 to say \"I want to study\".",
+          "choices": [
+            "공부하고 싶어요", "공부해요", "공부했어요", "공부하고 싶었어요"
+          ],
+          "choiceGloss": ["Want to study", "Study", "Studied", "Wanted to study"],
+          "requires": ["lex:study"],
+          "feedback": {"units": ["lex:study", "lex:do"]},
+          "explanation": [
+            "Keep 하 before 고. The contraction 해 belongs to a different ending.",
+            "\n> 공부하~~다~~ → 공부하++고 싶어요++"
+          ]
+        },
+        "ds508": {
+          "prompt": "Which dictionary form supplies the action in 보고 싶어요?",
+          "choices": ["보다", "사다", "가다", "오다", "읽다"],
+          "choiceLex": ["see", "buy", "go", "come", "read"],
+          "requires": ["lex:see"],
+          "explanation": [
+            "Work backwards: remove 고 싶어요 and restore 다.",
+            "\n> 보~~고 싶어요~~ → 보++다++"
+          ]
+        }
+      }
+    },
+    {
+      "rule": "desire.reply",
+      "category": "actions",
+      "presentation": {"units": ["desire.form"]},
+      "items": {
+        "ds509": {
+          "prompt": [
+            "Give the reply that expresses a desire to eat dumplings.",
+            "\n뭐 먹고 싶어요?"
+          ],
+          "choices": [
+            "저는 만두를 먹고 싶어요.",
+            "저는 만두를 먹었어요.",
+            "저는 라면을 먹고 싶어요.",
+            "만두 하나 주세요."
+          ],
+          "choiceGloss": [
+            "I want to eat dumplings.",
+            "I ate dumplings.",
+            "I want to eat ramyeon.",
+            "One order of dumplings, please."
+          ],
+          "choiceRefs": {
+            "만두 하나 주세요.": {"presentation": {"units": ["request.order"]}}
+          },
+          "requires": ["lex:dumplings"],
+          "feedback": {"units": ["lex:dumplings", "lex:eat"]},
+          "explanation": [
+            "The question asks what you want to eat.",
+            "Choose 만두 with 먹고 싶어요, not a past event or an order."
+          ]
+        },
+        "ds510": {
+          "prompt": "Which reply names a destination?\n어디에 가고 싶어요?",
+          "choices": [
+            "저는 백화점에 가고 싶어요.",
+            "저는 가방을 사고 싶어요.",
+            "저는 집에서 쉬고 싶어요.",
+            "저는 커피를 마시고 싶어요."
+          ],
+          "choiceGloss": [
+            "I want to go to the department store.",
+            "I want to buy a bag.",
+            "I want to rest at home.",
+            "I want to drink coffee."
+          ],
+          "requires": ["lex:department-store", "lex:go"],
+          "presentation": {"units": ["location.destination"]},
+          "feedback": {"units": ["location.action", "lex:department-store", "lex:home"]},
+          "explanation": [
+            "The question asks where you want to go.",
+            "\n> 백화점++에++ 가고 싶어요. - I want to go to the department store.",
+            "\n집에서 names the place of an activity, not a destination."
+          ]
+        },
+        "ds511": {
+          "prompt": "Reply that you want juice rather than coffee.\n뭐 마시고 싶어요?",
+          "choices": [
+            "주스를 마시고 싶어요.",
+            "커피를 마시고 싶어요.",
+            "주스를 마셨어요.",
+            "커피를 사고 싶어요."
+          ],
+          "choiceGloss": [
+            "I want to drink juice.",
+            "I want to drink coffee.",
+            "I drank juice.",
+            "I want to buy coffee."
+          ],
+          "requires": ["lex:juice", "lex:drink"],
+          "feedback": {"units": ["lex:juice", "lex:drink"]},
+          "explanation": "Keep the requested drink 주스 and the desire 마시고 싶어요."
+        },
+        "ds512": {
+          "prompt": [
+            "Which question specifically asks what the speaker wants to buy?",
+            "\n저는 꽃을 사고 싶어요."
+          ],
+          "choices": [
+            "뭐 사고 싶어요?",
+            "뭐 먹고 싶어요?",
+            "어디에 가고 싶어요?",
+            "뭐 마시고 싶어요?",
+            "지금 뭐 해요?"
+          ],
+          "choiceGloss": [
+            "What do you want to buy?",
+            "What do you want to eat?",
+            "Where do you want to go?",
+            "What do you want to drink?",
+            "What are you doing now?"
+          ],
+          "contrasts": ["뭐 먹고 싶어요?", "어디에 가고 싶어요?"],
+          "requires": ["lex:buy"],
+          "feedback": {"units": ["lex:buy", "lex:flower"]},
+          "explanation": "> 꽃을 사고 싶어요. - I want to buy flowers."
+        },
+        "ds513": {
+          "example": "desire:drink:interpretation",
+          "prompt": [
+            "가: 뭐 마시고 싶어요?",
+            "\n나: 저는 녹차를 마시고 싶어요.",
+            "\nWhat does the second speaker say?"
+          ],
+          "choices": [
+            "I want to drink green tea.",
+            "One cup of green tea, please.",
+            "I drank green tea.",
+            "I want to buy green tea.",
+            "I want to drink coffee."
+          ],
+          "contrasts": ["One cup of green tea, please.", "I drank green tea."],
+          "requires": ["lex:green-tea", "lex:drink"],
+          "feedback": {
+            "units": ["lex:drink", "lex:green-tea", "request.order", "lex:count-cup"]
+          },
+          "explanation": [
+            "The reply states a preference. It does not place an order.",
+            "\n> 녹차를 ++마시고 싶어요++. - I want to drink green tea.",
+            "\n> 녹차 한 잔 ==주세요==. - One cup of green tea, please."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "object.consonant",
+      "pool": "particles",
+      "presentation": {"units": ["desire.form"]},
+      "items": {
+        "ob501": {
+          "data": [
+            "gimbap-desire",
+            "김밥(   ) 먹고 싶어요.",
+            "밥 ends with ==ㅂ==.\n> 김밥++을++ 먹고 싶어요. - I want to eat gimbap."
+          ],
+          "feedback": {"units": ["lex:gimbap", "lex:eat"]}
+        },
+        "ob502": {
+          "data": [
+            "water-desire",
+            "물(   ) 마시고 싶어요.",
+            "물 ends with ==ㄹ==.\n> 물++을++ 마시고 싶어요. - I want to drink water."
+          ],
+          "feedback": {"units": ["lex:water", "lex:drink"]}
+        }
+      }
+    },
+    {
+      "rule": "object.vowel",
+      "pool": "particles",
+      "presentation": {"units": ["desire.form"]},
+      "items": {
+        "ob503": {
+          "data": [
+            "apple-desire",
+            "사과(   ) 먹고 싶어요.",
+            "과 ends in a vowel.\n> 사과++를++ 먹고 싶어요. - I want to eat an apple."
+          ],
+          "feedback": {"units": ["lex:apple", "lex:eat"]}
+        },
+        "ob504": {
+          "data": [
+            "tea-desire",
+            "녹차(   ) 마시고 싶어요.",
+            "차 ends in a vowel.\n> 녹차++를++ 마시고 싶어요. - I want to drink green tea."
+          ],
+          "feedback": {"units": ["lex:green-tea", "lex:drink"]}
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "reading",
+      "kind": "reading",
+      "items": {
+        "rr501": {
+          "passage": "cafeteria-lunch",
+          "prompt": "피에르 씨는 오늘 뭐 먹었어요?",
+          "choices": ["비빔밥", "김밥", "우동", "라면", "만두"],
+          "choiceLex": ["bibimbap", "gimbap", "udon", "ramyeon", "dumplings"],
+          "contrasts": ["김밥"],
+          "requires": ["lex:today", "lex:bibimbap", "lex:eat"],
+          "coverage": ["reading:preference-versus-event"],
+          "presentation": {"units": ["location.action"]},
+          "feedback": {"units": ["lex:today", "lex:like", "lex:yesterday", "lex:gimbap"]},
+          "explanation": [
+            "Pierre likes gimbap and ate it yesterday.",
+            "\n> 오늘은 학생 식당에서 ==비빔밥을== 먹었어요.",
+            "\nToday he ate bibimbap at the student cafeteria."
+          ]
+        },
+        "rr502": {
+          "passage": "cafeteria-lunch",
+          "prompt": "What did Pierre drink at the coffee shop?",
+          "choices": [
+            "One iced coffee", "Two iced coffees", "One green tea",
+            "One glass of juice", "One bottle of cola"
+          ],
+          "contrasts": ["Two iced coffees"],
+          "requires": ["lex:iced-coffee", "lex:count-cup", "lex:drink"],
+          "coverage": ["reading:drink-and-quantity"],
+          "presentation": {"units": ["location.action"]},
+          "feedback": {
+            "units": ["lex:iced-coffee", "lex:native-1", "lex:count-cup"]
+          },
+          "explanation": [
+            "> 아이스커피를 ==한 잔== 마셨어요.",
+            "\nHe drank one cup of iced coffee."
+          ]
+        },
+        "rr503": {
+          "passage": "two-orders",
+          "prompt": "What did Kevin order? 주문했어요 means \"ordered\".",
+          "choices": [
+            "Two gimbap and a bottle of water",
+            "One gimbap and two bottles of water",
+            "One bowl of ramyeon and a bottle of cola",
+            "Two gimbap and a bottle of cola"
+          ],
+          "requires": ["join.nouns", "quantity.short", "lex:gimbap"],
+          "coverage": ["reading:person-and-order"],
+          "presentation": {"units": ["join.nouns"]},
+          "feedback": {
+            "units": ["lex:gimbap", "lex:water", "lex:count-bottle", "lex:count-item"]
+          },
+          "explanation": [
+            "> 케빈 씨는 ==김밥 두 개하고 물 한 병을== 주문했어요.",
+            "\n두 개 counts the gimbap. 한 병 counts the water."
+          ]
+        },
+        "rr504": {
+          "passage": "two-orders",
+          "prompt": [
+            "How many bottles did the two customers order altogether?",
+            "주문했어요 means \"ordered\"."
+          ],
+          "choices": ["2", "1", "3", "4", "5"],
+          "requires": ["lex:count-bottle", "quantity.counter"],
+          "coverage": ["reading:count-across-orders"],
+          "presentation": {"units": ["join.nouns"]},
+          "feedback": {"units": ["lex:count-bottle", "lex:cola", "lex:water", "lex:native-1"]},
+          "explanation": [
+            "Yoshi ordered 콜라 한 병. Kevin ordered 물 한 병.",
+            "Count only the bottles, not the bowls or individual food items."
+          ]
+        },
+        "rr505": {
+          "passage": "wanted-and-ate",
+          "prompt": [
+            "What did the speaker actually eat?",
+            "싶었어요 means \"wanted\", and 없었어요 means \"there was none\"."
+          ],
+          "choices": ["우동", "만두", "라면", "김밥", "불고기"],
+          "choiceLex": ["udon", "dumplings", "ramyeon", "gimbap", "bulgogi"],
+          "contrasts": ["만두", "라면"],
+          "requires": ["desire.form", "lex:udon", "lex:dumplings"],
+          "coverage": ["reading:desire-versus-event"],
+          "feedback": {"units": ["lex:eat", "lex:but", "lex:dumplings"]},
+          "explanation": [
+            "The speaker wanted dumplings but the restaurant had none.",
+            "\n> 그래서 ==우동을== 먹었어요. - So I ate udon."
+          ]
+        },
+        "rr506": {
+          "passage": "wanted-and-ate",
+          "prompt": "친구는 뭐 먹었어요?",
+          "choices": ["라면", "우동", "만두", "비빔밥", "김밥"],
+          "choiceLex": ["ramyeon", "udon", "dumplings", "bibimbap", "gimbap"],
+          "contrasts": ["우동", "만두"],
+          "requires": ["lex:friend", "lex:ramyeon", "lex:eat"],
+          "coverage": ["reading:change-of-person"],
+          "presentation": {"units": ["topic.vowel"]},
+          "feedback": {"units": ["lex:friend", "lex:eat"]},
+          "explanation": [
+            "The last sentence changes the topic to the friend.",
+            "\n> ==친구는== 라면을 먹었어요. - My friend ate ramyeon."
+          ]
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "actions",
+      "direction": "ko-en",
+      "tier": 3,
+      "items": {
+        "ax501": ["dance", "sing", "swim", "travel", "exercise", "rest"],
+        "ax502": ["swim", "wash-face", "shower", "hike", "dance", "travel"],
+        "ax503": ["travel", "hike", "swim", "dance", "shop", "exercise"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "ko-en",
+      "tier": 3,
+      "items": {
+        "ax504": ["music", "movie", "photo", "conversation", "book"]
+      }
+    },
+    {
+      "rule": "desire.form",
+      "category": "forms",
+      "exam": "present-forms",
+      "tier": 3,
+      "items": {
+        "ax505": {
+          "prompt": "Say \"I want to dance\" using 춤을 추다.",
+          "choices": [
+            "춤을 추고 싶어요", "수영하고 싶어요", "여행하고 싶어요",
+            "음악을 듣고 싶어요"
+          ],
+          "choiceGloss": [
+            "I want to dance", "I want to swim", "I want to travel",
+            "I want to listen to music"
+          ],
+          "requires": ["lex:dance"],
+          "feedback": {"units": ["lex:dance"]},
+          "explanation": "> 춤을 추~~다~~ → 춤을 추++고 싶어요++"
+        },
+        "ax506": {
+          "prompt": "Say \"I want to listen to music\" using 듣다.",
+          "choices": [
+            "음악을 듣고 싶어요", "음악을 사고 싶어요", "음악을 듣고 싶었어요",
+            "노래를 하고 싶어요"
+          ],
+          "choiceGloss": [
+            "I want to listen to music", "I want to buy music",
+            "I wanted to listen to music", "I want to sing"
+          ],
+          "requires": ["lex:music"],
+          "feedback": {"units": ["lex:music", "lex:listen"]},
+          "explanation": [
+            "Keep ㄷ before 고. The next ending starts with a consonant.",
+            "\n> 음악을 듣~~다~~ → 음악을 듣++고 싶어요++"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1244 @@
+{
+  "lesson": 6,
+  "rules": {
+    "time.at": {
+      "label": "Mark when an activity happens with 에",
+      "template": "completion",
+      "family": "time-expressions",
+      "answer": "에",
+      "instruction": "Mark when the activity happens",
+      "contrasts": ["에서"],
+      "teach": [
+        "Attach ++에++ to the end of a clock time or weekday.",
+        "It marks when the activity happens."
+      ]
+    },
+    "time.clock": {
+      "kind": "usage",
+      "label": "Read hours, minutes and half past",
+      "template": "custom",
+      "family": "number-systems",
+      "requires": ["lex:hour-clock", "lex:minute"],
+      "evidence": ["minutes", "period"],
+      "teach": [
+        "Use native Korean for the hour before 시.",
+        "Use Sino-Korean for the minutes before 분."
+      ],
+      "feedback": {"units": ["lex:hour-clock", "lex:minute"]}
+    },
+    "time.relative": {
+      "kind": "usage",
+      "label": "Work out a day relative to today",
+      "template": "custom",
+      "family": "time-expressions",
+      "requires": ["lex:today"],
+      "teach": [
+        "Start at the stated day for 오늘.",
+        "Count backwards for earlier days and forwards for later days."
+      ],
+      "feedback": {"units": ["lex:today"]}
+    },
+    "time.question": {
+      "kind": "usage",
+      "label": "Distinguish questions about time, day and place",
+      "template": "custom",
+      "family": "time-expressions",
+      "teach": [
+        "몇 시 asks for a clock time. 무슨 요일 asks for a day of the week.",
+        "언제 asks when more generally."
+      ],
+      "feedback": {
+        "units": ["lex:what-time", "lex:what-kind", "lex:day-of-week", "lex:when"]
+      }
+    },
+    "suggest.vowel": {
+      "label": "Make a suggestion after a vowel",
+      "template": "custom",
+      "family": "suggestions",
+      "teach": [
+        "Remove ~~다~~. For these vowel-ending stems, put ㄹ at the bottom",
+        "of the last stem syllable. Then add ++까요++."
+      ]
+    },
+    "suggest.consonant": {
+      "label": "Make a suggestion after a consonant other than ㄹ",
+      "template": "custom",
+      "family": "suggestions",
+      "teach": [
+        "For these regular stems ending in a consonant other than ㄹ,",
+        "remove ~~다~~ and add ++을까요++."
+      ]
+    },
+    "suggest.rieul": {
+      "label": "Make a suggestion with a stem already ending in ㄹ",
+      "template": "custom",
+      "family": "suggestions",
+      "teach": "Keep the final ㄹ and add ++까요++. Do not add another ㄹ or 을."
+    },
+    "suggest.reply": {
+      "kind": "usage",
+      "label": "Make and accept arrangements",
+      "template": "custom",
+      "family": "suggestions",
+      "teach": [
+        "Identify the proposed activity and the detail being agreed on.",
+        "An agreeing reply can use the polite present form for the plan."
+      ]
+    }
+  },
+  "pools": {
+    "time-markers": ["에", "에서", "을", "를", "하고", "이", "가"],
+    "weekdays": [
+      "monday", "tuesday", "wednesday", "thursday", "friday", "saturday", "sunday"
+    ],
+    "relative-days": ["day-before", "yesterday", "today", "tomorrow", "day-after"],
+    "day-parts": ["morning", "midday", "evening", "night"],
+    "routine-actions": [
+      "get-up", "wash-face", "brush-teeth", "eat-breakfast",
+      "eat-lunch", "eat-dinner", "sleep", "shower", "rest"
+    ],
+    "clock-units": ["hour-clock", "minute", "half-past", "day-of-week", "time"]
+  },
+  "passages": {
+    "six-week": [
+      "오늘은 금요일이에요. 월요일에 태권도를 배웠어요.",
+      "어제는 친구를 만났어요. 내일 오후 다섯 시에 영화를 봐요."
+    ],
+    "six-routine": [
+      "요시 씨는 보통 오전 일곱 시에 일어나요.",
+      "아홉 시에 한국어를 공부해요. 오후 한 시에 점심을 먹어요.",
+      "오후 세 시에 빨래해요. 오후 다섯 시에 숙제해요."
+    ],
+    "six-meeting": [
+      "피에르: 토요일에 같이 산에 갈까요?",
+      "\n제니퍼: 좋아요. 몇 시에 만날까요?",
+      "\n피에르: 오전 열 시에 만나요.",
+      "\n제니퍼: 어디에서 만날까요?",
+      "\n피에르: 기숙사 일 층에서 만나요."
+    ]
+  },
+  "groups": [
+    {
+      "template": "vocabulary",
+      "category": "actions",
+      "direction": "ko-en",
+      "pool": "routine-actions",
+      "items": {
+        "fq601": {"data": ["get-up"], "contrasts": ["sleep"]},
+        "fq602": {"data": ["eat-breakfast"], "contrasts": ["eat-lunch", "eat-dinner"]},
+        "fq603": {
+          "data": ["brush-teeth"],
+          "contrasts": ["wash-face", "shower"],
+          "note": "이를 닦다 means to brush one's teeth. 세수하다 means to wash one's face.",
+          "feedback": {"units": ["lex:wash-face"]}
+        },
+        "fq604": {"data": ["eat-lunch"], "contrasts": ["eat-breakfast", "eat-dinner"]},
+        "fq605": {"data": ["eat-dinner"], "contrasts": ["eat-breakfast", "eat-lunch"]}
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "actions",
+      "direction": "ko-en",
+      "items": {
+        "fq606": {
+          "data": ["good", "like", "rest", "meet", "see"],
+          "contrasts": ["like"],
+          "note": "좋다 describes something as good. 좋아하다 means to like it.",
+          "feedback": {"units": ["lex:like"]}
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "time",
+      "direction": "ko-en",
+      "items": {
+        "fq607": ["daily-routine", "homework-noun", "time", "class", "weekend"],
+        "fq608": ["homework-noun", "class", "daily-routine", "study-noun"],
+        "fq609": {
+          "data": ["time", "day-of-week", "minute", "half-past", "weekend", "hour-clock"],
+          "contrasts": ["hour-clock"],
+          "note": "시간 can refer to time or a duration in hours. 시 gives the hour on a clock.",
+          "feedback": {"units": ["lex:hour-clock"]}
+        },
+        "fq614": {
+          "data": ["weekday", "weekend", "day-of-week", "day-before", "day-after"],
+          "contrasts": ["weekend", "day-of-week"]
+        },
+        "fq615": {
+          "data": ["weekend", "weekday", "day-of-week", "tomorrow", "yesterday"],
+          "contrasts": ["weekday"]
+        },
+        "fq619": ["usually", "together", "today", "now", "tomorrow"],
+        "fq620": {
+          "data": ["when", "where", "what", "what-kind"],
+          "note": "언제 asks when. 어디 asks where.",
+          "feedback": {"units": ["lex:where"]}
+        },
+        "fq621": {
+          "data": ["what-time", "day-of-week", "time", "which-floor", "minute", "when"],
+          "contrasts": ["when"],
+          "note": "몇 시 asks specifically for a clock time. 언제 is more general.",
+          "feedback": {"units": ["lex:when"]}
+        },
+        "fq622": {
+          "data": ["am", "pm", "weekday", "weekend", "night"],
+          "contrasts": ["pm"]
+        },
+        "fq623": {
+          "data": ["pm", "am", "weekday", "weekend", "morning"],
+          "contrasts": ["am"]
+        },
+        "fq627": {
+          "data": ["day-of-week", "weekend", "weekday", "time", "minute"],
+          "contrasts": ["weekday"],
+          "note": "요일 names a day of the week. 평일 contrasts with the weekend.",
+          "feedback": {"units": ["lex:weekday"]}
+        },
+        "fq628": ["class", "homework-noun", "daily-routine", "exercise-noun"],
+        "fq629": ["evening-meal", "midday", "morning", "night", "eat-breakfast"],
+        "fq630": ["ask-time", "ask-day", "ask-name", "ask-nationality"],
+        "fq631": ["ask-day", "ask-time", "ask-name", "ask-nationality"]
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "time",
+      "direction": "ko-en",
+      "pool": "day-parts",
+      "items": {
+        "fq610": "morning",
+        "fq611": "midday",
+        "fq612": "evening",
+        "fq613": {
+          "data": ["night", "daytime"],
+          "prompt": "What part of the day does 밤 name?",
+          "contrasts": ["evening", "daytime"]
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "time",
+      "direction": "ko-en",
+      "pool": "relative-days",
+      "items": {
+        "fq616": {
+          "data": ["day-before"],
+          "contrasts": ["yesterday", "day-after"]
+        },
+        "fq617": {
+          "data": ["tomorrow"],
+          "contrasts": ["day-after", "yesterday"]
+        },
+        "fq618": {
+          "data": ["day-after"],
+          "contrasts": ["tomorrow", "day-before"]
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "time",
+      "direction": "ko-en",
+      "pool": "clock-units",
+      "items": {
+        "fq624": {
+          "data": ["hour-clock"],
+          "prompt": "What does 시 mark in 두 시?",
+          "contrasts": ["minute", "time"],
+          "feedback": {"units": ["lex:native-2"]}
+        },
+        "fq625": {
+          "data": ["minute"],
+          "prompt": "What unit does 분 represent in 십 분?",
+          "contrasts": ["hour-clock"],
+          "feedback": {"units": ["lex:sino-10"]}
+        },
+        "fq626": {
+          "data": ["half-past", "midday"],
+          "prompt": "What does 반 mean in 여덟 시 반?",
+          "contrasts": ["minute"],
+          "note": "> 여덟 시 반 - 8:30",
+          "feedback": {"units": ["lex:native-8", "lex:hour-clock"]}
+        }
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "time",
+      "direction": "en-ko",
+      "pool": "weekdays",
+      "items": {
+        "fq632": "monday",
+        "fq633": "tuesday",
+        "fq634": "wednesday",
+        "fq635": "thursday",
+        "fq636": "friday",
+        "fq637": "saturday",
+        "fq638": "sunday"
+      }
+    },
+    {
+      "template": "vocabulary",
+      "category": "words",
+      "direction": "ko-en",
+      "items": {
+        "fq639": ["together", "usually", "when", "today", "now"],
+        "fq640": {
+          "data": ["what-kind", "when", "where", "together"],
+          "prompt": "What does 무슨 do in 무슨 요일?",
+          "note": "> 무슨 요일 - what day of the week",
+          "feedback": {"units": ["lex:day-of-week"]}
+        },
+        "fq641": ["taekwondo", "fishing", "study-noun", "homework-noun", "class"]
+      }
+    },
+    {
+      "rule": "time.at",
+      "pool": "time-markers",
+      "items": {
+        "ta601": {
+          "data": [
+            "start-school",
+            "오전 여덟 시(   ) 학교에 가요.",
+            [
+              "The first 에 marks time. The second marks the destination.",
+              "\n> 오전 여덟 시++에++ 학교==에== 가요.",
+              "\nI go to school at eight in the morning."
+            ]
+          ],
+          "presentation": {"units": ["location.destination"]},
+          "feedback": {"units": ["lex:am", "lex:native-8", "lex:school"]}
+        },
+        "ta602": {
+          "data": [
+            "lunch-minutes",
+            "열두 시 사십 분(   ) 점심을 먹어요.",
+            [
+              "Put the particle after 분, at the end of the whole time.",
+              "\n> 열두 시 사십 분++에++ 점심을 먹어요.",
+              "\nI eat lunch at 12:40."
+            ]
+          ],
+          "feedback": {"units": ["lex:eat-lunch", "time.clock"]}
+        },
+        "ta603": {
+          "data": [
+            "meet-half-past",
+            "오후 두 시 반(   ) 친구를 만나요.",
+            [
+              "반 is part of the time, so 에 follows 반.",
+              "\n> 오후 두 시 반++에++ 친구를 만나요.",
+              "\nI meet a friend at 2:30 p.m."
+            ]
+          ],
+          "feedback": {"units": ["lex:half-past", "lex:pm", "lex:meet"]}
+        },
+        "ta604": {
+          "data": [
+            "exercise-day",
+            "토요일(   ) 운동해요.",
+            "> 토요일++에++ 운동해요. - I exercise on Saturday."
+          ],
+          "feedback": {"units": ["lex:saturday", "lex:exercise"]}
+        },
+        "ta605": {
+          "data": [
+            "two-class-days",
+            "월요일하고 목요일(   ) 한국어 수업이 있어요.",
+            [
+              "One marker after the second day can apply to the pair.",
+              "\n> 월요일하고 목요일++에++ 한국어 수업이 있어요.",
+              "\nI have Korean class on Monday and Thursday."
+            ]
+          ],
+          "presentation": {"units": ["join.nouns", "subject.consonant"]},
+          "feedback": {"units": ["lex:monday", "lex:thursday", "lex:class"]}
+        },
+        "ta606": {
+          "data": [
+            "ask-hour",
+            "몇 시(   ) 집에 가요?",
+            [
+              "> 몇 시++에++ 집에 가요? - What time do you go home?",
+              "\nCompare 몇 시예요? - What time is it?"
+            ]
+          ],
+          "presentation": {"units": ["location.destination"]},
+          "feedback": {"units": ["lex:what-time", "lex:ask-time", "lex:home"]}
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "grammar",
+      "exam": "particles-identity",
+      "items": {
+        "ta607": {
+          "target": "time.at",
+          "prompt": [
+            "Mark the time and then the place where the studying happens.",
+            "\n아홉 시(   ) 도서관(   ) 공부해요."
+          ],
+          "choices": ["에 / 에서", "에서 / 에", "에 / 에", "에서 / 에서"],
+          "requires": ["location.action"],
+          "feedback": {"units": ["location.action", "lex:library", "lex:native-9"]},
+          "explanation": [
+            "> 아홉 시++에++ 도서관++에서++ 공부해요.",
+            "\nI study at the library at nine.",
+            "The two uses of English at have different Korean markers."
+          ]
+        },
+        "ta608": {
+          "target": "time.at",
+          "prompt": [
+            "Which word normally takes 에 in this simple time expression?",
+            "\n(   )에 친구를 만나요."
+          ],
+          "choices": ["화요일", "오늘", "내일", "모레", "지금"],
+          "choiceLex": ["tuesday", "today", "tomorrow", "day-after", "now"],
+          "contrasts": ["오늘", "내일"],
+          "feedback": {"units": ["lex:today", "lex:tomorrow", "lex:meet"]},
+          "explanation": [
+            "> 화요일++에++ 친구를 만나요. - I meet a friend on Tuesday.",
+            "\nIn this pattern say 오늘 만나요 or 내일 만나요 without 에."
+          ]
+        },
+        "ta609": {
+          "prompt": [
+            "Choose the markers for the day, the destination and the object.",
+            "\n금요일(   ) 서점(   ) 가요. 책(   ) 사요."
+          ],
+          "choices": [
+            "에 / 에 / 을", "에 / 에서 / 을", "에서 / 에 / 을",
+            "에 / 에 / 를", "에서 / 에서 / 를"
+          ],
+          "contrasts": ["에서 / 에 / 을", "에 / 에서 / 을"],
+          "requires": ["time.at", "location.destination", "object.consonant"],
+          "coverage": ["time-expressions", "location-particles", "object-particles"],
+          "feedback": {
+            "units": ["time.at", "location.destination", "object.consonant"]
+          },
+          "explanation": [
+            "> 금요일++에++ 서점++에++ 가요. 책++을++ 사요.",
+            "\nOn Friday I go to the bookstore. I buy a book.",
+            "The day and destination both take 에. 책 ends with ㄱ."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "join.nouns",
+      "pool": "noun-links",
+      "items": {
+        "ta610": {
+          "data": [
+            "two-library-days",
+            "수요일(   ) 금요일에 도서관에 가요.",
+            [
+              "> 수요일++하고++ 금요일에 도서관에 가요.",
+              "\nI go to the library on Wednesday and Friday."
+            ]
+          ],
+          "presentation": {"units": ["time.at", "location.destination"]},
+          "feedback": {"units": ["lex:wednesday", "lex:friday", "lex:library"]}
+        },
+        "ta611": {
+          "data": [
+            "two-exercise-days",
+            "화요일(   ) 목요일에 체육관에서 운동해요.",
+            [
+              "> 화요일++하고++ 목요일에 체육관에서 운동해요.",
+              "\nI exercise at the gym on Tuesday and Thursday."
+            ]
+          ],
+          "presentation": {"units": ["time.at", "location.action"]},
+          "feedback": {
+            "units": ["lex:tuesday", "lex:thursday", "lex:gym", "lex:exercise"]
+          }
+        }
+      }
+    },
+    {
+      "rule": "time.clock",
+      "category": "time",
+      "exam": "time",
+      "items": {
+        "tc601": {
+          "evidence": "minutes",
+          "prompt": "Which reading means 2:05?",
+          "choices": ["두 시 오 분", "두 시 십 분", "다섯 시 이 분", "두 시 오십 분"],
+          "choiceGloss": ["2:05", "2:10", "5:02", "2:50"],
+          "contrasts": ["두 시 오십 분"],
+          "requires": ["lex:native-2", "lex:sino-5"],
+          "feedback": {"units": ["lex:native-2", "lex:sino-5"]},
+          "explanation": [
+            "> ==두 시== ++오 분++ - 2:05",
+            "\n둘 shortens to 두 before 시. Five minutes is 오 분, not 오십 분."
+          ]
+        },
+        "tc602": {
+          "evidence": "period",
+          "prompt": "What time is 오후 두 시 십 분 on a 24-hour clock?",
+          "choices": ["14:10", "02:10", "14:50", "12:10", "10:02"],
+          "contrasts": ["02:10", "14:50"],
+          "requires": ["lex:pm", "lex:native-2", "lex:sino-10"],
+          "feedback": {"units": ["lex:pm", "lex:native-2", "lex:sino-10"]},
+          "explanation": [
+            "두 시 is two o'clock. 오후 makes it 14:00.",
+            "십 분 adds ten minutes, giving 14:10."
+          ]
+        },
+        "tc603": {
+          "evidence": "minutes",
+          "prompt": "Which expression means the same time as 여덟 시 반?",
+          "choices": [
+            "여덟 시 삼십 분", "여덟 시 십오 분", "여덟 시 오십 분",
+            "일곱 시 삼십 분", "아홉 시 삼십 분"
+          ],
+          "choiceGloss": ["8:30", "8:15", "8:50", "7:30", "9:30"],
+          "contrasts": ["여덟 시 십오 분", "일곱 시 삼십 분"],
+          "requires": ["lex:half-past", "lex:native-8"],
+          "feedback": {"units": ["lex:half-past", "lex:native-8"]},
+          "explanation": "반 represents half an hour, the same as 삼십 분."
+        },
+        "tc604": {
+          "evidence": "minutes",
+          "prompt": "What time is it?\n지금 열한 시 사십오 분이에요.",
+          "choices": ["11:45", "11:15", "10:45", "12:45", "11:40"],
+          "contrasts": ["11:15", "11:40"],
+          "feedback": {"units": ["lex:native-10", "lex:native-1", "lex:sino-5"]},
+          "explanation": [
+            "열한 시 gives the hour, 11.",
+            "사십오 is four tens plus five, so the minutes are 45."
+          ]
+        },
+        "tc605": {
+          "evidence": "period",
+          "prompt": "Choose the complete reading of 18:15, including the time period.",
+          "choices": [
+            "오후 여섯 시 십오 분", "오전 여섯 시 십오 분",
+            "오후 여섯 시 오십 분", "오후 일곱 시 십오 분"
+          ],
+          "choiceGloss": ["6:15 p.m.", "6:15 a.m.", "6:50 p.m.", "7:15 p.m."],
+          "contrasts": ["오전 여섯 시 십오 분", "오후 여섯 시 오십 분"],
+          "requires": ["lex:pm", "lex:native-6"],
+          "feedback": {"units": ["lex:pm", "lex:native-6"]},
+          "explanation": [
+            "> ==오후 여섯 시== ++십오 분++ - 6:15 p.m.",
+            "\n십오 is 15. 오십 is 50."
+          ]
+        },
+        "tc606": {
+          "prompt": "Which sentence states the current time is 7:00?",
+          "choices": [
+            "지금 일곱 시예요.",
+            "지금 일곱 시 반이에요.",
+            "일곱 시에 가요.",
+            "지금 일곱 시 십 분이에요."
+          ],
+          "choiceGloss": [
+            "It is seven now.", "It is half past seven now.",
+            "I go at seven.", "It is ten past seven now."
+          ],
+          "requires": ["lex:native-7"],
+          "choiceRefs": {
+            "일곱 시에 가요.": {"presentation": {"units": ["time.at"]}}
+          },
+          "feedback": {"units": ["identity.vowel", "time.at", "lex:native-7"]},
+          "explanation": [
+            "시예요 identifies the time. 시에 marks when an event takes place.",
+            "There are no additional minutes in the requested time."
+          ]
+        },
+        "tc607": {
+          "evidence": "minutes",
+          "prompt": "Which pair gives the normal clock reading for 12:25?",
+          "choices": [
+            "열두 시 / 이십오 분", "열두 시 / 오십이 분",
+            "열한 시 / 이십오 분", "두 시 / 이십오 분"
+          ],
+          "choiceGloss": ["12:25", "12:52", "11:25", "2:25"],
+          "contrasts": ["열두 시 / 오십이 분"],
+          "feedback": {"units": ["lex:native-10", "lex:native-2"]},
+          "explanation": [
+            "열둘 becomes 열두 before 시.",
+            "이십오 means two tens plus five, not five tens plus two."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "time.relative",
+      "category": "time",
+      "exam": "time",
+      "items": {
+        "dy601": {
+          "prompt": "오늘은 금요일이에요. 내일은 무슨 요일이에요?",
+          "choices": ["토요일", "목요일", "일요일", "수요일", "월요일"],
+          "choiceLex": ["saturday", "thursday", "sunday", "wednesday", "monday"],
+          "contrasts": ["목요일", "일요일"],
+          "requires": ["lex:tomorrow", "lex:friday"],
+          "feedback": {"units": ["lex:tomorrow", "lex:friday"]},
+          "explanation": "Today is Friday. 내일 is one day later, Saturday."
+        },
+        "dy602": {
+          "prompt": "오늘은 월요일이에요. 어제는 무슨 요일이었어요?",
+          "choices": ["일요일", "화요일", "토요일", "금요일", "수요일"],
+          "choiceLex": ["sunday", "tuesday", "saturday", "friday", "wednesday"],
+          "contrasts": ["화요일", "토요일"],
+          "requires": ["lex:yesterday", "lex:monday"],
+          "feedback": {"units": ["lex:yesterday", "lex:monday"]},
+          "explanation": "The day before Monday is Sunday. 어제 means yesterday."
+        },
+        "dy603": {
+          "prompt": "오늘은 토요일이에요. 모레는 무슨 요일이에요?",
+          "choices": ["월요일", "일요일", "금요일", "화요일", "목요일"],
+          "choiceLex": ["monday", "sunday", "friday", "tuesday", "thursday"],
+          "contrasts": ["일요일", "목요일"],
+          "requires": ["lex:day-after", "lex:saturday"],
+          "feedback": {"units": ["lex:day-after", "lex:saturday"]},
+          "explanation": "From Saturday, tomorrow is Sunday. 모레 is Monday."
+        },
+        "dy604": {
+          "prompt": "오늘은 수요일이에요. 그저께는 무슨 요일이었어요?",
+          "choices": ["월요일", "화요일", "목요일", "금요일", "일요일"],
+          "choiceLex": ["monday", "tuesday", "thursday", "friday", "sunday"],
+          "contrasts": ["화요일", "금요일"],
+          "requires": ["lex:day-before", "lex:wednesday"],
+          "feedback": {"units": ["lex:day-before", "lex:wednesday"]},
+          "explanation": "Go back two days from Wednesday: Tuesday, then Monday."
+        },
+        "dy605": {
+          "prompt": [
+            "Today is Thursday. The class is on Saturday.",
+            "Which relative day names the class day?"
+          ],
+          "choices": ["모레", "내일", "오늘", "어제", "그저께"],
+          "choiceLex": ["day-after", "tomorrow", "today", "yesterday", "day-before"],
+          "contrasts": ["내일", "그저께"],
+          "requires": ["lex:day-after"],
+          "explanation": "Saturday is two days after Thursday, so it is 모레."
+        }
+      }
+    },
+    {
+      "rule": "time.question",
+      "category": "time",
+      "exam": "time",
+      "items": {
+        "tq601": {
+          "prompt": "Which question specifically asks for the current clock time?",
+          "choices": [
+            "지금 몇 시예요?",
+            "몇 시에 학교에 가요?",
+            "오늘은 무슨 요일이에요?",
+            "지금 어디에 있어요?"
+          ],
+          "choiceGloss": [
+            "What time is it now?", "What time do you go to school?",
+            "What day is it today?", "Where are you now?"
+          ],
+          "choiceRefs": {
+            "지금 몇 시예요?": {"feedback": {"units": ["lex:ask-time"]}},
+            "몇 시에 학교에 가요?": {
+              "presentation": {"units": ["time.at", "location.destination"]}
+            },
+            "오늘은 무슨 요일이에요?": {"feedback": {"units": ["lex:ask-day"]}},
+            "지금 어디에 있어요?": {"presentation": {"units": ["location.static"]}}
+          },
+          "explanation": "몇 시예요 asks what time it is, not when someone goes."
+        },
+        "tq602": {
+          "prompt": "Choose a reply giving the requested weekday.\n무슨 요일에 운동해요?",
+          "choices": [
+            "목요일에 운동해요.", "오전 열 시에 운동해요.",
+            "체육관에서 운동해요.", "친구하고 운동해요."
+          ],
+          "choiceGloss": [
+            "I exercise on Thursday.", "I exercise at 10 a.m.",
+            "I exercise at the gym.", "I exercise with a friend."
+          ],
+          "presentation": {"units": ["time.at"]},
+          "feedback": {"units": ["lex:thursday", "lex:exercise"]},
+          "explanation": "Only 목요일 names a day of the week."
+        },
+        "tq603": {
+          "prompt": "Which question asks specifically for the hour of lunch?",
+          "choices": [
+            "몇 시에 점심을 먹어요?",
+            "어디에서 점심을 먹어요?",
+            "무슨 요일에 점심을 먹어요?",
+            "뭐 먹고 싶어요?"
+          ],
+          "choiceGloss": [
+            "What time do you eat lunch?", "Where do you eat lunch?",
+            "What day do you eat lunch?", "What do you want to eat?"
+          ],
+          "choiceRefs": {
+            "어디에서 점심을 먹어요?": {"presentation": {"units": ["location.action"]}},
+            "뭐 먹고 싶어요?": {"presentation": {"units": ["desire.form"]}}
+          },
+          "feedback": {"units": ["lex:eat-lunch", "time.at"]},
+          "explanation": "The time of the activity is marked by 몇 시에."
+        },
+        "tq604": {
+          "prompt": "Which reply answers 언제 쇼핑해요? with a time, not a place?",
+          "choices": [
+            "주말에 쇼핑해요.", "백화점에서 쇼핑해요.",
+            "시장에서 쇼핑해요.", "시내에서 쇼핑해요."
+          ],
+          "choiceGloss": [
+            "I shop on the weekend.", "I shop at a department store.",
+            "I shop at a market.", "I shop downtown."
+          ],
+          "feedback": {"units": ["lex:weekend", "time.at", "location.action"]},
+          "explanation": "주말에 tells you when. The other replies tell you where."
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "actions",
+      "kind": "usage",
+      "exam": "contextual-application",
+      "items": {
+        "rt601": {
+          "target": "lex:get-up:ko-en",
+          "example": "routine:get-up:morning",
+          "prompt": "저는 보통 아침 일곱 시에 일어나요.\nWhat happens at seven?",
+          "choices": [
+            "The speaker gets up.", "The speaker has lunch.",
+            "The speaker goes to bed.", "The speaker goes to school."
+          ],
+          "presentation": {"units": ["time.at"]},
+          "feedback": {"units": ["lex:usually", "lex:morning", "lex:native-7"]},
+          "explanation": [
+            "> 일어나다 → ++일어나요++ - get up",
+            "\n보통 describes the speaker's usual routine."
+          ]
+        },
+        "rt602": {
+          "target": "lex:brush-teeth:ko-en",
+          "example": "routine:brush:after-breakfast",
+          "prompt": "아침을 먹어요. 그리고 이를 닦아요.\nWhat happens second?",
+          "choices": [
+            "Brushing teeth", "Eating breakfast", "Washing one's face",
+            "Getting up", "Taking a shower"
+          ],
+          "contrasts": ["Eating breakfast", "Washing one's face"],
+          "feedback": {"units": ["lex:eat-breakfast", "lex:and"]},
+          "explanation": [
+            "> 이를 닦아요. - I brush my teeth.",
+            "\n그리고 connects it to the preceding breakfast."
+          ]
+        },
+        "rt603": {
+          "target": "lex:wash-face:ko-en",
+          "example": "routine:wash-face:contrast",
+          "prompt": "세수해요. 그리고 아침을 먹어요.\nWhat happens before breakfast?",
+          "choices": [
+            "Washing one's face", "Brushing teeth", "Doing laundry",
+            "Cleaning the room", "Doing homework"
+          ],
+          "contrasts": ["Brushing teeth"],
+          "feedback": {"units": ["lex:eat-breakfast", "lex:and"]},
+          "explanation": "세수하다 specifically describes washing one's face."
+        },
+        "rt604": {
+          "target": "lex:sleep:ko-en",
+          "example": "routine:sleep:night",
+          "prompt": "밤 열한 시에 자요.\nWhat does the speaker do at 11 p.m.?",
+          "choices": ["Goes to bed", "Gets up", "Has dinner", "Does laundry"],
+          "presentation": {"units": ["time.at"]},
+          "feedback": {"units": ["lex:night"]},
+          "explanation": "> 자다 → ++자요++ - sleep or go to bed"
+        },
+        "rt605": {
+          "prompt": "Which sentence says the speaker watches TV after doing homework?",
+          "choices": [
+            "숙제해요. 그리고 텔레비전을 봐요.",
+            "텔레비전을 봐요. 그리고 숙제해요.",
+            "숙제해요. 그리고 영화를 봐요.",
+            "텔레비전을 봐요. 그리고 자요."
+          ],
+          "choiceGloss": [
+            "I do homework and then watch TV.",
+            "I watch TV and then do homework.",
+            "I do homework and then watch a movie.",
+            "I watch TV and then go to bed."
+          ],
+          "requires": ["lex:television", "lex:homework"],
+          "coverage": ["routine:sequence"],
+          "feedback": {"units": ["lex:and", "lex:television", "lex:homework"]},
+          "explanation": [
+            "The homework comes first. The second action is watching TV.",
+            "\n> 숙제해요. ++그리고++ 텔레비전을 봐요."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "suggest.vowel",
+      "category": "forms",
+      "exam": "present-forms",
+      "items": {
+        "su601": {
+          "prompt": "Use 가다 and the ending in 까요 to ask: Shall we go?",
+          "choices": ["갈까요?", "가요?", "갔어요?", "올까요?", "볼까요?"],
+          "choiceGloss": [
+            "Shall we go?", "Are we going?", "Did we go?",
+            "Shall we come?", "Shall we watch?"
+          ],
+          "contrasts": ["올까요?", "가요?"],
+          "feedback": {"units": ["lex:go"]},
+          "explanation": [
+            "> 가~~다~~ → 가 + ㄹ까요 → ++갈까요++?",
+            "\n가요? can also suggest going, but lacks the requested ending."
+          ]
+        },
+        "su602": {
+          "prompt": [
+            "Suggest watching a movie using 보다 and the ending in 까요.",
+            "\n같이 영화 (   )?"
+          ],
+          "choices": ["볼까요", "봐요", "봤어요", "갈까요", "살까요", "보을까요"],
+          "choiceGloss": [
+            "Shall we watch", "Watch or let's watch", "Watched",
+            "Shall we go", "Shall we buy", "Incorrect extra 을 after a vowel"
+          ],
+          "contrasts": ["봐요", "보을까요"],
+          "feedback": {"units": ["lex:movie", "lex:see", "lex:together"]},
+          "explanation": [
+            "> 보~~다~~ → ++볼까요++?",
+            "\n> 같이 영화 볼까요? - Shall we watch a movie together?",
+            "\n봐요 can also suggest watching in conversation.",
+            "It does not use the requested ending."
+          ]
+        },
+        "su603": {
+          "prompt": "Use 마시다 and the ending in 까요.\n커피를 (   )?",
+          "choices": ["마실까요", "마셔요", "마셨어요", "먹을까요", "살까요", "마시을까요"],
+          "choiceGloss": [
+            "Shall we drink", "Drink or let's drink", "Drank", "Shall we eat",
+            "Shall we buy", "Incorrect extra 을 after a vowel"
+          ],
+          "contrasts": ["마시을까요", "먹을까요"],
+          "feedback": {"units": ["lex:drink", "lex:coffee"]},
+          "explanation": [
+            "> 마시~~다~~ → 마++실까요++?",
+            "\nAdd the requested ending to 마시. The polite present 마셔요",
+            "can also suggest having coffee."
+          ]
+        },
+        "su604": {
+          "prompt": [
+            "Use 만나다 and the ending in 까요 to propose a meeting time.",
+            "\n몇 시에 (   )?"
+          ],
+          "choices": ["만날까요", "만나요", "만났어요", "갈까요", "올까요", "만나을까요"],
+          "choiceGloss": [
+            "Shall we meet", "Meet or let's meet", "Met",
+            "Shall we go", "Shall we come", "Incorrect extra 을 after a vowel"
+          ],
+          "contrasts": ["만나요", "만나을까요"],
+          "presentation": {"units": ["time.at"]},
+          "feedback": {"units": ["lex:meet", "lex:what-time"]},
+          "explanation": [
+            "> 만나~~다~~ → 만++날까요++?",
+            "\n> 몇 시에 만날까요? - What time shall we meet?",
+            "\n몇 시에 만나요? is also natural, but does not use the requested ending."
+          ]
+        },
+        "su605": {
+          "prompt": "Use 공부하다 to propose studying together.",
+          "choices": [
+            "같이 공부할까요?", "같이 공부했어요?",
+            "같이 운동할까요?", "같이 산책할까요?", "같이 공부하을까요?"
+          ],
+          "choiceGloss": [
+            "Shall we study together?", "Did we study together?",
+            "Shall we exercise together?", "Shall we take a walk together?",
+            "Incorrect extra 을 after 하"
+          ],
+          "contrasts": ["같이 공부하을까요?", "같이 공부했어요?"],
+          "feedback": {"units": ["lex:study", "lex:together"]},
+          "explanation": [
+            "> 공부하~~다~~ → 공부++할까요++?",
+            "\nUse 하, not the contracted present form 해."
+          ]
+        },
+        "su606": {
+          "prompt": "Which verb is the base of 살까요? in 서점에서 책을 살까요?",
+          "choices": ["사다", "읽다", "가다", "보다", "주다", "살다"],
+          "choiceLex": ["buy", "read", "go", "see", "give", "live"],
+          "contrasts": ["살다", "읽다"],
+          "presentation": {"units": ["location.action", "object.consonant"]},
+          "feedback": {"units": ["lex:bookstore", "lex:book", "lex:live"]},
+          "explanation": [
+            "> 사~~다~~ → ++살까요++?",
+            "\nThe speaker proposes buying a book at the bookstore.",
+            "살다 can also give 살까요, but living is not the action here."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "suggest.consonant",
+      "category": "forms",
+      "exam": "present-forms",
+      "items": {
+        "su607": {
+          "prompt": "Use 먹다 and the ending in 까요.\n점심을 (   )?",
+          "choices": ["먹을까요", "먹어요", "먹었어요", "마실까요", "볼까요", "먹까요"],
+          "choiceGloss": [
+            "Shall we eat", "Eat or let's eat", "Ate", "Shall we drink",
+            "Shall we watch", "Incorrect omission of 을 after 먹"
+          ],
+          "contrasts": ["먹까요", "마실까요"],
+          "feedback": {"units": ["lex:eat", "lex:eat-lunch"]},
+          "explanation": [
+            "> 먹~~다~~ → 먹++을까요++?",
+            "\n먹 ends with ㄱ, so the requested ending includes 을.",
+            "먹어요 can also suggest having lunch."
+          ]
+        },
+        "su608": {
+          "prompt": "Use 읽다 and the ending in 까요.\n책을 (   )?",
+          "choices": ["읽을까요", "읽어요", "읽었어요", "살까요", "찍을까요", "읽까요"],
+          "choiceGloss": [
+            "Shall we read", "Read or let's read", "Read in the past",
+            "Shall we buy", "Shall we take a picture",
+            "Incorrect omission of 을 after 읽"
+          ],
+          "contrasts": ["읽까요", "살까요"],
+          "feedback": {"units": ["lex:read", "lex:book"]},
+          "explanation": [
+            "읽 ends in the cluster ㄺ, not a single ㄹ.",
+            "\n> 읽~~다~~ → 읽++을까요++?",
+            "\n읽어요 can suggest reading, but lacks the requested ending."
+          ]
+        },
+        "su609": {
+          "prompt": "Use 찍다 and the ending in 까요.\n사진을 (   )?",
+          "choices": ["찍을까요", "볼까요", "찍었어요", "찍어요", "살까요", "찍까요"],
+          "choiceGloss": [
+            "Shall we take a photo", "Shall we look", "Took a photo",
+            "Take a photo or let's take a photo", "Shall we buy",
+            "Incorrect omission of 을 after 찍"
+          ],
+          "contrasts": ["찍까요", "볼까요"],
+          "feedback": {"units": ["lex:take-photo", "lex:photo", "lex:see"]},
+          "explanation": [
+            "> 찍~~다~~ → 찍++을까요++?",
+            "\n찍어요 can suggest taking a photo, but lacks the requested ending.",
+            "사진을 볼까요? suggests looking at a photograph."
+          ]
+        },
+        "su610": {
+          "tier": 3,
+          "prompt": "Use 받다 (to receive) and the ending in 까요.",
+          "choices": ["받을까요?", "받아요?", "받았어요?", "줄까요?", "받까요?"],
+          "choiceGloss": [
+            "Shall we receive it?", "Do we receive it?",
+            "Did we receive it?", "Shall we give it?",
+            "Incorrect omission of 을 after 받"
+          ],
+          "contrasts": ["받까요?", "줄까요?"],
+          "feedback": {"units": ["lex:receive"]},
+          "explanation": [
+            "> 받~~다~~ → 받++을까요++?",
+            "\nKeep ㄷ and add 을까요. 받아요? lacks the requested ending."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "suggest.rieul",
+      "category": "forms",
+      "exam": "present-forms",
+      "tier": 3,
+      "items": {
+        "su611": {
+          "prompt": "Use 만들다 (to make) and the ending in 까요.",
+          "choices": ["만들까요?", "만들어요?", "만들었어요?", "만들을까요?"],
+          "choiceGloss": [
+            "Shall we make it?", "Do we make it?", "Did we make it?",
+            "Incorrect extra 을 after ㄹ"
+          ],
+          "feedback": {"units": ["lex:make"]},
+          "explanation": [
+            "> 만들~~다~~ → 만들++까요++?",
+            "\n만들어요? is polite, but does not use the requested ending."
+          ]
+        },
+        "su612": {
+          "prompt": "Use 열다 and the ending in 까요 to suggest opening something.",
+          "choices": ["열까요?", "열을까요?", "열어요?", "닫을까요?"],
+          "choiceGloss": [
+            "Shall we open it?", "Incorrect extra 을 after ㄹ",
+            "Do we open it?", "Shall we close it?"
+          ],
+          "feedback": {"units": ["lex:open"]},
+          "explanation": [
+            "> 열~~다~~ → 열++까요++?",
+            "\n열어요? is polite, but does not use the requested ending."
+          ]
+        }
+      }
+    },
+    {
+      "rule": "suggest.reply",
+      "category": "reading",
+      "exam": "contextual-application",
+      "items": {
+        "ar601": {
+          "prompt": [
+            "Accept the suggestion and keep the same activity.",
+            "\n가: 같이 영화 볼까요?\n나: (   )"
+          ],
+          "choices": [
+            "네, 영화 봐요.", "네, 산에 가요.", "어제 영화를 봤어요.",
+            "네, 쇼핑해요."
+          ],
+          "choiceGloss": [
+            "Yes, let's watch a movie.", "Yes, let's go to the mountain.",
+            "I watched a movie yesterday.", "Yes, let's go shopping."
+          ],
+          "requires": ["suggest.vowel"],
+          "presentation": {"units": ["suggest.vowel"]},
+          "feedback": {"units": ["lex:movie", "lex:see"]},
+          "explanation": [
+            "The speaker suggests a movie. The reply accepts the same plan.",
+            "\n> 네, 영화 ++봐요++. - Yes, let's watch a movie."
+          ]
+        },
+        "ar602": {
+          "prompt": [
+            "Agree to meet at 10:30 a.m.",
+            "\n가: 몇 시에 만날까요?\n나: (   )"
+          ],
+          "choices": [
+            "오전 열 시 반에 만나요.", "오후 열 시 반에 만나요.",
+            "오전 열한 시 반에 만나요.", "오전 열 시에 만나요."
+          ],
+          "choiceGloss": [
+            "Let's meet at 10:30 a.m.", "Let's meet at 10:30 p.m.",
+            "Let's meet at 11:30 a.m.", "Let's meet at 10 a.m."
+          ],
+          "requires": ["time.clock", "time.at"],
+          "presentation": {"units": ["suggest.vowel", "time.at"]},
+          "feedback": {
+            "units": ["lex:am", "lex:native-10", "lex:half-past", "lex:meet"]
+          },
+          "explanation": "Keep all three clues: 오전 for a.m., 열 for ten and 반 for 30."
+        },
+        "ar603": {
+          "prompt": [
+            "The agreed meeting place is the first floor of the dormitory.",
+            "\n가: 어디에서 만날까요?\n나: (   )"
+          ],
+          "choices": [
+            "기숙사 일 층에서 만나요.", "기숙사 이 층에서 만나요.",
+            "도서관 일 층에서 만나요.", "오전 열 시에 만나요."
+          ],
+          "choiceGloss": [
+            "Let's meet on the first floor of the dormitory.",
+            "Let's meet on the second floor of the dormitory.",
+            "Let's meet on the first floor of the library.",
+            "Let's meet at 10 a.m."
+          ],
+          "requires": ["location.action", "location.floor"],
+          "presentation": {"units": ["suggest.vowel", "location.action"]},
+          "feedback": {"units": ["location.floor", "lex:dormitory", "lex:sino-1"]},
+          "explanation": [
+            "어디에서 asks where the meeting happens.",
+            "\n> 기숙사 일 층++에서++ 만나요."
+          ]
+        },
+        "ar604": {
+          "prompt": [
+            "Choose the question that asks which day to go to the park.",
+            "\n나: 일요일에 가요."
+          ],
+          "choices": [
+            "무슨 요일에 공원에 갈까요?",
+            "몇 시에 공원에 갈까요?",
+            "어디에서 만날까요?",
+            "무슨 요일에 영화를 볼까요?"
+          ],
+          "choiceGloss": [
+            "What day shall we go to the park?",
+            "What time shall we go to the park?",
+            "Where shall we meet?",
+            "What day shall we watch a movie?"
+          ],
+          "requires": ["time.question", "suggest.vowel"],
+          "presentation": {"units": ["time.at"]},
+          "feedback": {
+            "units": ["lex:sunday", "lex:park", "time.question", "suggest.vowel"]
+          },
+          "explanation": "일요일 names a day. The question must also keep 공원."
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "forms",
+      "kind": "context",
+      "exam": "past-forms",
+      "items": {
+        "pa601": {
+          "example": "past:routine:met-friend",
+          "prompt": [
+            "Report that you met a friend yesterday.",
+            "\n어제 오후 두 시에 친구를 (   )."
+          ],
+          "choices": ["만났어요", "만나요", "만날까요", "만나고 싶어요", "기다렸어요"],
+          "choiceGloss": [
+            "Met", "Meet", "Shall we meet", "Want to meet", "Waited for"
+          ],
+          "contrasts": ["만나요", "기다렸어요"],
+          "requires": ["lex:yesterday", "lex:meet", "time.at"],
+          "coverage": ["past.a-merge", "past-event-interpretation", "routine:meeting"],
+          "presentation": {"units": ["time.at", "object.vowel"]},
+          "choiceRefs": {
+            "만날까요": {"presentation": {"units": ["suggest.vowel"]}},
+            "만나고 싶어요": {"presentation": {"units": ["desire.form"]}}
+          },
+          "feedback": {"units": ["past.a-merge", "lex:meet", "lex:yesterday", "lex:pm"]},
+          "explanation": [
+            "어제 places the event in the past. The action is meeting, not waiting.",
+            "\n> 어제 오후 두 시에 친구를 ++만났어요++.",
+            "\nI met a friend at 2 p.m. yesterday."
+          ]
+        },
+        "pa602": {
+          "example": "past:routine:laundry-before-homework",
+          "prompt": [
+            "가: 어제 오후 세 시에 뭐 했어요?",
+            "\n나: (   )",
+            "\nChoose the reply reporting that you did laundry at that time."
+          ],
+          "choices": [
+            "오후 세 시에 빨래했어요.",
+            "오후 세 시에 빨래해요.",
+            "오후 다섯 시에 빨래했어요.",
+            "오후 세 시에 숙제했어요.",
+            "오전 세 시에 빨래했어요."
+          ],
+          "choiceGloss": [
+            "I did laundry at 3 p.m.",
+            "I do laundry at 3 p.m.",
+            "I did laundry at 5 p.m.",
+            "I did homework at 3 p.m.",
+            "I did laundry at 3 a.m."
+          ],
+          "contrasts": ["오후 세 시에 빨래해요.", "오후 세 시에 숙제했어요."],
+          "requires": ["lex:laundry", "lex:yesterday", "time.clock"],
+          "coverage": ["past.ha", "past-event-interpretation", "routine:laundry"],
+          "presentation": {"units": ["time.at", "past.ha"]},
+          "feedback": {"units": ["lex:laundry", "lex:pm", "lex:native-3"]},
+          "explanation": [
+            "The question asks about yesterday at 3 p.m.",
+            "\n> 빨래~~하다~~ → 빨래++했어요++",
+            "\nUse the past form to report the completed activity."
+          ]
+        }
+      }
+    },
+    {
+      "template": "custom",
+      "category": "reading",
+      "kind": "reading",
+      "presentation": {"units": ["time.at"]},
+      "items": {
+        "rr601": {
+          "passage": "six-week",
+          "prompt": "Which day did the speaker meet a friend?",
+          "choices": ["목요일", "월요일", "금요일", "토요일", "수요일"],
+          "choiceLex": ["thursday", "monday", "friday", "saturday", "wednesday"],
+          "contrasts": ["금요일", "월요일"],
+          "requires": ["time.relative", "lex:meet"],
+          "coverage": ["reading:relative-weekday"],
+          "feedback": {"units": ["lex:yesterday", "lex:friday", "time.relative"]},
+          "explanation": [
+            "Today is Friday. The meeting was 어제, one day earlier.",
+            "That makes the meeting Thursday."
+          ]
+        },
+        "rr602": {
+          "passage": "six-week",
+          "prompt": "When is the movie?",
+          "choices": [
+            "Saturday at 5 p.m.", "Friday at 5 p.m.",
+            "Saturday at 5 a.m.", "Thursday at 5 p.m."
+          ],
+          "requires": ["time.relative", "time.clock", "lex:movie"],
+          "coverage": ["reading:day-and-hour"],
+          "feedback": {"units": ["lex:tomorrow", "lex:pm", "lex:native-5"]},
+          "explanation": [
+            "> ==내일 오후 다섯 시에== 영화를 봐요.",
+            "\nTomorrow is Saturday. 오후 다섯 시 is 5 p.m."
+          ]
+        },
+        "rr603": {
+          "passage": "six-routine",
+          "prompt": "What does Yoshi do at 15:00?",
+          "choices": ["빨래해요.", "숙제해요.", "점심을 먹어요.", "한국어를 공부해요."],
+          "choiceGloss": [
+            "Does laundry.", "Does homework.", "Has lunch.", "Studies Korean."
+          ],
+          "requires": ["time.clock", "lex:laundry"],
+          "coverage": ["reading:daily-task"],
+          "feedback": {"units": ["lex:laundry", "lex:pm", "lex:native-3"]},
+          "explanation": "> 오후 세 시에 ++빨래해요++. - Yoshi does laundry at 3 p.m."
+        },
+        "rr604": {
+          "passage": "six-routine",
+          "prompt": "How much time passes between lunch and starting homework?",
+          "choices": ["4 hours", "2 hours", "3 hours", "5 hours"],
+          "requires": ["time.clock", "lex:eat-lunch", "lex:homework"],
+          "coverage": ["reading:elapsed-time"],
+          "feedback": {"units": ["lex:eat-lunch", "lex:homework"]},
+          "explanation": [
+            "Lunch is at 오후 한 시, 1 p.m. Homework starts at 오후 다섯 시, 5 p.m.",
+            "The difference is four hours."
+          ]
+        },
+        "rr605": {
+          "passage": "six-meeting",
+          "prompt": "Where will Pierre and Jennifer meet before going out?",
+          "choices": [
+            "On the first floor of the dormitory",
+            "On the mountain", "On the second floor of the dormitory",
+            "In front of the library"
+          ],
+          "requires": ["lex:dormitory", "lex:meet", "location.floor"],
+          "coverage": ["reading:meeting-versus-destination"],
+          "presentation": {"units": ["suggest.vowel", "location.action"]},
+          "feedback": {"units": ["lex:dormitory", "lex:mountain", "location.floor"]},
+          "explanation": [
+            "산 is the destination. The last reply gives the meeting place.",
+            "\n> ==기숙사 일 층에서== 만나요."
+          ]
+        },
+        "rr606": {
+          "passage": "six-meeting",
+          "prompt": "When have they agreed to meet?",
+          "choices": [
+            "Saturday at 10 a.m.", "Sunday at 10 a.m.",
+            "Saturday at 10 p.m.", "Saturday at 11 a.m."
+          ],
+          "requires": ["lex:saturday", "time.clock"],
+          "coverage": ["reading:appointment"],
+          "presentation": {"units": ["suggest.vowel", "location.action"]},
+          "feedback": {"units": ["lex:saturday", "lex:am", "lex:native-10"]},
+          "explanation": "토요일 is Saturday. 오전 열 시 is 10 a.m."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "particles": [
+    "은", "는", "을", "를", "도", "에", "에서"
+  ],
+  "subject-markers": [
+    "이", "가", "은", "는", "을", "를"
+  ],
+  "place-markers": [
+    "에", "에서", "을", "를", "하고", "도"
+  ],
+  "noun-links": [
+    "하고", "에서", "에", "을", "를", "도"
+  ],
+  "campus": [
+    "school", "classroom", "language-institute", "dormitory",
+    "library", "bookstore", "campus-shop", "gym"
+  ],
+  "retail": [
+    "bookstore", "campus-shop", "bakery", "market", "convenience-store",
+    "department-store", "pharmacy", "bank", "coffee-shop"
+  ],
+  "town": [
+    "bank", "hospital", "pharmacy", "cinema", "gym", "park",
+    "library", "restaurant", "karaoke-room", "department-store"
+  ],
+  "objects": [
+    "book", "photo", "computer", "television", "clothes", "bag", "money"
+  ],
+  "activities": [
+    "study-noun", "exercise-noun", "conversation", "fishing", "party"
+  ],
+  "fruit": [
+    "apple", "strawberry", "grape", "orange", "watermelon"
+  ],
+  "time-words": [
+    "now", "today", "yesterday", "daytime", "spring"
+  ],
+  "nature": [
+    "mountain", "flower", "moon", "forest", "river", "fire", "snow"
+  ],
+  "movement": [
+    "go", "come", "meet", "rest", "wait", "hike", "shop"
+  ],
+  "household-actions": [
+    "clean", "laundry", "cook", "shower", "homework", "rest",
+    "exercise", "phone"
+  ]
+}
